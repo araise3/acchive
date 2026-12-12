@@ -258,7 +258,7 @@ export default function App() {
                 <CountryPicker countries={countries} value={country} onChange={setCountry} />
               </div>
               {view === "players" && (
-                <Label className="h-9 cursor-pointer gap-2.5 font-normal text-muted-foreground has-data-checked:text-foreground max-sm:w-full sm:ml-auto">
+                <Label className="h-9 cursor-pointer gap-2.5 rounded-md border border-input px-3 font-normal text-muted-foreground shadow-xs transition-colors hover:bg-muted/50 has-data-checked:text-foreground has-focus-visible:border-ring has-focus-visible:ring-3 has-focus-visible:ring-ring/50 dark:bg-input/30 dark:hover:bg-input/50 max-sm:w-full sm:ml-auto">
                   <Switch checked={partnersOnly} onCheckedChange={setPartnersOnly} />
                   Partners only
                 </Label>
