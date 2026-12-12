@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ArrowUpRightIcon, BadgeCheckIcon, GlobeIcon, ListIcon, SearchIcon, SearchXIcon, UsersIcon } from "lucide-react";
+import { ArrowUpRightIcon, GlobeIcon, ListIcon, SearchIcon, SearchXIcon, UsersIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader } from "@/components/ui/card";
 import { Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@/components/ui/empty";
@@ -10,7 +10,8 @@ import { Separator } from "@/components/ui/separator";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Toaster } from "@/components/ui/sonner";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
+import { Label } from "@/components/ui/label";
+import { Switch } from "@/components/ui/switch";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { CountryPicker } from "@/components/CountryPicker";
 import { Pager } from "@/components/Pager";
@@ -144,11 +145,6 @@ export default function App() {
 
   const players = data?.players || [];
   const filters = { query, region, country, partnersOnly };
-  // How many pros each side of the partner switch would show under the other filters.
-  const partnerCounts = useMemo(() => {
-    const all = filterPlayers(players, { ...filters, partnersOnly: false });
-    return { all: all.length, partners: all.filter((p) => p.partner).length };
-  }, [players, query, region, country]); // eslint-disable-line react-hooks/exhaustive-deps
   const results = useMemo(() => sortPlayers(filterPlayers(players, filters), sort), [players, query, region, country, partnersOnly, sort]); // eslint-disable-line react-hooks/exhaustive-deps
   // header click: first direction (ascending; descending for numbers), then the other, then the default order
   const onSort = (key) =>
@@ -262,28 +258,10 @@ export default function App() {
                 <CountryPicker countries={countries} value={country} onChange={setCountry} />
               </div>
               {view === "players" && (
-                // All teams or VCT partners only, styled like the Players/Teams switch so the choice
-                // in force is always visible.
-                <ToggleGroup
-                  type="single"
-                  spacing={0.5}
-                  value={partnersOnly ? "partners" : "all"}
-                  onValueChange={(v) => v && setPartnersOnly(v === "partners")}
-                  aria-label="Teams to show"
-                  className="h-9 rounded-lg border border-input p-0.5 dark:bg-input/30 max-sm:w-full sm:ml-auto"
-                >
-                  {[["all", "All teams", partnerCounts.all], ["partners", "Partners", partnerCounts.partners]].map(([value, label, count]) => (
-                    <ToggleGroupItem
-                      key={value}
-                      value={value}
-                      className="h-full gap-1.5 rounded-md px-2.5 font-normal text-muted-foreground hover:bg-transparent hover:text-foreground data-[state=on]:bg-muted data-[state=on]:text-foreground dark:data-[state=on]:bg-input max-sm:flex-1"
-                    >
-                      {value === "partners" && <BadgeCheckIcon />}
-                      {label}
-                      <span className="text-xs tabular-nums text-muted-foreground">{count}</span>
-                    </ToggleGroupItem>
-                  ))}
-                </ToggleGroup>
+                <Label className="h-9 cursor-pointer gap-2.5 font-normal text-muted-foreground has-data-checked:text-foreground max-sm:w-full sm:ml-auto">
+                  <Switch checked={partnersOnly} onCheckedChange={setPartnersOnly} />
+                  Partners only
+                </Label>
               )}
             </div>
           </div>
