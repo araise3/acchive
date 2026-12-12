@@ -17,8 +17,6 @@ import { Pager } from "@/components/Pager";
 import { PlayersTable, firstSortDir, sortPlayers } from "@/components/PlayersTable";
 import { SuggestDialog } from "@/components/SuggestDialog";
 import { TeamsView } from "@/components/TeamsView";
-import { TeamHistory } from "@/components/TeamHistory";
-import { cn } from "@/lib/utils";
 import { RegionLabel } from "@/components/RegionLogo";
 import { REGIONS, countriesOf, filterPlayers, prepare, teamsOf } from "@/lib/players";
 
@@ -36,33 +34,17 @@ function initialParams() {
   };
 }
 
-const PAGES = [["pros", "/", "Pros"], ["history", "/history", "Team history"]];
-const pageOf = (path) => (path.replace(/\/+$/, "") === "/history" ? "history" : "pros");
-
-function SiteHeader({ page, onNavigate }) {
+function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b bg-background/80 pt-[env(safe-area-inset-top)] backdrop-blur supports-backdrop-filter:bg-background/60">
-      <div className={cn("mx-auto flex h-14 items-center gap-3 px-3 sm:px-6", page === "history" ? "max-w-7xl" : "max-w-5xl")}>
-        <a href="/" onClick={(e) => onNavigate(e, "pros")} className="flex items-center gap-2 font-heading font-semibold">
+      <div className="mx-auto flex h-14 max-w-5xl items-center gap-3 px-3 sm:px-6">
+        <a href="/" className="flex items-center gap-2 font-heading font-semibold">
           <img src="/favicon.svg" alt="" className="size-6" />
-          <span className="max-sm:sr-only">prodex</span>
+          prodex
         </a>
-        <nav className="flex items-center gap-1 sm:ml-2" aria-label="Pages">
-          {PAGES.map(([key, href, label]) => (
-            <a
-              key={key}
-              href={href}
-              onClick={(e) => onNavigate(e, key)}
-              aria-current={page === key ? "page" : undefined}
-              className="rounded-md px-2.5 py-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground aria-[current=page]:bg-muted aria-[current=page]:text-foreground"
-            >
-              {label}
-            </a>
-          ))}
-        </nav>
         <div className="ml-auto flex items-center gap-1">
           <Button variant="ghost" size="sm" asChild>
-            <a href={REPO} className="max-sm:hidden">
+            <a href={REPO}>
               GitHub
               <ArrowUpRightIcon className="text-muted-foreground" />
             </a>
@@ -112,7 +94,6 @@ function NoResults({ term }) {
 
 export default function App() {
   const init = useMemo(initialParams, []);
-  const [screen, setScreen] = useState(() => pageOf(location.pathname));
   const [data, setData] = useState(null); // { players, version }
   const [error, setError] = useState(false);
   const [view, setView] = useState(init.view);
@@ -137,37 +118,20 @@ export default function App() {
     if (matchMedia("(hover: hover) and (pointer: fine)").matches) search.current?.focus();
   }, []);
 
-  // Pages switch in place; back and forward work.
-  useEffect(() => {
-    const onPop = () => setScreen(pageOf(location.pathname));
-    addEventListener("popstate", onPop);
-    return () => removeEventListener("popstate", onPop);
-  }, []);
-  const navigate = (e, key) => {
-    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return; // a new tab or window: the browser opens it
-    e.preventDefault();
-    if (key !== screen) {
-      history.pushState(null, "", key === "history" ? "/history" : "/");
-      setScreen(key);
-    }
-    scrollTo({ top: 0 });
-  };
-
   // "/" focuses the search
   useEffect(() => {
     const onKey = (e) => {
-      if (screen !== "pros" || e.key !== "/" || e.target.closest?.("input, textarea, [contenteditable]")) return;
+      if (e.key !== "/" || e.target.closest?.("input, textarea, [contenteditable]")) return;
       e.preventDefault();
       search.current?.focus();
       search.current?.select();
     };
     document.addEventListener("keydown", onKey);
     return () => document.removeEventListener("keydown", onKey);
-  }, [screen]);
+  }, []);
 
   // keep filters shareable in the URL; any filter change goes back to page 1
   useEffect(() => {
-    if (screen !== "pros") return;
     const u = new URL(location.href);
     const set = (k, v) => (v ? u.searchParams.set(k, v) : u.searchParams.delete(k));
     set("q", query.trim());
@@ -176,7 +140,7 @@ export default function App() {
     set("view", view === "teams" ? "teams" : "");
     history.replaceState(null, "", u);
     setPage(1);
-  }, [query, region, country, partnersOnly, view, sort, screen]);
+  }, [query, region, country, partnersOnly, view, sort]);
 
   const players = data?.players || [];
   const filters = { query, region, country, partnersOnly };
@@ -214,9 +178,8 @@ export default function App() {
 
   return (
     <TooltipProvider>
-      <SiteHeader page={screen} onNavigate={navigate} />
-      <main className={cn("mx-auto px-3 pt-10 pb-[calc(4rem+env(safe-area-inset-bottom))] sm:px-6 sm:pt-14", screen === "history" ? "max-w-7xl" : "max-w-5xl")}>
-        {screen === "history" ? <TeamHistory /> : <>
+      <SiteHeader />
+      <main className="mx-auto max-w-5xl px-3 pt-10 pb-[calc(4rem+env(safe-area-inset-bottom))] sm:px-6 sm:pt-14">
         <section className="mb-8">
           <h1 className="font-heading text-3xl font-semibold tracking-tight text-balance sm:text-4xl">Find any pro's real tracker.gg</h1>
           <p className="mt-3 max-w-[60ch] text-muted-foreground text-pretty">
@@ -369,7 +332,6 @@ export default function App() {
             )}
           </TabsContent>
         </Tabs>
-        </>}
 
         <Separator className="mt-14 mb-6" />
         <footer className="grid max-w-[65ch] gap-1.5 text-sm text-muted-foreground text-pretty">

@@ -7,8 +7,6 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    // /history and any other page path serve the app
-    "not_found_handling": "single-page-application",
     "run_worker_first": ["/api/*", "/go/*"]
   },
   // puuid -> current Riot ID, written by the repo's "Riot IDs" workflow (scripts/resolve-riot-ids.mjs)
