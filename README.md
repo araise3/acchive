@@ -36,6 +36,9 @@ account identifier that never changes, even when the player renames.
 
 - **Every account**, not just the main: alts are listed in order, main first.
 - **Team, region and country** for each pro, with VCT partner teams marked, kept current every week from Rostermania and Liquipedia.
+- **Team history** on the site: every Americas, EMEA and Pacific partner team's starting five at each VCT event since 2023, a new player
+  continuing the seat of the one they replaced in their role. Built by `scripts/build-team-history.mjs` from the
+  NRG Scrapbook's vlr.gg data.
 - **Dated releases** in JSON and CSV, with a change list for each.
 - **Checked on every change**: a CI check validates and formats the list, so the files stay clean.
 
@@ -139,7 +142,7 @@ The workflow reads Rostermania's private repository with the `ROSTERMANIA_TOKEN`
 
 ```
 players.json        the list, the single source of truth
-scripts/            check, format and build the release files, resolve Riot IDs, compare rosters (Node 20+, no dependencies)
+scripts/            check, format and build the release files, resolve Riot IDs, compare rosters, build team history and player links (Node 20+, no dependencies)
 tests/              tests for the scripts
 site/               the prodex site and its Worker
 .github/            issue forms and the check, release, Riot IDs and Rosters workflows

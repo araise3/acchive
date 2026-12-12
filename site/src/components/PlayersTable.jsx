@@ -6,6 +6,7 @@ import { Flag } from "@/components/Flag";
 import { TeamLogo, hasTeamLogo } from "@/components/TeamLogo";
 import { RegionLabel } from "@/components/RegionLogo";
 import { countryName } from "@/lib/players";
+import playerLinks from "@/lib/player-links.json"; // handle -> Liquipedia page, else vlr.gg (scripts/build-player-links.mjs)
 
 // The player directory as a table: one fact per column, headers you can sort by, the tracker.gg
 // button in a last column without a header. Narrow screens drop Country, then Region (the flag
@@ -101,7 +102,19 @@ export function PlayersTable({ players, sort, onSort }) {
               <TableHead scope="row" className="h-auto font-medium">
                 <span className="flex min-w-0 items-center gap-2.5">
                   <Flag code={p.countryCode} className="lg:hidden!" />
-                  <span className="truncate" title={p.handle}>{p.handle}</span>
+                  {playerLinks[p.handle] ? (
+                    <a
+                      href={playerLinks[p.handle]}
+                      target="_blank"
+                      rel="noopener"
+                      className="truncate underline-offset-4 hover:underline"
+                      title={`${p.handle} on ${playerLinks[p.handle].includes("liquipedia.net") ? "Liquipedia" : "vlr.gg"}`}
+                    >
+                      {p.handle}
+                    </a>
+                  ) : (
+                    <span className="truncate" title={p.handle}>{p.handle}</span>
+                  )}
                   {alts > 0 && (
                     <Badge variant="secondary" className="shrink-0 tabular-nums" title={`${alts} more ${alts === 1 ? "account" : "accounts"}`}>
                       +{alts}

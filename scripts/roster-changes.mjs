@@ -22,7 +22,7 @@
 // who are not on the list are reported, not added: an entry needs a PUUID.
 // Roster data © Liquipedia contributors, CC BY-SA 3.0.
 import { readFileSync, writeFileSync } from 'node:fs';
-import { fold, canonicalize, serialize, validate, PARTNER_TEAMS } from './lib.mjs';
+import { fold, canonicalize, serialize, validate, PARTNER_TEAMS, LIQUIPEDIA_PAGES } from './lib.mjs';
 
 const API = 'https://liquipedia.net/valorant/api.php';
 // Liquipedia's API rules: identify the project and a way to reach it.
@@ -34,18 +34,8 @@ const OUR_NAME = { 'Gen.G Esports': 'Gen.G', 'JD Gaming': 'JDG Esports', 'XLG Es
 // role (coach, analyst, Head of Data, translator, …) means staff.
 const PLAYING = /^(substitute|sub|inactive|stand-?in|loan(ed)?|on loan|trial|two-way|captain|igl)$/i;
 const isStaff = role => !!role && !PLAYING.test(role.trim());
-// Pros whose handle several Liquipedia players share: their own page, as transfer rows link it.
-// Several pages when rows link one player under more than one name; null when the pro has no
-// Liquipedia page, so the run skips them without a note.
-const LIQUIPEDIA_PAGES = {
-  hiro: ['Hiro', 'Hiro (Dutch player)'], // Emirhan Kat (hiro#luna, EU)
-  RgLM: ['RgLM', 'RgLm'], // Matheus Rodigoli
-  Levi: null, // Alessandro Di Tomo
-  will: ['Will'], // William Cheng
-  AAK: ['AakRR'], // 施叶凯 (cuba#1200)
-  hfmi0dzjc9: ['Zjc'], // Zjc on Liquipedia (SEMIFORMALPLAYER#noob)
-  gin: ['Gin'], // Phan Văn Gin (gin#0523)
-};
+// LIQUIPEDIA_PAGES (lib.mjs) pins pros whose handle several Liquipedia players share to their own
+// page, as transfer rows link it; null when the pro has no Liquipedia page, so the run skips them.
 
 const args = process.argv.slice(2);
 const write = args.includes('--write');

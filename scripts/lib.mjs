@@ -200,3 +200,25 @@ export function diffMarkdown(before, after) {
   section('Accounts moved between players', moved.map(({ puuid, from, to }) => `- \`${puuid}\`: ${from} → ${to}`));
   return lines.join('\n').trimEnd();
 }
+
+// Liquipedia pages for pros whose handle alone doesn't find them: another page name, a handle several
+// players share, or a dual national. The first page is theirs; null: no page.
+export const LIQUIPEDIA_PAGES = {
+  hiro: ['Hiro', 'Hiro (Dutch player)'], // Emirhan Kat (hiro#luna, EU)
+  RgLM: ['RgLM', 'RgLm'], // Matheus Rodigoli
+  Levi: null, // Alessandro Di Tomo
+  will: ['Will'], // William Cheng
+  AAK: ['AakRR'], // 施叶凯 (cuba#1200)
+  hfmi0dzjc9: ['Zjc'], // Zjc on Liquipedia (SEMIFORMALPLAYER#noob)
+  gin: ['Gin'], // Phan Văn Gin (gin#0523)
+  jawgemo: ['Jawgemo'], // Alexander Mor: Cambodian American, listed as US on Liquipedia
+  jerrwin: ['Jerrwin'], // Gurjiwan Gill: listed as Canadian on Liquipedia
+  zerona: ['Zerona'], // Javan Varela: listed as Mexican on Liquipedia
+  Sheydos: ['Sheydos'], // Bogdan Naumov: listed as Russian on Liquipedia
+  endoist: ['Endoistzin'],
+  chubizin: ['Chubi'],
+  s9cred: ['Sacred'],
+  florescent: ['Florescent'], // Ava Eugene: listed as Canadian on Liquipedia
+  Mephisto: ['Mephisto05'],
+  styr0n: ['STYRON'],
+};
