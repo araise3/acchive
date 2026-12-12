@@ -1846,6 +1846,19 @@
     ]
   },
   {
+    "handle": "Flora",
+    "team": "Dplus",
+    "teamCode": "DK",
+    "region": "Pacific",
+    "baseRegion": "Pacific",
+    "countryCode": "KR",
+    "accounts": [
+      {
+        "puuid": "9daca8d7-a2ba-5d5e-8e3a-9aee490f282d"
+      }
+    ]
+  },
+  {
     "handle": "florescent",
     "team": null,
     "teamCode": null,
@@ -1985,6 +1998,19 @@
     "accounts": [
       {
         "puuid": "e498be5e-b638-523b-bee2-fe0568e66211"
+      }
+    ]
+  },
+  {
+    "handle": "gin",
+    "team": "HAM TIME",
+    "teamCode": "HAM",
+    "region": "Pacific",
+    "baseRegion": "Pacific",
+    "countryCode": "VN",
+    "accounts": [
+      {
+        "puuid": "980525eb-5f8b-55d2-ae50-ccfd87a7dc1c"
       }
     ]
   },
@@ -2427,6 +2453,19 @@
     "accounts": [
       {
         "puuid": "1cddc74c-f452-5949-bd98-96883cc4b0cb"
+      }
+    ]
+  },
+  {
+    "handle": "JaebiN",
+    "team": null,
+    "teamCode": null,
+    "region": "Pacific",
+    "baseRegion": "Pacific",
+    "countryCode": "KR",
+    "accounts": [
+      {
+        "puuid": "0bd9783d-7a23-518d-8f9e-e58e42565d2b"
       }
     ]
   },
@@ -3620,6 +3659,19 @@
     ]
   },
   {
+    "handle": "Midi",
+    "team": null,
+    "teamCode": null,
+    "region": "China",
+    "baseRegion": "China",
+    "countryCode": "CN",
+    "accounts": [
+      {
+        "puuid": "fb10ee58-ab56-56cb-952e-73ef132260a7"
+      }
+    ]
+  },
+  {
     "handle": "mindfreak",
     "team": null,
     "teamCode": null,
@@ -3957,6 +4009,19 @@
     "accounts": [
       {
         "puuid": "d64fddf2-5cf4-59b5-99de-9316b75a863f"
+      }
+    ]
+  },
+  {
+    "handle": "NGen",
+    "team": "DRX",
+    "teamCode": "DRX",
+    "region": "Pacific",
+    "baseRegion": "Pacific",
+    "countryCode": "KR",
+    "accounts": [
+      {
+        "puuid": "d1f4713b-7f87-5a02-a9f0-68468b8480b6"
       }
     ]
   },
@@ -4470,6 +4535,19 @@
     "accounts": [
       {
         "puuid": "87a6fa2e-2f15-5460-94f2-7df1d0d4a187"
+      }
+    ]
+  },
+  {
+    "handle": "Ramgi",
+    "team": null,
+    "teamCode": null,
+    "region": "Pacific",
+    "baseRegion": "Pacific",
+    "countryCode": "KR",
+    "accounts": [
+      {
+        "puuid": "664a07e8-f508-5ae7-b89a-60ec495c1b31"
       }
     ]
   },
@@ -5270,6 +5348,19 @@
     ]
   },
   {
+    "handle": "SpiritZ1",
+    "team": "Dragon Ranger Gaming",
+    "teamCode": "DRG",
+    "region": "China",
+    "baseRegion": "China",
+    "countryCode": "TW",
+    "accounts": [
+      {
+        "puuid": "daf9a7b9-9d07-5475-a25b-b93c4e2b3a32"
+      }
+    ]
+  },
+  {
     "handle": "Splash",
     "team": "TYLOO",
     "teamCode": "TYL",
@@ -5487,6 +5578,19 @@
     "accounts": [
       {
         "puuid": "7f30d7ac-2e80-509c-9d3e-06c1add4c272"
+      }
+    ]
+  },
+  {
+    "handle": "swagzor",
+    "team": "Nova Esports",
+    "teamCode": "NOVA",
+    "region": "China",
+    "baseRegion": "China",
+    "countryCode": "RU",
+    "accounts": [
+      {
+        "puuid": "6ab12b42-de06-53e1-b1e0-c25b5120da3b"
       }
     ]
   },
@@ -5949,7 +6053,7 @@
     "handle": "wayne",
     "team": "Havoc & Yonder",
     "teamCode": "HYG",
-    "region": "EMEA",
+    "region": "China",
     "baseRegion": "EMEA",
     "countryCode": "sg",
     "accounts": [
@@ -6014,7 +6118,7 @@
     "handle": "Whitecatw",
     "team": "Havoc & Yonder",
     "teamCode": "HYG",
-    "region": "EMEA",
+    "region": "China",
     "baseRegion": "Pacific",
     "countryCode": "PH",
     "accounts": [
@@ -6254,6 +6358,19 @@
     "accounts": [
       {
         "puuid": "f294f75b-3ae8-50f1-ab19-f65e49fc0aad"
+      }
+    ]
+  },
+  {
+    "handle": "xRan",
+    "team": "Havoc & Yonder",
+    "teamCode": "HYG",
+    "region": "China",
+    "baseRegion": "China",
+    "countryCode": "CN",
+    "accounts": [
+      {
+        "puuid": "fa224807-9964-5962-af4d-4c9e77590492"
       }
     ]
   },
