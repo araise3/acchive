@@ -222,4 +222,21 @@ export const LIQUIPEDIA_PAGES = {
   Mephisto: ['Mephisto05'],
   styr0n: ['STYRON'],
   heybay: ['HeiB'], // HeiB on Liquipedia (Heybay redirects there)
+  Hydro: ['Hydro'], // country from the Liquipedia infobox
+  Hazard: ['Hazard (Slovak player)'],
+  Shaimon: ['Shaimon'], // country from the Liquipedia infobox
+  VASQUEZ: ['VASQUEZ'], // Turkish-German (country from the infobox)
+  BraveAF: ['BraveAF'], // country from the Liquipedia infobox
+  SPMAK: ['SPMAK'], // country from the Liquipedia infobox
+  DaGG3r: ['DaGG3r'], // Bulgarian-Ukrainian (country from the infobox)
+  Terrox: ['Terrox'], // German-Croatian (country from the infobox)
+  Shhhack: ['Shhhack'], // Slovak-Spanish (country from the infobox)
+  Sevkaan: ['Sevkaan'], // German-Turkish (country from the infobox)
+  Laser: ['Laser'], // country from the Liquipedia infobox
+  Vandeta: ['Vandeta'], // country from the Liquipedia infobox
+  ZMART: ['ZMART'], // country from the Liquipedia infobox
+  Blessed: ['Blessed'], // Iranian-Turkish, plays in Oceania (country from the infobox)
+  Simplex: null, // German (GG Simplex#süper); not the Simplex or Símplex pages
+  Vurtex: ['Vurtex'], // Italian (VURTEX#095), not the VURTEX page
+  RAMEN: ['RAMEN'], // Filipino-Australian (country from the infobox)
 };
