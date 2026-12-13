@@ -36,8 +36,19 @@ account identifier that never changes, even when the player renames.
 
 - **Every account**, not just the main: alts are listed in order, main first.
 - **Team, region and country** for each pro, with VCT partner teams marked, kept current every week from Rostermania and Liquipedia.
+- **Peak rank** for every account, refreshed daily from tracker.gg.
 - **Dated releases** in JSON and CSV, with a change list for each.
 - **Checked on every change**: a CI check validates and formats the list, so the files stay clean.
+
+## Status
+
+How much of each VCT partner roster is on the list, and how many listed accounts have a peak rank
+yet. Each square is one player or account: green when it's covered, grey when it's still missing.
+The Peaks workflow redraws it every day.
+
+<img src=".github/assets/status.svg" width="900" alt="Status overview: the share of each VCT partner team's roster on the list, by region and team, and the share of listed accounts with a peak rank, by region">
+
+Missing a pro? [Suggest them](https://github.com/araise3/prodex/issues/new?template=add-player.yml), with the account and how you know it's theirs.
 
 ## Quick start
 
@@ -95,7 +106,7 @@ Every change to the list publishes a release named after its date (`v2026.12.05`
 | `accounts` | One or more `{ "puuid": ... }`. The first is the main account. |
 
 > [!NOTE]
-> Accounts are PUUIDs only. Riot IDs change with every rename, so they are never stored here:
+> Accounts are PUUIDs only. Riot IDs change with every rename, so `players.json` never stores them:
 > look up the current one from the PUUID when you need it.
 
 ## How accounts are matched
@@ -108,15 +119,22 @@ is never enough. The list started as the pro search index of
 ## The site
 
 [The prodex site](https://valorant-pro-trackers.araise197.workers.dev) is built on this list:
-search any pro, filter by region, country or partner team, sort by peak RR, and open the real
-tracker.gg profile in one click. Anyone can suggest a missing pro right on the site, no GitHub
+search any pro, filter by region, country or partner teams, sort by peak RR, and open the real
+tracker.gg profile in one click. Each name links to the pro's Liquipedia page, or to vlr.gg when
+they have none. Anyone can suggest a missing pro right on the site, no GitHub
 account needed: suggestions arrive here as issues. It lives in [`site/`](site), built with React, Vite and shadcn/ui,
 and runs on a Cloudflare Worker that deploys on every push to `main`.
 
 It always reads the newest release, so a merged change shows up within minutes without a redeploy.
 Tracker links need Riot IDs, so the **Riot IDs** workflow looks up every account's current Riot ID
-every 6 hours and stores it with the site's Worker, never in this repo. The site then links tracker.gg
-directly.
+every 6 hours and stores it with the site's Worker. The site then links tracker.gg directly.
+
+## Peaks
+
+Every day, and whenever `players.json` changes, the **Peaks** workflow looks up each account's
+lifetime peak rank and RR on tracker.gg (`scripts/resolve-peaks.mjs`), rebuilds the site's Peak
+column (`site/src/lib/peaks.json`) and the status overview, and commits whatever changed. It reads
+the Tracker Network API key from the `TRN_API_KEY` secret.
 
 ## Rosters
 
@@ -130,8 +148,9 @@ Every Monday the **Rosters** workflow brings each pro's team up to date and open
   [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 - Pros on a partner roster who aren't on the list yet are named in the pull request, so their
   accounts can be added.
-- Where several Liquipedia players share a handle, `LIQUIPEDIA_PAGES` in
-  `scripts/roster-changes.mjs` pins the right page.
+- Where several Liquipedia players share a handle, or a pro's page goes by another name,
+  `LIQUIPEDIA_PAGES` in `scripts/lib.mjs` pins the right page. The site's name links use the same
+  pins (`scripts/build-player-links.mjs`).
 
 The workflow reads Rostermania's private repository with the `ROSTERMANIA_TOKEN` secret.
 
@@ -139,10 +158,11 @@ The workflow reads Rostermania's private repository with the `ROSTERMANIA_TOKEN`
 
 ```
 players.json        the list, the single source of truth
-scripts/            check, format and build the release files, resolve Riot IDs, compare rosters, build player links (Node 20+, no dependencies)
+scripts/            check, format and build the release files, resolve Riot IDs and peaks, compare rosters,
+                    build player links and the status overview (Node 20+, no dependencies)
 tests/              tests for the scripts
 site/               the prodex site and its Worker
-.github/            issue forms and the check, release, Riot IDs and Rosters workflows
+.github/            issue forms, the status overview, and the Check, Release, Riot IDs, Rosters and Peaks workflows
 ```
 
 ## Contributing

@@ -2,7 +2,8 @@ name: Peaks
 
 # Resolves every listed account's lifetime peak rank + RR from tracker.gg
 # (scripts/resolve-peaks.mjs, 2 s cadence, resumable via peak-results.jsonl) and regenerates
-# site/src/lib/peaks.json for the site's Peak column. Commits whatever changed back to main; an
+# site/src/lib/peaks.json for the site's Peak column and the README's status overview
+# (.github/assets/status.svg, scripts/build-status.mjs). Commits whatever changed back to main; an
 # unchanged run commits nothing. Runs every day, when players.json changes (new pros get their
 # peaks soon after being listed), and by hand.
 on:
@@ -26,6 +27,14 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+      # The status overview's roster panel reads Rostermania's private repository (see rosters.yml).
+      - uses: actions/checkout@v4
+        with:
+          repository: araise3/rostermania
+          token: ${{ secrets.ROSTERMANIA_TOKEN }}
+          path: rostermania
+          sparse-checkout: data/rostermania.json
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4
         with:
           node-version: 24
@@ -43,11 +52,14 @@ jobs:
       - name: Rebuild the site's peaks.json
         run: node site/scripts/peaks.mjs
 
+      - name: Redraw the status overview
+        run: node scripts/build-status.mjs --rostermania rostermania/data/rostermania.json
+
       - name: Commit changed files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add peak-results.jsonl pro-players-with-peaks.json players-missing-peaks-with-peaks.json site/src/lib/peaks.json
+          git add peak-results.jsonl pro-players-with-peaks.json players-missing-peaks-with-peaks.json site/src/lib/peaks.json .github/assets/status.svg
           if git diff --cached --quiet; then
             echo "No peak changes; nothing to commit."
           else
