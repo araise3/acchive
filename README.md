@@ -42,11 +42,18 @@ account identifier that never changes, even when the player renames.
 
 ## Status
 
-How much of each VCT partner roster is on the list, and how many listed accounts have a peak rank
-yet. Each square is one player or account: green when it's covered, grey when it's still missing.
-The Peaks workflow redraws it every day.
+How much of each VCT partner roster is on the list, how many of the tier 1 and tier 2 players since
+franchising (2023) are on it, and how many listed accounts have a peak rank yet. Each square is one
+player or account: green when it's covered, grey when it's still missing. Tier 1 is everyone who
+played in VCT (the international leagues, Masters and Champions); tier 2 is everyone else who played
+in a VCT Challengers league (VCL). The Peaks workflow redraws it every day.
 
-<img src=".github/assets/status.svg" width="900" alt="Status overview: the share of each VCT partner team's roster on the list, by region and team, and the share of listed accounts with a peak rank, by region">
+<img src=".github/assets/status.svg" width="900" alt="Status overview: the share of each VCT partner team's roster on the list, by region and team; the share of tier 1 (VCT) and tier 2 (VCL) players since 2023 on the list, by region; and the share of listed accounts with a peak rank, by region">
+
+The tier 1 and 2 players come from [Liquipedia](https://liquipedia.net/valorant/)'s VCT and VCL
+pages ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), collected into
+`data/vct-players.json` by `node scripts/build-vct-players.mjs`. That takes about an hour at
+Liquipedia's rate limits, so it's run by hand now and then, not by a workflow.
 
 Missing a pro? [Suggest them](https://github.com/araise3/prodex/issues/new?template=add-player.yml), with the account and how you know it's theirs.
 
@@ -159,6 +166,7 @@ The workflow reads Rostermania's private repository with the `ROSTERMANIA_TOKEN`
 
 ```
 players.json        the list, the single source of truth
+data/               tier 1 and 2 players since 2023, for the status overview
 scripts/            check, format and build the release files, resolve Riot IDs and peaks, compare rosters,
                     build player links and the status overview (Node 20+, no dependencies)
 tests/              tests for the scripts
