@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T14:08:48.581Z",
-  "riotIdsUpdatedAt": "2026-12-13T14:08:24.005Z",
+  "generatedAt": "2026-12-13T15:59:06.550Z",
+  "riotIdsUpdatedAt": "2026-12-13T15:58:53.265Z",
   "players": [
     {
       "handle": "13RD",
@@ -87,6 +87,20 @@
       ]
     },
     {
+      "handle": "above",
+      "team": "Arashi",
+      "teamCode": "ARA",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "43296bc4-89a3-5416-8217-c7268747d184",
+          "riotId": "above#mariA"
+        }
+      ]
+    },
+    {
       "handle": "Absol",
       "team": "ZETA DIVISION",
       "teamCode": "ZETA",
@@ -97,6 +111,20 @@
         {
           "puuid": "4af4b440-0ad0-5489-a875-72da885956a7",
           "riotId": "ZETA Absol零#1321"
+        }
+      ]
+    },
+    {
+      "handle": "Airy",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "jp",
+      "accounts": [
+        {
+          "puuid": "c1d72335-a3f7-5c05-8232-f8f2eed0a525",
+          "riotId": "Airy#369"
         }
       ]
     },
@@ -129,6 +157,34 @@
       ]
     },
     {
+      "handle": "AL7B",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "sa",
+      "accounts": [
+        {
+          "puuid": "3a8d59cf-78eb-577f-af63-a0ccae2cc61e",
+          "riotId": "AL7B#TTT"
+        }
+      ]
+    },
+    {
+      "handle": "Alannn",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "it",
+      "accounts": [
+        {
+          "puuid": "ba69961e-143d-544b-a1f0-6aef0ffc6102",
+          "riotId": "alannn#swag"
+        }
+      ]
+    },
+    {
       "handle": "alca",
       "team": "University War",
       "teamCode": "UW",
@@ -139,6 +195,20 @@
         {
           "puuid": "5bc3ac9f-3f7b-572d-bc1c-59040f248b16",
           "riotId": "UW alca#sofi"
+        }
+      ]
+    },
+    {
+      "handle": "Ale",
+      "team": "Lilmix",
+      "teamCode": "LIL",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "se",
+      "accounts": [
+        {
+          "puuid": "2bfc805f-a4c4-59e0-bc39-055cd189976c",
+          "riotId": "Ale#HSDRR"
         }
       ]
     },
@@ -227,6 +297,20 @@
       ]
     },
     {
+      "handle": "Amcar",
+      "team": "Eintracht Frankfurt",
+      "teamCode": "SGE",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "de",
+      "accounts": [
+        {
+          "puuid": "e0f8a311-a2da-5089-9dd4-e4bd5fff8566",
+          "riotId": "SGE Amcar#aura"
+        }
+      ]
+    },
+    {
       "handle": "ange1",
       "team": null,
       "teamCode": null,
@@ -237,6 +321,20 @@
         {
           "puuid": "1c8ab2a0-c329-58aa-be17-d784aef0bf5b",
           "riotId": "ANGE1#A11"
+        }
+      ]
+    },
+    {
+      "handle": "Anima",
+      "team": "Trigon Titans",
+      "teamCode": "TRT",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "6ac70556-98db-51c0-9a2b-e3c15bdd9056",
+          "riotId": "TT Anima#1st"
         }
       ]
     },
@@ -265,6 +363,20 @@
         {
           "puuid": "f57c3ac7-a0f4-5e41-9489-c17cd6870b4e",
           "riotId": "FS ara#nvm"
+        }
+      ]
+    },
+    {
+      "handle": "ARCHFIEND",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "bac24920-405e-57a1-a846-eaa734653ec6",
+          "riotId": "ARCHFIEND#star"
         }
       ]
     },
@@ -381,6 +493,34 @@
       ]
     },
     {
+      "handle": "ativik",
+      "team": "Aura",
+      "teamCode": "AA",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "cl",
+      "accounts": [
+        {
+          "puuid": "ebecab50-074e-5608-81db-502ec015f3ec",
+          "riotId": "ativik#coni"
+        }
+      ]
+    },
+    {
+      "handle": "Atlas",
+      "team": "YFT",
+      "teamCode": "YFT",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "us",
+      "accounts": [
+        {
+          "puuid": "dcf6cd04-d97d-5ec3-8baa-96f6902bc359",
+          "riotId": "YDG atlas#katie"
+        }
+      ]
+    },
+    {
       "handle": "attention",
       "team": "Douyu Gaming",
       "teamCode": "DYG",
@@ -479,6 +619,48 @@
       ]
     },
     {
+      "handle": "AzaziN",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "es",
+      "accounts": [
+        {
+          "puuid": "9f9b38c5-4c74-560c-9fd7-5951eef34ff4",
+          "riotId": "azaziN#zzz"
+        }
+      ]
+    },
+    {
+      "handle": "Aztex",
+      "team": "MIBR Academy",
+      "teamCode": "MIBRA",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "4bf4bf44-ca67-5458-b078-ed865ab30f82",
+          "riotId": "aztex#2007"
+        }
+      ]
+    },
+    {
+      "handle": "AztKk",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "mx",
+      "accounts": [
+        {
+          "puuid": "1cba9df6-dcf1-5116-8347-3655dfdcaec5",
+          "riotId": "aztKk#iwnl"
+        }
+      ]
+    },
+    {
       "handle": "azury",
       "team": "Eintracht Frankfurt",
       "teamCode": "SGE",
@@ -503,6 +685,20 @@
         {
           "puuid": "539368b0-6b62-5151-b37e-b04bf8b8d581",
           "riotId": "AURA B1SK#aura"
+        }
+      ]
+    },
+    {
+      "handle": "b1squw1",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "9e79c596-5782-5a13-9ef7-d73c17dd7d68",
+          "riotId": "b1squw1#yerim"
         }
       ]
     },
@@ -549,6 +745,20 @@
       ]
     },
     {
+      "handle": "BALLI",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "b28701ea-ab87-533d-8787-841ccb50c673",
+          "riotId": "BALLI at the#HOOOD"
+        }
+      ]
+    },
+    {
       "handle": "bang",
       "team": "100 Thieves",
       "teamCode": "100T",
@@ -591,6 +801,20 @@
       ]
     },
     {
+      "handle": "BarcK",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "gb",
+      "accounts": [
+        {
+          "puuid": "b717e449-ff33-5df1-92db-81d948a406d0",
+          "riotId": "BarcK#sooky"
+        }
+      ]
+    },
+    {
       "handle": "basic",
       "team": "LOUD",
       "teamCode": "LOUD",
@@ -601,6 +825,20 @@
         {
           "puuid": "a9d9b499-34ce-59dc-8b3d-acea3d6aabb2",
           "riotId": "basic#hmint"
+        }
+      ]
+    },
+    {
+      "handle": "Basya",
+      "team": "NOVO Esports",
+      "teamCode": "NOVO",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ru",
+      "accounts": [
+        {
+          "puuid": "bb940837-c284-55ca-81c3-9b47d0862a10",
+          "riotId": "basya#NGU"
         }
       ]
     },
@@ -647,6 +885,20 @@
       ]
     },
     {
+      "handle": "Bearrett",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "ca",
+      "accounts": [
+        {
+          "puuid": "6768a7b5-4246-5c43-9b97-fb9661c58296",
+          "riotId": "Bearrett#50CAL"
+        }
+      ]
+    },
+    {
       "handle": "Ben1Ley",
       "team": "Rare Atom",
       "teamCode": "RA",
@@ -685,6 +937,20 @@
         {
           "puuid": "f74162df-6e66-51b6-81a9-e37dc2d793cb",
           "riotId": "TH benjyfishy#111"
+        }
+      ]
+    },
+    {
+      "handle": "bense",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "lt",
+      "accounts": [
+        {
+          "puuid": "30a5eb7a-e76d-5854-9511-2da92052be04",
+          "riotId": "bense#slikk"
         }
       ]
     },
@@ -745,6 +1011,48 @@
       ]
     },
     {
+      "handle": "Bjorn",
+      "team": "MANIA Esports",
+      "teamCode": "MNIA",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "dk",
+      "accounts": [
+        {
+          "puuid": "4e83549d-a0ac-5859-9255-dc8b2404a271",
+          "riotId": "Bjorn#MMA"
+        }
+      ]
+    },
+    {
+      "handle": "Blessed",
+      "team": "Yi-Jing",
+      "teamCode": "YJ",
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "ir",
+      "accounts": [
+        {
+          "puuid": "dcde5629-8bc8-5e5c-bd9a-c49b4644095b",
+          "riotId": "Blessed#Arvin"
+        }
+      ]
+    },
+    {
+      "handle": "Block",
+      "team": "R8 Esports",
+      "teamCode": "R8",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "eg",
+      "accounts": [
+        {
+          "puuid": "65d3d5ad-4a82-512c-9805-824f9763e5d5",
+          "riotId": "R8 Block#susu"
+        }
+      ]
+    },
+    {
       "handle": "blowz",
       "team": "Leviatán",
       "teamCode": "LEV",
@@ -801,6 +1109,20 @@
       ]
     },
     {
+      "handle": "Boomy",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "us",
+      "accounts": [
+        {
+          "puuid": "db9354ae-55e1-565e-8b66-55019a628fb3",
+          "riotId": "twitch boomy#WRLD"
+        }
+      ]
+    },
+    {
       "handle": "brave",
       "team": "Fire Flux Esports",
       "teamCode": "FFX",
@@ -811,6 +1133,34 @@
         {
           "puuid": "9bebb783-6dff-5d1c-9cda-ed053e7a2ce1",
           "riotId": "FF Brave#alle"
+        }
+      ]
+    },
+    {
+      "handle": "BraveAF",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ru",
+      "accounts": [
+        {
+          "puuid": "d5da71ff-4fd0-544d-b8c5-2e1099c35969",
+          "riotId": "braveaf#PAPA"
+        }
+      ]
+    },
+    {
+      "handle": "bravo",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "hu",
+      "accounts": [
+        {
+          "puuid": "4de763f3-13ae-577c-80ea-8e592b6751a0",
+          "riotId": "csak egy pancser#bravo"
         }
       ]
     },
@@ -853,6 +1203,20 @@
         {
           "puuid": "df67e244-2b70-59b1-83a9-dea894639835",
           "riotId": "bruxø#22s"
+        }
+      ]
+    },
+    {
+      "handle": "Bucher",
+      "team": "AKA HERO",
+      "teamCode": "AH",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "de",
+      "accounts": [
+        {
+          "puuid": "c8a50f10-d552-57e4-89ec-520ea95a35aa",
+          "riotId": "bucher#0110"
         }
       ]
     },
@@ -979,6 +1343,20 @@
         {
           "puuid": "22d23163-21f8-5999-afb4-8b82523f3368",
           "riotId": "NOVA гопник#人中龙凤"
+        }
+      ]
+    },
+    {
+      "handle": "Celasun",
+      "team": "Trigon Titans",
+      "teamCode": "TRT",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "20876224-e07b-57b6-abdf-1df5093cfb5d",
+          "riotId": "TT Celasun#8812"
         }
       ]
     },
@@ -1123,6 +1501,20 @@
       ]
     },
     {
+      "handle": "clush",
+      "team": "Génesis",
+      "teamCode": "GENE",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "es",
+      "accounts": [
+        {
+          "puuid": "b5fb02e0-cf56-57c1-b2c4-e412f47d5f3a",
+          "riotId": "clush#star"
+        }
+      ]
+    },
+    {
       "handle": "CLZ",
       "team": "Crazy Raccoon",
       "teamCode": "CR",
@@ -1179,6 +1571,20 @@
       ]
     },
     {
+      "handle": "Corsa",
+      "team": "BONK",
+      "teamCode": "BONK",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "gb",
+      "accounts": [
+        {
+          "puuid": "67d7dfee-67f2-5e35-a027-61f31f23c755",
+          "riotId": "CorSa#peek"
+        }
+      ]
+    },
+    {
       "handle": "cortezia",
       "team": "LOUD",
       "teamCode": "LOUD",
@@ -1189,6 +1595,20 @@
         {
           "puuid": "64960e8d-620f-5f8d-8c9a-e53b9c74ec8f",
           "riotId": "gabriel#cortz"
+        }
+      ]
+    },
+    {
+      "handle": "costaa",
+      "team": "The Giornalisti",
+      "teamCode": "TG",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "it",
+      "accounts": [
+        {
+          "puuid": "41f1b272-aaec-56db-b364-fb2e29507bf1",
+          "riotId": "costaa#DVX"
         }
       ]
     },
@@ -1347,6 +1767,34 @@
       ]
     },
     {
+      "handle": "Czester",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "pl",
+      "accounts": [
+        {
+          "puuid": "cc031e3b-e2b3-53e2-a635-7b565d9f2dcc",
+          "riotId": "Czester#rawrr"
+        }
+      ]
+    },
+    {
+      "handle": "D1srupt",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "ph",
+      "accounts": [
+        {
+          "puuid": "f4e30058-4db0-5ad3-85fa-c3c11ac04240",
+          "riotId": "d1srupt#Baner"
+        }
+      ]
+    },
+    {
       "handle": "d3ffo",
       "team": null,
       "teamCode": null,
@@ -1361,6 +1809,34 @@
       ]
     },
     {
+      "handle": "D3mur",
+      "team": "R8 Esports",
+      "teamCode": "R8",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "6b2344f6-507b-5246-b703-14b60e9d896a",
+          "riotId": "d3mur#ari"
+        }
+      ]
+    },
+    {
+      "handle": "D3nZ",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ru",
+      "accounts": [
+        {
+          "puuid": "d36eb954-eef0-5886-82a4-2f882dfd2e10",
+          "riotId": "d3nZ#stoic"
+        }
+      ]
+    },
+    {
       "handle": "d4v41",
       "team": "Xi Lai Gaming",
       "teamCode": "XLG",
@@ -1371,6 +1847,20 @@
         {
           "puuid": "0b623576-b272-5fd1-bc6a-088a9fbdbb7f",
           "riotId": "XLG d4v41#dudu"
+        }
+      ]
+    },
+    {
+      "handle": "DaGG3r",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "bg",
+      "accounts": [
+        {
+          "puuid": "693677b0-0eaa-5c00-88de-97a6c8dbd081",
+          "riotId": "DaGG3r#011"
         }
       ]
     },
@@ -1431,6 +1921,20 @@
       ]
     },
     {
+      "handle": "Darky",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "ar",
+      "accounts": [
+        {
+          "puuid": "d15c6cef-e152-55d3-9f26-325c3d48c891",
+          "riotId": "LEV darky#lupe"
+        }
+      ]
+    },
+    {
       "handle": "Darxcio",
       "team": "NAVI Junior",
       "teamCode": "NAVI",
@@ -1441,6 +1945,20 @@
         {
           "puuid": "af4b4ef6-4b5b-58c3-a490-6f41ebde5de1",
           "riotId": "Darxcio#1TAP"
+        }
+      ]
+    },
+    {
+      "handle": "Davia",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "it",
+      "accounts": [
+        {
+          "puuid": "c4ec1b5b-8cb4-5ff0-a6f6-ccac2a7724aa",
+          "riotId": "BFG Davia#1v9"
         }
       ]
     },
@@ -1501,6 +2019,20 @@
       ]
     },
     {
+      "handle": "Demiurge",
+      "team": "RIZON",
+      "teamCode": "RZN",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "se",
+      "accounts": [
+        {
+          "puuid": "78869c7f-ccde-5f16-b5d4-4a88b7b66350",
+          "riotId": "Demiurge#SWE"
+        }
+      ]
+    },
+    {
       "handle": "demon1",
       "team": null,
       "teamCode": null,
@@ -1525,6 +2057,20 @@
         {
           "puuid": "2e64011a-3030-5657-a7c6-8c7dffa04cc9",
           "riotId": "AURA Derke#1337"
+        }
+      ]
+    },
+    {
+      "handle": "derr",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "nl",
+      "accounts": [
+        {
+          "puuid": "62c33505-2602-5c6c-a8f9-89c43bace93f",
+          "riotId": "derr#GOD"
         }
       ]
     },
@@ -1585,6 +2131,20 @@
       ]
     },
     {
+      "handle": "DisisJohn",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "de",
+      "accounts": [
+        {
+          "puuid": "578ed67d-ea66-5bf5-9b46-27823afc1b5a",
+          "riotId": "ATN DisisJohn#door"
+        }
+      ]
+    },
+    {
       "handle": "Dlasqx1",
       "team": null,
       "teamCode": null,
@@ -1641,6 +2201,20 @@
       ]
     },
     {
+      "handle": "doozy",
+      "team": "Dark Passage",
+      "teamCode": "DP",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "4d3d8560-27d7-563e-b7ae-30ad9e99c988",
+          "riotId": "Doozy#16yo"
+        }
+      ]
+    },
+    {
       "handle": "dos9",
       "team": "Karmine Corp",
       "teamCode": "KC",
@@ -1669,6 +2243,20 @@
       ]
     },
     {
+      "handle": "DrastZ",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "it",
+      "accounts": [
+        {
+          "puuid": "2da0f302-764e-55ed-8ad9-0eb293911f26",
+          "riotId": "GMB DrastZ#6816"
+        }
+      ]
+    },
+    {
       "handle": "dth",
       "team": "Elevate",
       "teamCode": "ELV",
@@ -1683,6 +2271,34 @@
       ]
     },
     {
+      "handle": "DuhT",
+      "team": "F4TALITY eSports",
+      "teamCode": "F4T",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "4e82ca93-90dd-5bb5-bc15-6cd7c9d3a25b",
+          "riotId": "duhT#nolov"
+        }
+      ]
+    },
+    {
+      "handle": "Duz",
+      "team": "AaB esport Sweden",
+      "teamCode": "AABSE",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "lt",
+      "accounts": [
+        {
+          "puuid": "f450ba0e-aa40-5a37-975b-2d813cfde966",
+          "riotId": "Duz#999"
+        }
+      ]
+    },
+    {
       "handle": "dynamic",
       "team": "QoR Gaming",
       "teamCode": "QOR",
@@ -1693,6 +2309,20 @@
         {
           "puuid": "4cb811a9-6446-56c6-8b4c-5207dd61a277",
           "riotId": "dynamic#cato"
+        }
+      ]
+    },
+    {
+      "handle": "Eagle",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "fi",
+      "accounts": [
+        {
+          "puuid": "e134e444-53c2-5b98-b3d4-6f555b596e08",
+          "riotId": "Eagle#永不放棄"
         }
       ]
     },
@@ -1781,6 +2411,20 @@
       ]
     },
     {
+      "handle": "Elyxo",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "199f5b1a-8846-567f-a5ff-cfdd5618e856",
+          "riotId": "Elyxo#0000"
+        }
+      ]
+    },
+    {
       "handle": "endoist",
       "team": "Xipto Esports",
       "teamCode": "XIP",
@@ -1865,6 +2509,20 @@
       ]
     },
     {
+      "handle": "etnaa",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ru",
+      "accounts": [
+        {
+          "puuid": "bff863b3-3919-5579-b01c-5ae9e13bc8fe",
+          "riotId": "etnaa#mourn"
+        }
+      ]
+    },
+    {
       "handle": "Exa",
       "team": "ENVY",
       "teamCode": "NV",
@@ -1935,6 +2593,20 @@
       ]
     },
     {
+      "handle": "Fair",
+      "team": "Winthrop University",
+      "teamCode": "WU",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "eg",
+      "accounts": [
+        {
+          "puuid": "131323e4-2403-5394-8ea5-d83f954806c6",
+          "riotId": "WU Fair#1tap"
+        }
+      ]
+    },
+    {
       "handle": "famsii",
       "team": null,
       "teamCode": null,
@@ -1945,6 +2617,34 @@
         {
           "puuid": "14a7fab3-a70f-5277-afcb-9ef38c293501",
           "riotId": "UCAM Famsii#alich"
+        }
+      ]
+    },
+    {
+      "handle": "fang",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "sk",
+      "accounts": [
+        {
+          "puuid": "410f7162-3566-53ff-9028-ae378066c83a",
+          "riotId": "FANG#MDL"
+        }
+      ]
+    },
+    {
+      "handle": "Faska",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "es",
+      "accounts": [
+        {
+          "puuid": "e7716a8c-ed05-5053-9dc1-9f3ec0bc2224",
+          "riotId": "MurciaPeek#FASKA"
         }
       ]
     },
@@ -2001,6 +2701,20 @@
         {
           "puuid": "df35a39f-b920-5dff-aabd-5b05a2df2648",
           "riotId": "C9 fireballops#lucky"
+        }
+      ]
+    },
+    {
+      "handle": "fish",
+      "team": "Paysandu E-Sports",
+      "teamCode": "PSC",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "e7577969-e1c9-5deb-a105-d7b8b25fec3a",
+          "riotId": "fish#XIT"
         }
       ]
     },
@@ -2131,6 +2845,20 @@
       ]
     },
     {
+      "handle": "FOLKE",
+      "team": "Lilmix",
+      "teamCode": "LIL",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "se",
+      "accounts": [
+        {
+          "puuid": "39b0095c-39b1-5024-bb02-46f304707e48",
+          "riotId": "poe210wr#FOLKE"
+        }
+      ]
+    },
+    {
       "handle": "forbanz",
       "team": "RED Canids",
       "teamCode": "RED",
@@ -2141,6 +2869,20 @@
         {
           "puuid": "0fd4aa3e-b5d2-5059-9a9c-b87f7029203c",
           "riotId": "forbanz#999"
+        }
+      ]
+    },
+    {
+      "handle": "Fortres",
+      "team": "Misa Esports",
+      "teamCode": "MISA",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "63a7f9bb-2a61-5f13-8107-7df102bb3c68",
+          "riotId": "MISA Fortres#betül"
         }
       ]
     },
@@ -2169,6 +2911,20 @@
         {
           "puuid": "327a34e4-7bee-51f4-9a45-e6d4a1323193",
           "riotId": "foxu#foxz"
+        }
+      ]
+    },
+    {
+      "handle": "francez",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "ccdf658d-0ac0-5918-8ef4-1c6a570dfc5b",
+          "riotId": "francez#btw"
         }
       ]
     },
@@ -2229,6 +2985,20 @@
       ]
     },
     {
+      "handle": "gbz",
+      "team": "HOLY",
+      "teamCode": "HOLY",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "b8877a5d-ca7b-5c0a-8504-9a7ebb7f74b5",
+          "riotId": "gbz#555"
+        }
+      ]
+    },
+    {
       "handle": "GeneralSteak",
       "team": "Fuego",
       "teamCode": "FUE",
@@ -2243,6 +3013,20 @@
       ]
     },
     {
+      "handle": "Ghoul33",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "9e2d6678-d634-53f4-bc34-a09ed7108829",
+          "riotId": "ghoul33#555"
+        }
+      ]
+    },
+    {
       "handle": "gin",
       "team": "HAM TIME",
       "teamCode": "HAM",
@@ -2253,6 +3037,20 @@
         {
           "puuid": "980525eb-5f8b-55d2-ae50-ccfd87a7dc1c",
           "riotId": "gin#0523"
+        }
+      ]
+    },
+    {
+      "handle": "Ginilson",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "621926a2-0302-5f99-9905-7523a775f85a",
+          "riotId": "ginilson#067"
         }
       ]
     },
@@ -2341,6 +3139,20 @@
       ]
     },
     {
+      "handle": "golack",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "it",
+      "accounts": [
+        {
+          "puuid": "ef3dfad5-8c97-5759-acb0-d8d17eb734bb",
+          "riotId": "golack#cat"
+        }
+      ]
+    },
+    {
       "handle": "grubinho",
       "team": null,
       "teamCode": null,
@@ -2369,6 +3181,34 @@
       ]
     },
     {
+      "handle": "Gucc107",
+      "team": "West Virginia University",
+      "teamCode": "WVU",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "us",
+      "accounts": [
+        {
+          "puuid": "1a7a978f-4088-5730-9d2e-95f2fee650af",
+          "riotId": "Gucc107 TV#Sexy"
+        }
+      ]
+    },
+    {
+      "handle": "GuhRVN",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "5a7ca979-7b73-51b7-85a5-5a283bd100b4",
+          "riotId": "GuhRVN#ds2"
+        }
+      ]
+    },
+    {
       "handle": "h1ber",
       "team": "F9 EICAR",
       "teamCode": "F9",
@@ -2393,6 +3233,20 @@
         {
           "puuid": "a6f036f0-59a3-5fdc-808d-dcfea8df5a69",
           "riotId": "hada#csmj"
+        }
+      ]
+    },
+    {
+      "handle": "Haint",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ru",
+      "accounts": [
+        {
+          "puuid": "129c1ade-d32a-5876-ba4d-d9a566185f13",
+          "riotId": "haint#123"
         }
       ]
     },
@@ -2439,6 +3293,20 @@
       ]
     },
     {
+      "handle": "Hazard",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "sk",
+      "accounts": [
+        {
+          "puuid": "bf5daf7b-8679-5daa-b31f-d1260c8353bf",
+          "riotId": "Hazard#igl01"
+        }
+      ]
+    },
+    {
       "handle": "heat",
       "team": null,
       "teamCode": null,
@@ -2449,6 +3317,20 @@
         {
           "puuid": "9c7ac45c-9d36-5775-89e8-80cca52457f4",
           "riotId": "heat#LNWLF"
+        }
+      ]
+    },
+    {
+      "handle": "Heizzy",
+      "team": "Gamax Esports",
+      "teamCode": "GMX",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "bg",
+      "accounts": [
+        {
+          "puuid": "181e7060-ecb2-5fe5-9a53-c31a71c23412",
+          "riotId": "Heizzy#bless"
         }
       ]
     },
@@ -2537,6 +3419,20 @@
       ]
     },
     {
+      "handle": "Hydro",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "il",
+      "accounts": [
+        {
+          "puuid": "c3144312-6af4-5c5a-ab1c-9672630aba12",
+          "riotId": "hydro#ARISE"
+        }
+      ]
+    },
+    {
       "handle": "hype",
       "team": null,
       "teamCode": null,
@@ -2575,6 +3471,20 @@
         {
           "puuid": "4311c44a-ea00-56d8-bc4b-8b31f0a9fa72",
           "riotId": "big brain#rikii"
+        }
+      ]
+    },
+    {
+      "handle": "Ibonata",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "e285f820-fbd1-5afc-bb85-03fd9f108282",
+          "riotId": "FUT ibonata#nata"
         }
       ]
     },
@@ -2747,6 +3657,20 @@
       ]
     },
     {
+      "handle": "Jackk",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "us",
+      "accounts": [
+        {
+          "puuid": "85b3cf7c-3e11-5f8a-bbfc-061e813d8a88",
+          "riotId": "Jackk#YJJ"
+        }
+      ]
+    },
+    {
       "handle": "JaebiN",
       "team": null,
       "teamCode": null,
@@ -2757,6 +3681,20 @@
         {
           "puuid": "0bd9783d-7a23-518d-8f9e-e58e42565d2b",
           "riotId": "plplpnm#이재빈"
+        }
+      ]
+    },
+    {
+      "handle": "Jaggi",
+      "team": "xCrew Esports",
+      "teamCode": "XRE",
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "in",
+      "accounts": [
+        {
+          "puuid": "dea2c003-9695-55f7-b132-dd46af76cd84",
+          "riotId": "Jaggi 火#mde"
         }
       ]
     },
@@ -2817,6 +3755,20 @@
         {
           "puuid": "791fd27e-3d2b-5e7c-9ff1-f0642bf98dc2",
           "riotId": "Fedak#Jav"
+        }
+      ]
+    },
+    {
+      "handle": "Jawad",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "fr",
+      "accounts": [
+        {
+          "puuid": "a07fa3bd-afc5-5e8b-9493-a952509d6285",
+          "riotId": "Jawad#922"
         }
       ]
     },
@@ -2919,6 +3871,20 @@
       ]
     },
     {
+      "handle": "Jinwoo",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "kr",
+      "accounts": [
+        {
+          "puuid": "64ce4130-55b7-579a-9228-d6870506de14",
+          "riotId": "jinwoo#bruno"
+        }
+      ]
+    },
+    {
       "handle": "JitboyS",
       "team": "FULL SENSE",
       "teamCode": "FS",
@@ -2957,6 +3923,20 @@
         {
           "puuid": "43c9ac3f-1e8f-5a48-89cc-c4a8f4b2280d",
           "riotId": "SEN johnqt#21MA"
+        }
+      ]
+    },
+    {
+      "handle": "Jonaaa6",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "us",
+      "accounts": [
+        {
+          "puuid": "963fefe4-74d3-530a-8386-2afa5e5d4778",
+          "riotId": "Jonaaa6#april"
         }
       ]
     },
@@ -3003,6 +3983,20 @@
       ]
     },
     {
+      "handle": "Jrmzie",
+      "team": "Baker College",
+      "teamCode": "BC",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "us",
+      "accounts": [
+        {
+          "puuid": "be74d576-e00a-59aa-962b-e464354e188c",
+          "riotId": "twitch jrmzie#0304"
+        }
+      ]
+    },
+    {
       "handle": "juicy",
       "team": "Any Questions Gaming",
       "teamCode": "AQG",
@@ -3013,6 +4007,20 @@
         {
           "puuid": "740b1317-bfa8-5e15-a8e0-46666245124b",
           "riotId": "熊喵喵#juicy"
+        }
+      ]
+    },
+    {
+      "handle": "Jvhz",
+      "team": "XSOUL",
+      "teamCode": "XS",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "cl",
+      "accounts": [
+        {
+          "puuid": "7e03560c-9ebe-5afb-94c2-4f9bf1046ff8",
+          "riotId": "jvhz#ttv"
         }
       ]
     },
@@ -3055,6 +4063,20 @@
         {
           "puuid": "14828c40-e32d-528f-9075-7ffda668dc92",
           "riotId": "FNATIC#mommy"
+        }
+      ]
+    },
+    {
+      "handle": "Kabzi",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "7718db71-e69d-5505-bd23-1aef79d43226",
+          "riotId": "kabzi#pogo"
         }
       ]
     },
@@ -3171,6 +4193,20 @@
       ]
     },
     {
+      "handle": "Keks u",
+      "team": "OnlyFins",
+      "teamCode": "OF",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "fi",
+      "accounts": [
+        {
+          "puuid": "04808bd9-ac81-58ec-9d24-46487a917c42",
+          "riotId": "Geo#Keksu"
+        }
+      ]
+    },
+    {
       "handle": "kellys",
       "team": "BOOM Team Secret",
       "teamCode": "BOOM",
@@ -3195,6 +4231,20 @@
         {
           "puuid": "b8c0de16-869c-58a1-b542-a51987b013ab",
           "riotId": "ZETA KEN#2006"
+        }
+      ]
+    },
+    {
+      "handle": "Kendo",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "gb",
+      "accounts": [
+        {
+          "puuid": "6980581d-398d-5379-930b-38f202db5746",
+          "riotId": "kendo#kill"
         }
       ]
     },
@@ -3237,6 +4287,20 @@
         {
           "puuid": "60645f1a-5c7c-5efe-aff0-f437faeebbe9",
           "riotId": "MDR Kicks#BONK"
+        }
+      ]
+    },
+    {
+      "handle": "Kiddouk",
+      "team": "Team RA'AD",
+      "teamCode": "RAAD",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "eg",
+      "accounts": [
+        {
+          "puuid": "854cbb2b-cb03-5d3a-8ae0-55f19e641f31",
+          "riotId": "Kiddouk々#EAGER"
         }
       ]
     },
@@ -3311,6 +4375,34 @@
       ]
     },
     {
+      "handle": "Kitsch",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "kr",
+      "accounts": [
+        {
+          "puuid": "183a65a9-56cb-563d-9761-95a41a7e8d0b",
+          "riotId": "Kitsch#moku"
+        }
+      ]
+    },
+    {
+      "handle": "Klamran",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "ca",
+      "accounts": [
+        {
+          "puuid": "e987f63d-3b39-5878-9627-ceb9bb2e6c6a",
+          "riotId": "ZE klamran#4566"
+        }
+      ]
+    },
+    {
       "handle": "Knight",
       "team": "Bilibili Gaming",
       "teamCode": "BLG",
@@ -3321,6 +4413,20 @@
         {
           "puuid": "a1f1c4a7-3959-5f4f-a007-e7be367877f0",
           "riotId": "XANTARES#QaQ"
+        }
+      ]
+    },
+    {
+      "handle": "KNZY",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "cl",
+      "accounts": [
+        {
+          "puuid": "95a5e913-430b-5257-9807-22f48bb2c7fb",
+          "riotId": "KNZY#qwx"
         }
       ]
     },
@@ -3363,6 +4469,20 @@
         {
           "puuid": "0a226423-6185-52ca-8c21-0d83b6e25325",
           "riotId": "ELV kon4n#DTJ"
+        }
+      ]
+    },
+    {
+      "handle": "Kongi",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "at",
+      "accounts": [
+        {
+          "puuid": "5114ddf3-d57b-5a72-949c-80a005461294",
+          "riotId": "Kongi#1tap"
         }
       ]
     },
@@ -3423,6 +4543,20 @@
       ]
     },
     {
+      "handle": "KPro",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "nl",
+      "accounts": [
+        {
+          "puuid": "68682e85-f23d-5c6b-bf44-09de15bd37d5",
+          "riotId": "ADCT kPro#ADCT"
+        }
+      ]
+    },
+    {
       "handle": "Kr1stal",
       "team": "FULL SENSE",
       "teamCode": "FS",
@@ -3451,6 +4585,20 @@
       ]
     },
     {
+      "handle": "Kramz",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "cl",
+      "accounts": [
+        {
+          "puuid": "e6cb2eb4-5dc8-5b31-8e88-1cc0860686a7",
+          "riotId": "Kramz#18y"
+        }
+      ]
+    },
+    {
       "handle": "Kring",
       "team": "MIBR",
       "teamCode": "MIBR",
@@ -3465,6 +4613,20 @@
       ]
     },
     {
+      "handle": "Krizz",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "pl",
+      "accounts": [
+        {
+          "puuid": "a0a098da-4d84-5993-9681-d51283fa8c18",
+          "riotId": "Krizz#kid"
+        }
+      ]
+    },
+    {
       "handle": "krostaly",
       "team": "Eternal Fire",
       "teamCode": "EF",
@@ -3475,6 +4637,34 @@
         {
           "puuid": "231bed44-cd22-50a3-8886-bc23be885d1a",
           "riotId": "EF KROSTALY#SOKAN"
+        }
+      ]
+    },
+    {
+      "handle": "KrysyS",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "es",
+      "accounts": [
+        {
+          "puuid": "e8c9c8eb-bbd6-5573-b3c5-69779c936c2c",
+          "riotId": "krysyS#illm"
+        }
+      ]
+    },
+    {
+      "handle": "Kubfu",
+      "team": "BONK",
+      "teamCode": "BONK",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "gb",
+      "accounts": [
+        {
+          "puuid": "b4ca19b6-c2bf-5bd2-aa22-e287284b1838",
+          "riotId": "kubfu#rayo"
         }
       ]
     },
@@ -3507,6 +4697,20 @@
       ]
     },
     {
+      "handle": "Lanerinno",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "ru",
+      "accounts": [
+        {
+          "puuid": "ef6d85e2-28fc-5473-8a3b-973ea86d3f17",
+          "riotId": "Lanerinno#8014"
+        }
+      ]
+    },
+    {
       "handle": "Lar0k",
       "team": "BBL Esports",
       "teamCode": "BBL",
@@ -3517,6 +4721,20 @@
         {
           "puuid": "8bcfed82-0f50-51a1-ac1f-146ea2c0859f",
           "riotId": "BBL Lar0k#nlyki"
+        }
+      ]
+    },
+    {
+      "handle": "Laser",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "gr",
+      "accounts": [
+        {
+          "puuid": "379c8489-2507-5eef-8762-c6d6f1664461",
+          "riotId": "laser#2027"
         }
       ]
     },
@@ -3549,6 +4767,34 @@
       ]
     },
     {
+      "handle": "Lear",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "us",
+      "accounts": [
+        {
+          "puuid": "b32231f5-8b81-5205-9498-37102480e847",
+          "riotId": "Lear#cher"
+        }
+      ]
+    },
+    {
+      "handle": "Leare",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "gb",
+      "accounts": [
+        {
+          "puuid": "1d37b709-1b76-59ff-921a-b1e7bccba0d9",
+          "riotId": "Leare#1930"
+        }
+      ]
+    },
+    {
       "handle": "leo",
       "team": null,
       "teamCode": null,
@@ -3573,6 +4819,20 @@
         {
           "puuid": "905b3128-6c8e-5897-855e-8653b08150d2",
           "riotId": "less#vrau"
+        }
+      ]
+    },
+    {
+      "handle": "Leva",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "ar",
+      "accounts": [
+        {
+          "puuid": "6b036a26-fdde-54a6-a060-96db7c4d80a5",
+          "riotId": "Leva#1723"
         }
       ]
     },
@@ -3745,6 +5005,20 @@
       ]
     },
     {
+      "handle": "Luca",
+      "team": "WLGaming Esports",
+      "teamCode": "WLG",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "gb",
+      "accounts": [
+        {
+          "puuid": "0e438444-313d-5f9d-87c2-0582f5a8e302",
+          "riotId": "luca#luna"
+        }
+      ]
+    },
+    {
       "handle": "lucas",
       "team": "Dragon Ranger Gaming",
       "teamCode": "DRG",
@@ -3755,6 +5029,20 @@
         {
           "puuid": "697012f9-8084-5d97-9294-3f47aae4d7aa",
           "riotId": "lucas#fonem"
+        }
+      ]
+    },
+    {
+      "handle": "lucki",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "lv",
+      "accounts": [
+        {
+          "puuid": "b3d80fe6-feca-547e-aa8d-b0c78a83d859",
+          "riotId": "lucki#drb"
         }
       ]
     },
@@ -3773,6 +5061,20 @@
       ]
     },
     {
+      "handle": "luluvich",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "kz",
+      "accounts": [
+        {
+          "puuid": "8e9e527c-a6d0-5e75-a9e0-c63cf68813a2",
+          "riotId": "luluvich#xinq"
+        }
+      ]
+    },
+    {
       "handle": "luok1ng",
       "team": null,
       "teamCode": null,
@@ -3783,6 +5085,20 @@
         {
           "puuid": "b189a367-aeb4-5989-af05-e283bb6ed9bf",
           "riotId": "LuoK1ng#0328"
+        }
+      ]
+    },
+    {
+      "handle": "Lusadris",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "71b7c04f-1755-5ea7-9bc1-ff3686e29e20",
+          "riotId": "Lusadris#REVV"
         }
       ]
     },
@@ -3825,6 +5141,20 @@
         {
           "puuid": "a19a08e7-6889-51aa-bb0d-1af620636392",
           "riotId": "l z#77777"
+        }
+      ]
+    },
+    {
+      "handle": "M4xikk",
+      "team": "Oxuji",
+      "teamCode": "OXJ",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ru",
+      "accounts": [
+        {
+          "puuid": "a4a26700-2af1-575c-9c27-bf267e6c1d87",
+          "riotId": "m4xikk#0202"
         }
       ]
     },
@@ -3899,6 +5229,20 @@
       ]
     },
     {
+      "handle": "Marky",
+      "team": "Oasis Gaming",
+      "teamCode": "OAS",
+      "region": "Pacific",
+      "baseRegion": "EMEA",
+      "countryCode": "gb",
+      "accounts": [
+        {
+          "puuid": "46235e38-f73b-5572-b46a-a7d361a4c5cb",
+          "riotId": "Marky#prime"
+        }
+      ]
+    },
+    {
       "handle": "Markyyy",
       "team": null,
       "teamCode": null,
@@ -3945,6 +5289,20 @@
       ]
     },
     {
+      "handle": "Matrixx",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "at",
+      "accounts": [
+        {
+          "puuid": "b021f912-a37b-559b-94a1-70fc53b1bfb8",
+          "riotId": "Matrixx#1512"
+        }
+      ]
+    },
+    {
       "handle": "mazin",
       "team": "Fluxo W7M",
       "teamCode": "W7M",
@@ -3973,6 +5331,20 @@
       ]
     },
     {
+      "handle": "MeatPieN",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "jp",
+      "accounts": [
+        {
+          "puuid": "2ea75f8b-8a0e-537d-9eb0-c57dabe834ce",
+          "riotId": "INS MeatPieN#ZZZ"
+        }
+      ]
+    },
+    {
       "handle": "Meiy",
       "team": "Crazy Raccoon",
       "teamCode": "CR",
@@ -3983,6 +5355,20 @@
         {
           "puuid": "71bedae8-34a7-599b-b927-0b956f6ddf25",
           "riotId": "CR Meiy#STAR"
+        }
+      ]
+    },
+    {
+      "handle": "Melser",
+      "team": "9z Team",
+      "teamCode": "9Z",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "cl",
+      "accounts": [
+        {
+          "puuid": "e9089a46-db9b-5037-b27b-ee6f06c4be63",
+          "riotId": "9z Melser#nenee"
         }
       ]
     },
@@ -4043,6 +5429,34 @@
       ]
     },
     {
+      "handle": "Metroneo",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "fr",
+      "accounts": [
+        {
+          "puuid": "aa316211-4cd4-5766-9dfb-6d80de580e96",
+          "riotId": "LFT metroneo#2008"
+        }
+      ]
+    },
+    {
+      "handle": "Mezoky",
+      "team": "MANIA Esports",
+      "teamCode": "MNIA",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ru",
+      "accounts": [
+        {
+          "puuid": "25677557-2c93-5ca3-bab7-a89bc9185b12",
+          "riotId": "mezoky#uzhik"
+        }
+      ]
+    },
+    {
       "handle": "Midi",
       "team": null,
       "teamCode": null,
@@ -4067,6 +5481,20 @@
         {
           "puuid": "a6a2aa38-8f15-5a60-b2e8-51d42c54f44a",
           "riotId": "mihloggg#syyyy"
+        }
+      ]
+    },
+    {
+      "handle": "Mikelelle",
+      "team": "Elite Klan",
+      "teamCode": "ELITE",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "fi",
+      "accounts": [
+        {
+          "puuid": "e751da63-6419-563f-b783-13e5083322e3",
+          "riotId": "Mikelelle#SKYE"
         }
       ]
     },
@@ -4145,6 +5573,20 @@
       ]
     },
     {
+      "handle": "Miyeon",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "cl",
+      "accounts": [
+        {
+          "puuid": "d5a4ac8e-daff-5bf8-9c28-d78389064726",
+          "riotId": "miyeon#kota"
+        }
+      ]
+    },
+    {
       "handle": "Mojer",
       "team": "Jade Lions",
       "teamCode": "JADE",
@@ -4169,6 +5611,34 @@
         {
           "puuid": "7ec07d46-27d8-5af2-8779-a3f80b88e47b",
           "riotId": "MOLSI#187"
+        }
+      ]
+    },
+    {
+      "handle": "Moner",
+      "team": "NOVO Esports",
+      "teamCode": "NOVO",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ru",
+      "accounts": [
+        {
+          "puuid": "73c3441e-d665-51a7-b7e1-cf22757adce0",
+          "riotId": "moner#1vs9"
+        }
+      ]
+    },
+    {
+      "handle": "MonOkson",
+      "team": "Twisted Saints Esports",
+      "teamCode": "TSE",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ua",
+      "accounts": [
+        {
+          "puuid": "b0828066-2a65-5ff7-a451-54a8d46adb4a",
+          "riotId": "MonOkson#UA777"
         }
       ]
     },
@@ -4201,6 +5671,20 @@
       ]
     },
     {
+      "handle": "Moobs",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "ca",
+      "accounts": [
+        {
+          "puuid": "a00d966f-ff65-5061-8fd4-7328c8fb016c",
+          "riotId": "moobs#CAN"
+        }
+      ]
+    },
+    {
       "handle": "moose",
       "team": "YFP",
       "teamCode": "YFP",
@@ -4211,6 +5695,20 @@
         {
           "puuid": "751f2cea-d520-517b-bfdc-3f63b1829c44",
           "riotId": "lobster fisher#alxis"
+        }
+      ]
+    },
+    {
+      "handle": "movi",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "de",
+      "accounts": [
+        {
+          "puuid": "eab0a29c-df11-5779-93ea-26645ed1d5d5",
+          "riotId": "Movi#chiyo"
         }
       ]
     },
@@ -4271,6 +5769,20 @@
       ]
     },
     {
+      "handle": "N1NJA",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "eg",
+      "accounts": [
+        {
+          "puuid": "f2dfff23-ad10-548d-a3c5-42a2199466d1",
+          "riotId": "N1NJA#Abdo"
+        }
+      ]
+    },
+    {
       "handle": "N4RRATE",
       "team": "Karmine Corp",
       "teamCode": "KC",
@@ -4281,6 +5793,20 @@
         {
           "puuid": "a6742679-2267-51f9-ae2e-2dd1d2deda7f",
           "riotId": "KC N4RRATE#otp"
+        }
+      ]
+    },
+    {
+      "handle": "Nash",
+      "team": "Luminary Esport",
+      "teamCode": "LMNY",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "ar",
+      "accounts": [
+        {
+          "puuid": "a41bc844-0c64-590a-a454-0acce4074a8e",
+          "riotId": "nash#nooby"
         }
       ]
     },
@@ -4397,6 +5923,34 @@
       ]
     },
     {
+      "handle": "Neptunee",
+      "team": "Ghools Esports",
+      "teamCode": "GLS",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "fr",
+      "accounts": [
+        {
+          "puuid": "b15eb437-3676-52a1-90fc-1f0ae353111e",
+          "riotId": "GLS Neptunee#icy"
+        }
+      ]
+    },
+    {
+      "handle": "neqa",
+      "team": "Dark Passage",
+      "teamCode": "DP",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "8de333ab-fb7f-52f1-b90d-484139743198",
+          "riotId": "Neqa#SEFIR"
+        }
+      ]
+    },
+    {
       "handle": "nerve",
       "team": "Wildcard",
       "teamCode": "WC",
@@ -4439,6 +5993,34 @@
       ]
     },
     {
+      "handle": "Nevoy",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "670b8030-31cc-51c8-ba81-c335dd2422b4",
+          "riotId": "nevoy#2007"
+        }
+      ]
+    },
+    {
+      "handle": "Neyes",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "hr",
+      "accounts": [
+        {
+          "puuid": "ae4a0904-567a-519a-af40-c1cbe4046a05",
+          "riotId": "neyes#ebony"
+        }
+      ]
+    },
+    {
       "handle": "NGen",
       "team": "DRX",
       "teamCode": "DRX",
@@ -4463,6 +6045,20 @@
         {
           "puuid": "f6132ff0-e059-5c41-9b46-b0fc87408b1e",
           "riotId": "TE Nicc#0816"
+        }
+      ]
+    },
+    {
+      "handle": "Nicksz",
+      "team": "44 Team",
+      "teamCode": "44T",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "f65d16cb-8d03-5a55-a132-fa68ae8cd1f3",
+          "riotId": "nicksz#2010"
         }
       ]
     },
@@ -4509,6 +6105,20 @@
       ]
     },
     {
+      "handle": "niwt",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ua",
+      "accounts": [
+        {
+          "puuid": "13c770a6-815b-56e3-8f44-db86d0dd2c6b",
+          "riotId": "niwt#uswe"
+        }
+      ]
+    },
+    {
       "handle": "NIZ",
       "team": "Sharper Esports",
       "teamCode": "SHP",
@@ -4547,6 +6157,20 @@
         {
           "puuid": "4c3149ca-8ddf-5156-af4c-994e040f9081",
           "riotId": "SR Noia#lulu"
+        }
+      ]
+    },
+    {
+      "handle": "noke",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "ca",
+      "accounts": [
+        {
+          "puuid": "19d1e3a6-7579-53b7-aee7-dacdb301793c",
+          "riotId": "noke#nastx"
         }
       ]
     },
@@ -4635,6 +6259,48 @@
       ]
     },
     {
+      "handle": "Only1",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "kr",
+      "accounts": [
+        {
+          "puuid": "b0c261f5-f92b-58e5-ba0b-0e4869642596",
+          "riotId": "Only1#0613"
+        }
+      ]
+    },
+    {
+      "handle": "onob",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "cn",
+      "accounts": [
+        {
+          "puuid": "fa74f404-31c1-5813-8ecd-26225c6cbdd7",
+          "riotId": "onob#balk"
+        }
+      ]
+    },
+    {
+      "handle": "Opex",
+      "team": "GamerZ Esports",
+      "teamCode": "GZ",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "de",
+      "accounts": [
+        {
+          "puuid": "f926a805-dd4e-5b35-9928-04a41cb3dce4",
+          "riotId": "GZE Opex#381"
+        }
+      ]
+    },
+    {
       "handle": "oroni",
       "team": "BBL Esports",
       "teamCode": "BBL",
@@ -4673,6 +6339,20 @@
         {
           "puuid": "58090855-1228-53b8-9bae-d44357b4f189",
           "riotId": "poppinsguide com#BUY"
+        }
+      ]
+    },
+    {
+      "handle": "Pa1ka",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ru",
+      "accounts": [
+        {
+          "puuid": "9ac51339-edf8-5dbe-aaca-52e600292424",
+          "riotId": "pa1ka#1 7"
         }
       ]
     },
@@ -4733,6 +6413,20 @@
         {
           "puuid": "b6cb2c53-090e-543e-9bc3-8d1d4eb62217",
           "riotId": "FX Palla#mgg"
+        }
+      ]
+    },
+    {
+      "handle": "Paradox",
+      "team": "GodLike Esports",
+      "teamCode": "GODL",
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "in",
+      "accounts": [
+        {
+          "puuid": "3a747a2d-0bfd-5c99-9aae-ea4ded243715",
+          "riotId": "GODL Paradox#月 AˇK"
         }
       ]
     },
@@ -4923,6 +6617,20 @@
       ]
     },
     {
+      "handle": "Pryxi",
+      "team": "eSports Cologne",
+      "teamCode": "ECO",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ch",
+      "accounts": [
+        {
+          "puuid": "5d2a75f2-98f4-582d-9af3-9eac8cb3460e",
+          "riotId": "pryxi#1201"
+        }
+      ]
+    },
+    {
       "handle": "pryze",
       "team": "HOLY",
       "teamCode": "HOLY",
@@ -4947,6 +6655,20 @@
         {
           "puuid": "275dc1c5-dfac-596c-ade5-ec1784a345d1",
           "riotId": "SP PTC#mnr"
+        }
+      ]
+    },
+    {
+      "handle": "Puggy",
+      "team": "RIZON",
+      "teamCode": "RZN",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "se",
+      "accounts": [
+        {
+          "puuid": "2e386a72-ba95-5ca1-929a-87b2b01918ec",
+          "riotId": "puggy#2902"
         }
       ]
     },
@@ -5007,6 +6729,34 @@
       ]
     },
     {
+      "handle": "Qu1ckz",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ru",
+      "accounts": [
+        {
+          "puuid": "f1548041-4e1d-50b6-9572-a68194353ef0",
+          "riotId": "qu1ckz#0007"
+        }
+      ]
+    },
+    {
+      "handle": "R1seN",
+      "team": "Kryon Esports",
+      "teamCode": "KRN",
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "in",
+      "accounts": [
+        {
+          "puuid": "71564aaf-e9f9-5f6b-8254-fc62cee4d165",
+          "riotId": "r1seN#2309"
+        }
+      ]
+    },
+    {
       "handle": "raised",
       "team": "KRÜ Esports",
       "teamCode": "KRU",
@@ -5021,6 +6771,20 @@
       ]
     },
     {
+      "handle": "RAMEN",
+      "team": "Full House",
+      "teamCode": "FH",
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "ph",
+      "accounts": [
+        {
+          "puuid": "675372d5-9b48-5893-ab8f-feaa013efc9f",
+          "riotId": "RAMEN#aprl"
+        }
+      ]
+    },
+    {
       "handle": "Ramgi",
       "team": null,
       "teamCode": null,
@@ -5031,6 +6795,20 @@
         {
           "puuid": "664a07e8-f508-5ae7-b89a-60ec495c1b31",
           "riotId": "Ramgi#YeNa9"
+        }
+      ]
+    },
+    {
+      "handle": "RARE",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ua",
+      "accounts": [
+        {
+          "puuid": "8c31af28-fd69-5c88-b2e7-ee829032777b",
+          "riotId": "RARE#1kd"
         }
       ]
     },
@@ -5133,6 +6911,34 @@
       ]
     },
     {
+      "handle": "Rensz",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "943083d9-b194-568a-afda-753301baa0ce",
+          "riotId": "Rensz#star"
+        }
+      ]
+    },
+    {
+      "handle": "RESLYDE",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "vn",
+      "accounts": [
+        {
+          "puuid": "df6720a6-dc49-5e02-a776-0aff20334e70",
+          "riotId": "reslyde#exe"
+        }
+      ]
+    },
+    {
       "handle": "RgLM",
       "team": "RED Canids",
       "teamCode": "RED",
@@ -5147,6 +6953,34 @@
       ]
     },
     {
+      "handle": "riasu",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "dz",
+      "accounts": [
+        {
+          "puuid": "7698d413-ebee-5607-bfca-fe25d8194e7a",
+          "riotId": "Riasu#SENTI"
+        }
+      ]
+    },
+    {
+      "handle": "Rich",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "5c5aafd5-9846-5282-9a9b-7f9ca23ed103",
+          "riotId": "rich#felix"
+        }
+      ]
+    },
+    {
       "handle": "RieNs",
       "team": "Team Heretics",
       "teamCode": "TH",
@@ -5157,6 +6991,20 @@
         {
           "puuid": "0c22deed-51bb-5345-aae3-f35dbf8654b7",
           "riotId": "TH rienszin#TURK"
+        }
+      ]
+    },
+    {
+      "handle": "Ro0t",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "e924166e-d827-5add-8401-e3a6d26ed376",
+          "riotId": "Ro0t#123"
         }
       ]
     },
@@ -5357,6 +7205,34 @@
       ]
     },
     {
+      "handle": "SacrificE",
+      "team": "SCARZ",
+      "teamCode": "SZ",
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "kr",
+      "accounts": [
+        {
+          "puuid": "63d1154d-31a0-5ec6-a5be-6a63dc18cce9",
+          "riotId": "SZ SacrificE#SZWIN"
+        }
+      ]
+    },
+    {
+      "handle": "Saiz",
+      "team": "Pixel Lumina",
+      "teamCode": "PXL",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "es",
+      "accounts": [
+        {
+          "puuid": "3d900bc8-a710-5e2f-bb30-cd9124334d20",
+          "riotId": "Saiz#ARK"
+        }
+      ]
+    },
+    {
       "handle": "samed",
       "team": "CGN Esports",
       "teamCode": "CGN",
@@ -5367,6 +7243,34 @@
         {
           "puuid": "a453605e-c277-5380-b3f8-51a652a75724",
           "riotId": "CGN 42#mali"
+        }
+      ]
+    },
+    {
+      "handle": "Sanoj",
+      "team": "MIBR Academy",
+      "teamCode": "MIBRA",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "8a70e0f9-a50c-5116-9546-8a3dfd64a510",
+          "riotId": "sanoj#bre"
+        }
+      ]
+    },
+    {
+      "handle": "Satellite",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "ca",
+      "accounts": [
+        {
+          "puuid": "57f8b149-4877-576e-8083-6092af830df2",
+          "riotId": "satellite#1 1 1"
         }
       ]
     },
@@ -5437,6 +7341,20 @@
         {
           "puuid": "412a0cac-bc8b-5317-b7f5-bd27956e0d46",
           "riotId": "scales#sca"
+        }
+      ]
+    },
+    {
+      "handle": "ScelzeR",
+      "team": "eSports Cologne",
+      "teamCode": "ECO",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "de",
+      "accounts": [
+        {
+          "puuid": "77445fc8-e4bb-5f17-ab63-8a42285c3e63",
+          "riotId": "scelzer#777"
         }
       ]
     },
@@ -5525,6 +7443,48 @@
       ]
     },
     {
+      "handle": "Sevkaan",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "de",
+      "accounts": [
+        {
+          "puuid": "884466a3-4dbb-5d0d-b64b-cc3523c8c05e",
+          "riotId": "Sevkaan#0819"
+        }
+      ]
+    },
+    {
+      "handle": "Sferon",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "pl",
+      "accounts": [
+        {
+          "puuid": "5d154273-3590-5743-b2e2-229b7a6a590c",
+          "riotId": "Sferon#aaaa"
+        }
+      ]
+    },
+    {
+      "handle": "Sh0twell",
+      "team": "Rebirth Esports",
+      "teamCode": "RBE",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "cl",
+      "accounts": [
+        {
+          "puuid": "1b639278-0c0c-573a-8d16-aae5fd2e09b3",
+          "riotId": "sh0twell#333"
+        }
+      ]
+    },
+    {
       "handle": "sh0ut",
       "team": "PCIFIC Esports",
       "teamCode": "PCF",
@@ -5553,6 +7513,20 @@
       ]
     },
     {
+      "handle": "Shaimon",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "sk",
+      "accounts": [
+        {
+          "puuid": "9d3f3c49-2519-59e0-9cd3-2ab5d63b8e1a",
+          "riotId": "shaimon#333"
+        }
+      ]
+    },
+    {
       "handle": "Sharks",
       "team": "TYLOO",
       "teamCode": "TYL",
@@ -5567,6 +7541,20 @@
       ]
     },
     {
+      "handle": "shawz",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "us",
+      "accounts": [
+        {
+          "puuid": "9574f4af-e6db-5695-a2a2-464c4041c334",
+          "riotId": "shawz#000"
+        }
+      ]
+    },
+    {
       "handle": "Sheydos",
       "team": null,
       "teamCode": null,
@@ -5577,6 +7565,20 @@
         {
           "puuid": "fe7b0c51-a8ec-5151-a61c-3a89d9ee53bf",
           "riotId": "Sheydos#7777"
+        }
+      ]
+    },
+    {
+      "handle": "Shhhack",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "sk",
+      "accounts": [
+        {
+          "puuid": "135b8763-d3d8-5219-b21d-89af870cb355",
+          "riotId": "G2 shhhack#6966"
         }
       ]
     },
@@ -5693,6 +7695,20 @@
       ]
     },
     {
+      "handle": "Simplex",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "de",
+      "accounts": [
+        {
+          "puuid": "b94d0ad6-4d8a-5080-a227-f119139b0866",
+          "riotId": "GG Simplex#süper"
+        }
+      ]
+    },
+    {
       "handle": "Sitolui",
       "team": "FUSION Venezuela",
       "teamCode": "FSNVE",
@@ -5781,6 +7797,20 @@
       ]
     },
     {
+      "handle": "SmiLe",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "jp",
+      "accounts": [
+        {
+          "puuid": "69602f85-df41-5d38-9acc-e484646c6d1c",
+          "riotId": "SmiLe#すまいる"
+        }
+      ]
+    },
+    {
       "handle": "Smoggy",
       "team": "Bilibili Gaming",
       "teamCode": "BLG",
@@ -5809,6 +7839,20 @@
       ]
     },
     {
+      "handle": "Snowi",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "fi",
+      "accounts": [
+        {
+          "puuid": "8202c26f-3afd-58ae-8d24-34f930d8d490",
+          "riotId": "Snowi#2006"
+        }
+      ]
+    },
+    {
       "handle": "sociablee",
       "team": "Eternal Fire",
       "teamCode": "EF",
@@ -5819,6 +7863,20 @@
         {
           "puuid": "2b614024-431b-58d8-8096-983e2c96f3a8",
           "riotId": "EF sociablEE#k4t1l"
+        }
+      ]
+    },
+    {
+      "handle": "sogo",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "it",
+      "accounts": [
+        {
+          "puuid": "7e72c2fe-84e4-5066-8061-b51ff6dbdc92",
+          "riotId": "sogo ツ#pogo"
         }
       ]
     },
@@ -5847,6 +7905,20 @@
         {
           "puuid": "28bccc07-1105-5f75-9fae-3992a8661be0",
           "riotId": "PRX something#112"
+        }
+      ]
+    },
+    {
+      "handle": "Sonofcar",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "us",
+      "accounts": [
+        {
+          "puuid": "9a0711c0-7203-54ab-b819-05aed8b7a2b8",
+          "riotId": "sonofcar#11111"
         }
       ]
     },
@@ -5889,6 +7961,20 @@
         {
           "puuid": "5a7eadb3-a8d1-51e4-9b74-accd775391e3",
           "riotId": "soulcas#123"
+        }
+      ]
+    },
+    {
+      "handle": "Sp1ke",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ru",
+      "accounts": [
+        {
+          "puuid": "a477b079-5ef2-5895-a541-1f2481c00580",
+          "riotId": "Sp1ke#SKK"
         }
       ]
     },
@@ -5945,6 +8031,20 @@
         {
           "puuid": "76b3c483-800e-5255-b3e8-965b2ab09da4",
           "riotId": "TYLOO 안나#spl"
+        }
+      ]
+    },
+    {
+      "handle": "SPMAK",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "fi",
+      "accounts": [
+        {
+          "puuid": "f71e4687-fb74-55a9-a2b1-f590b2dcd928",
+          "riotId": "SPMAK#KPOP"
         }
       ]
     },
@@ -6131,6 +8231,34 @@
       ]
     },
     {
+      "handle": "Sultan",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "kz",
+      "accounts": [
+        {
+          "puuid": "bd477b16-6a5c-580d-a0a2-8ede0e0aabe8",
+          "riotId": "sultan#077"
+        }
+      ]
+    },
+    {
+      "handle": "sulunist",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "pl",
+      "accounts": [
+        {
+          "puuid": "14255703-cf3f-56c4-b883-4310cda0e683",
+          "riotId": "sulunist#4WB"
+        }
+      ]
+    },
+    {
       "handle": "sunfloweR",
       "team": "TYLOO",
       "teamCode": "TYL",
@@ -6197,6 +8325,20 @@
         {
           "puuid": "6ab12b42-de06-53e1-b1e0-c25b5120da3b",
           "riotId": "NOVA swagzor#shnq"
+        }
+      ]
+    },
+    {
+      "handle": "Sword",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "it",
+      "accounts": [
+        {
+          "puuid": "5ce7c506-c597-5fe7-8c40-09e251ce610c",
+          "riotId": "golden leaves#sword"
         }
       ]
     },
@@ -6285,6 +8427,48 @@
       ]
     },
     {
+      "handle": "Tarbosh",
+      "team": "R8 Esports",
+      "teamCode": "R8",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "eg",
+      "accounts": [
+        {
+          "puuid": "584ea6f8-6eb0-59e6-a350-6eb8ff60c604",
+          "riotId": "R8 Tarbosh#Ringo"
+        }
+      ]
+    },
+    {
+      "handle": "Tdawgg",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "us",
+      "accounts": [
+        {
+          "puuid": "a85a3d2e-63bd-5301-8689-d20cf9c11d88",
+          "riotId": "TDAWGG on TWITCH#XITER"
+        }
+      ]
+    },
+    {
+      "handle": "Tenkai",
+      "team": "R8 Esports",
+      "teamCode": "R8",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "se",
+      "accounts": [
+        {
+          "puuid": "5fddd19c-4c3d-53d8-8833-cb568cf0bea9",
+          "riotId": "tenkai#3D2Y"
+        }
+      ]
+    },
+    {
       "handle": "TenTen",
       "team": "QT DIG∞",
       "teamCode": "QT",
@@ -6313,6 +8497,20 @@
       ]
     },
     {
+      "handle": "Terrox",
+      "team": "GamerZ Esports",
+      "teamCode": "GZ",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "de",
+      "accounts": [
+        {
+          "puuid": "d19cec4d-632c-56c6-b2c1-84d742f7d585",
+          "riotId": "Terrox#007"
+        }
+      ]
+    },
+    {
       "handle": "Tesseract",
       "team": "Oasis Gaming",
       "teamCode": "OAS",
@@ -6337,6 +8535,34 @@
         {
           "puuid": "58cc434f-3b75-5546-845d-c97fd5104b65",
           "riotId": "tex#sofia"
+        }
+      ]
+    },
+    {
+      "handle": "Thander",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "rs",
+      "accounts": [
+        {
+          "puuid": "6060381e-5e68-53a0-8615-214db661ff8f",
+          "riotId": "Thander#JESUS"
+        }
+      ]
+    },
+    {
+      "handle": "Theory",
+      "team": "BonBonBum Contra",
+      "teamCode": "BBC",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "co",
+      "accounts": [
+        {
+          "puuid": "c92db938-bd40-5186-8c2d-a531281f2c8a",
+          "riotId": "Theory#1524"
         }
       ]
     },
@@ -6393,6 +8619,20 @@
         {
           "puuid": "548830cb-5c73-5140-8846-e51eda21bb66",
           "riotId": "100T Timotino#2007"
+        }
+      ]
+    },
+    {
+      "handle": "Tisora",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "4e75fa3d-69ea-51bc-b795-ca0217d43df1",
+          "riotId": "tisora#zzz"
         }
       ]
     },
@@ -6467,6 +8707,34 @@
       ]
     },
     {
+      "handle": "TORONTO",
+      "team": "SAGAZ",
+      "teamCode": "SGZ",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "1d765335-98a6-5003-bf30-3a5fae049fe7",
+          "riotId": "TORONTO#lulu"
+        }
+      ]
+    },
+    {
+      "handle": "Trayard",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "fr",
+      "accounts": [
+        {
+          "puuid": "7ab17021-b845-5834-97d2-fc2cf030847b",
+          "riotId": "Trayard#plniv"
+        }
+      ]
+    },
+    {
       "handle": "trent",
       "team": "G2 Esports",
       "teamCode": "G2",
@@ -6477,6 +8745,34 @@
         {
           "puuid": "54d1c735-ddd5-5cad-b1bf-f226506d4603",
           "riotId": "G2 trent#habib"
+        }
+      ]
+    },
+    {
+      "handle": "Troizyyy",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "ua",
+      "accounts": [
+        {
+          "puuid": "eecb2aa5-0c72-55f2-94e9-a9b060674a3d",
+          "riotId": "troizyyy#DTEK"
+        }
+      ]
+    },
+    {
+      "handle": "tsägä",
+      "team": "OnlyFins",
+      "teamCode": "OF",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "fi",
+      "accounts": [
+        {
+          "puuid": "26d601cd-7c96-5e5f-8335-4c9a7b7a8a4f",
+          "riotId": "tsägä#幸せになる"
         }
       ]
     },
@@ -6523,6 +8819,20 @@
       ]
     },
     {
+      "handle": "UNFAKE",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "pl",
+      "accounts": [
+        {
+          "puuid": "4ee59459-82fd-5028-9569-263eb946679e",
+          "riotId": "UNFAKE#unf"
+        }
+      ]
+    },
+    {
       "handle": "v1nny",
       "team": null,
       "teamCode": null,
@@ -6547,6 +8857,34 @@
         {
           "puuid": "62c3f894-f1b4-54ea-8b79-d788674a09bc",
           "riotId": "FNATIC valyn#B2TB"
+        }
+      ]
+    },
+    {
+      "handle": "Vandeta",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "eg",
+      "accounts": [
+        {
+          "puuid": "96fce708-3f34-54bf-b23a-8b7c2da56a43",
+          "riotId": "R8 Vandeta#420"
+        }
+      ]
+    },
+    {
+      "handle": "VASQUEZ",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "11df2455-10f8-57ca-b996-c71f912bf551",
+          "riotId": "VASQUEZ#0000"
         }
       ]
     },
@@ -6621,6 +8959,20 @@
       ]
     },
     {
+      "handle": "vinizin",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "cfb68021-9cb8-5cc7-b839-9de0694afd66",
+          "riotId": "vinizin#nolov"
+        }
+      ]
+    },
+    {
       "handle": "Virtyy",
       "team": null,
       "teamCode": null,
@@ -6663,6 +9015,20 @@
       ]
     },
     {
+      "handle": "Vurtex",
+      "team": "HGE Esports",
+      "teamCode": "HGE",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "it",
+      "accounts": [
+        {
+          "puuid": "fe3d51c4-e48c-50b3-a0cb-8c45a7d5567f",
+          "riotId": "VURTEX#095"
+        }
+      ]
+    },
+    {
       "handle": "waddle",
       "team": "UCAM Esports",
       "teamCode": "UCAM",
@@ -6687,6 +9053,20 @@
         {
           "puuid": "d59e472c-49b6-5ad6-b5b4-b24f0f6e6fd5",
           "riotId": "JL WanZeru#011"
+        }
+      ]
+    },
+    {
+      "handle": "Waved",
+      "team": "MIBR GC",
+      "teamCode": "MG",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "730c5acb-cd31-5136-951f-f593bc92992f",
+          "riotId": "MIBR waved#ema"
         }
       ]
     },
@@ -6729,6 +9109,20 @@
         {
           "puuid": "ebb8d3ed-b85c-5141-b89f-84cad4b6a167",
           "riotId": "welyy#www"
+        }
+      ]
+    },
+    {
+      "handle": "WerlasS",
+      "team": "Galatasaray Esports",
+      "teamCode": "GS",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "48cea567-c83d-546c-b803-4c5d052db60d",
+          "riotId": "GS WerlasS#POWER"
         }
       ]
     },
@@ -6831,6 +9225,20 @@
       ]
     },
     {
+      "handle": "Woddy",
+      "team": "St. Clair College",
+      "teamCode": "SCC",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "br",
+      "accounts": [
+        {
+          "puuid": "7b525708-2893-56f8-9ca2-1449589fe284",
+          "riotId": "woddy#msz"
+        }
+      ]
+    },
+    {
       "handle": "Wolfen",
       "team": "CGN Esports",
       "teamCode": "CGN",
@@ -6883,6 +9291,20 @@
         {
           "puuid": "2f999667-bb46-5bbd-95ed-ccb7d1293559",
           "riotId": "WIP wtex21#2121"
+        }
+      ]
+    },
+    {
+      "handle": "XaiinZ",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "jo",
+      "accounts": [
+        {
+          "puuid": "a4bbd1bf-d789-5b7f-90b9-d28555d37ac9",
+          "riotId": "XaiinZ 消沈#Spray"
         }
       ]
     },
@@ -6999,6 +9421,20 @@
       ]
     },
     {
+      "handle": "Xizen",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "kr",
+      "accounts": [
+        {
+          "puuid": "63242dea-bb3d-5424-b37a-d460c313f574",
+          "riotId": "x s#xizen"
+        }
+      ]
+    },
+    {
       "handle": "xlele",
       "team": "FunPlus Phoenix",
       "teamCode": "FPX",
@@ -7069,6 +9505,20 @@
       ]
     },
     {
+      "handle": "Xuss",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "pl",
+      "accounts": [
+        {
+          "puuid": "2fdfee0a-8e15-55c9-be5f-2bf663c983ff",
+          "riotId": "xuss#1234"
+        }
+      ]
+    },
+    {
       "handle": "xYU",
       "team": null,
       "teamCode": null,
@@ -7079,6 +9529,20 @@
         {
           "puuid": "1197a195-ddbd-5e4c-af9b-96a2874771a4",
           "riotId": "豪之巅傲世间斩尽伪豪灭九天#抖音xYU"
+        }
+      ]
+    },
+    {
+      "handle": "Yasiek",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "pl",
+      "accounts": [
+        {
+          "puuid": "f86fbc53-a647-5f27-b561-b872881a9f83",
+          "riotId": "GX yasiek#BONK"
         }
       ]
     },
@@ -7111,6 +9575,20 @@
       ]
     },
     {
+      "handle": "Yehia",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "eg",
+      "accounts": [
+        {
+          "puuid": "c6a2a91a-cc1e-5f48-9b50-441219543590",
+          "riotId": "Yehia#3ebs"
+        }
+      ]
+    },
+    {
       "handle": "yetujey",
       "team": "FUT Esports",
       "teamCode": "FUT",
@@ -7139,6 +9617,20 @@
       ]
     },
     {
+      "handle": "Yohpa",
+      "team": "F9 EICAR",
+      "teamCode": "F9",
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "fr",
+      "accounts": [
+        {
+          "puuid": "d3bc7038-0565-5b83-8fb6-43a0cbf3da31",
+          "riotId": "F9 Yohpa#961"
+        }
+      ]
+    },
+    {
       "handle": "yoman",
       "team": null,
       "teamCode": null,
@@ -7163,6 +9655,20 @@
         {
           "puuid": "97f17224-12f6-5a67-a565-91e2265786d9",
           "riotId": "DRX Yong#V S"
+        }
+      ]
+    },
+    {
+      "handle": "Yota",
+      "team": "TEAM SEIBI",
+      "teamCode": "SIB",
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "jp",
+      "accounts": [
+        {
+          "puuid": "53a21897-2c16-5f57-b6a1-ca5c8166e04b",
+          "riotId": "Yota#2008"
         }
       ]
     },
@@ -7293,6 +9799,20 @@
       ]
     },
     {
+      "handle": "Zanks",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "us",
+      "accounts": [
+        {
+          "puuid": "cfd60b33-b0eb-5a78-a091-ba47b98c2eed",
+          "riotId": "YDG zanks#16yr"
+        }
+      ]
+    },
+    {
       "handle": "zap",
       "team": "Elevate",
       "teamCode": "ELV",
@@ -7353,6 +9873,20 @@
       ]
     },
     {
+      "handle": "zenox",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "eg",
+      "accounts": [
+        {
+          "puuid": "eb893c06-4817-5480-bb93-4b70cab7139b",
+          "riotId": "ZENOX#CAIRO"
+        }
+      ]
+    },
+    {
       "handle": "zerona",
       "team": "Wildcard",
       "teamCode": "WC",
@@ -7385,6 +9919,48 @@
       ]
     },
     {
+      "handle": "Zexy",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "kr",
+      "accounts": [
+        {
+          "puuid": "adfcbbfb-1d9e-5e27-b282-b3a9840cae29",
+          "riotId": "zexy kłlled you#FATE"
+        }
+      ]
+    },
+    {
+      "handle": "Zey",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "sa",
+      "accounts": [
+        {
+          "puuid": "0aa5a247-5bc9-53ac-9593-e824b7f113ea",
+          "riotId": "zeytr0st#zey"
+        }
+      ]
+    },
+    {
+      "handle": "ZMART",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "dz",
+      "accounts": [
+        {
+          "puuid": "8ffa9a44-d0b5-5200-b041-e4033afa2c8c",
+          "riotId": "zMART#ALG"
+        }
+      ]
+    },
+    {
       "handle": "ZmjjKK",
       "team": "Xi Lai Gaming",
       "teamCode": "XLG",
@@ -7409,6 +9985,20 @@
         {
           "puuid": "e7ebdaa0-54ad-577d-9081-2f38c25173f2",
           "riotId": "Zoestol#akame"
+        }
+      ]
+    },
+    {
+      "handle": "ztmonarch",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "tr",
+      "accounts": [
+        {
+          "puuid": "975d7a59-6350-5c39-9664-f4df02aa80be",
+          "riotId": "ztmonarch#momo"
         }
       ]
     },
