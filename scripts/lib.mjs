@@ -221,4 +221,5 @@ export const LIQUIPEDIA_PAGES = {
   florescent: ['Florescent'], // Ava Eugene: listed as Canadian on Liquipedia
   Mephisto: ['Mephisto05'],
   styr0n: ['STYRON'],
+  heybay: ['HeiB'], // HeiB on Liquipedia (Heybay redirects there)
 };
