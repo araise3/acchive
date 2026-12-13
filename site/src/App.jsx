@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { ArrowUpRightIcon, GlobeIcon, ListIcon, SearchIcon, SearchXIcon, UsersIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader } from "@/components/ui/card";
@@ -18,6 +18,7 @@ import { PlayersTable, firstSortDir, sortPlayers } from "@/components/PlayersTab
 import { SuggestDialog } from "@/components/SuggestDialog";
 import { TeamsView } from "@/components/TeamsView";
 import { RegionLabel } from "@/components/RegionLogo";
+import { cn } from "@/lib/utils";
 import { REGIONS, countriesOf, filterPlayers, prepare, teamsOf } from "@/lib/players";
 
 const PAGE_SIZE = 50;
@@ -89,6 +90,39 @@ function NoResults({ term }) {
         </SuggestDialog>
       </EmptyContent>
     </Empty>
+  );
+}
+
+// The Players/Teams highlight: one pill under the triggers that slides to the active one. It
+// follows the trigger's size too (the labels differ in width), and doesn't slide on first paint.
+// It sits inside the list and measures through its own parent (a child's effects run before the
+// parent's ref is attached).
+function TabsHighlight({ value }) {
+  const self = useRef(null);
+  const [box, setBox] = useState(null);
+  useLayoutEffect(() => {
+    const list = self.current?.parentElement;
+    if (!list) return;
+    const measure = () => {
+      const el = list.querySelector('[role="tab"][data-state="active"]');
+      if (el) setBox((prev) => ({ left: el.offsetLeft, width: el.offsetWidth, animate: prev !== null }));
+    };
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(list);
+    return () => ro.disconnect();
+  }, [value]);
+  return (
+    <span
+      ref={self}
+      aria-hidden="true"
+      className={cn(
+        "pointer-events-none absolute inset-y-0.5 left-0 rounded-md bg-muted dark:bg-input",
+        !box && "invisible",
+        box?.animate && "motion-safe:transition-[translate,width] motion-safe:duration-200 motion-safe:ease-(--ease-out)"
+      )}
+      style={box ? { translate: `${box.left}px 0`, width: box.width } : undefined}
+    />
   );
 }
 
@@ -230,12 +264,13 @@ export default function App() {
             </InputGroup>
 
             <div className="flex flex-wrap items-center gap-2">
-              <TabsList className="border border-input bg-transparent p-0.5 group-data-horizontal/tabs:h-9 dark:bg-input/30">
+              <TabsList className="relative border border-input bg-transparent p-0.5 group-data-horizontal/tabs:h-9 dark:bg-input/30">
+                <TabsHighlight value={view} />
                 {[["players", ListIcon, "Players"], ["teams", UsersIcon, "Teams"]].map(([value, Icon, label]) => (
                   <TabsTrigger
                     key={value}
                     value={value}
-                    className="h-full rounded-md px-2.5 font-normal data-active:bg-muted data-active:shadow-none dark:data-active:border-transparent dark:data-active:bg-input"
+                    className="relative h-full rounded-md px-2.5 font-normal data-active:bg-transparent data-active:shadow-none dark:data-active:border-transparent dark:data-active:bg-transparent"
                   >
                     <Icon />{label}
                   </TabsTrigger>
