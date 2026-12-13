@@ -1,6 +1,6 @@
 // Writes src/lib/peaks.json, the per-account peak ranks the site shows in its Peak RR column,
-// from the repository's pro-players-with-peaks.json (made by resolve-peaks.mjs). Keyed by puuid,
-// so it keeps working when a player is renamed or the list gains players without a peak yet.
+// from the repository's pro-players-with-peaks.json (made by scripts/resolve-peaks.mjs). Keyed by
+// puuid, so it keeps working when a player is renamed or the list gains players without a peak yet.
 //
 //   node scripts/peaks.mjs [path/to/pro-players-with-peaks.json]
 

@@ -1,0 +1,52 @@
+name: Peaks
+
+# Resolves every listed account's lifetime peak rank + RR from tracker.gg
+# (scripts/resolve-peaks.mjs, 2 s cadence, resumable via peak-results.jsonl) and regenerates
+# site/src/lib/peaks.json for the site's Peak column. Commits whatever changed back to main; an
+# unchanged run commits nothing. Runs every day, when players.json changes (new pros get their
+# peaks soon after being listed), and by hand.
+on:
+  schedule:
+    - cron: "47 5 * * *"
+  push:
+    branches: [main]
+    paths: [players.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: peaks
+  cancel-in-progress: false
+
+jobs:
+  peaks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Resolve peaks for the pro list
+        run: node scripts/resolve-peaks.mjs
+
+      - name: Resolve peaks for players-missing-peaks.json
+        run: node scripts/resolve-peaks.mjs --in players-missing-peaks.json --out players-missing-peaks-with-peaks.json
+
+      - name: Rebuild the site's peaks.json
+        run: node site/scripts/peaks.mjs
+
+      - name: Commit changed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add peak-results.jsonl pro-players-with-peaks.json players-missing-peaks-with-peaks.json site/src/lib/peaks.json
+          if git diff --cached --quiet; then
+            echo "No peak changes; nothing to commit."
+          else
+            git commit -m "Peak data refresh ($(date -u +%Y-%m-%d))"
+            git push
+          fi

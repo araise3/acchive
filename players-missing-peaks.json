@@ -1,0 +1,454 @@
+{
+  "generatedAt": "2026-12-13T00:48:03.474Z",
+  "riotIdsUpdatedAt": "2026-12-12T22:47:06.051Z",
+  "players": [
+    {
+      "handle": "AAK",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "ac166e98-39ef-5033-bda4-81a4781e2d95",
+          "riotId": "cuba#1200"
+        }
+      ]
+    },
+    {
+      "handle": "cb",
+      "team": "Nova Esports",
+      "teamCode": "NOVA",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "22d23163-21f8-5999-afb4-8b82523f3368",
+          "riotId": "NOVA гопник#人中龙凤"
+        }
+      ]
+    },
+    {
+      "handle": "Flex1n",
+      "team": "Dragon Ranger Gaming",
+      "teamCode": "DRG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "580079fb-b682-571b-a5e0-728663ee264f",
+          "riotId": "lost control#flex"
+        }
+      ]
+    },
+    {
+      "handle": "Flora",
+      "team": "Dplus",
+      "teamCode": "DK",
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "KR",
+      "accounts": [
+        {
+          "puuid": "9daca8d7-a2ba-5d5e-8e3a-9aee490f282d",
+          "riotId": "DK Flora#2006"
+        }
+      ]
+    },
+    {
+      "handle": "gin",
+      "team": "HAM TIME",
+      "teamCode": "HAM",
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "VN",
+      "accounts": [
+        {
+          "puuid": "980525eb-5f8b-55d2-ae50-ccfd87a7dc1c",
+          "riotId": "gin#0523"
+        }
+      ]
+    },
+    {
+      "handle": "hfmi0dzjc9",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "69b6fdb4-8f54-590a-85b5-f931e602035c",
+          "riotId": "SEMIFORMALPLAYER#noob"
+        }
+      ]
+    },
+    {
+      "handle": "JaebiN",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "KR",
+      "accounts": [
+        {
+          "puuid": "0bd9783d-7a23-518d-8f9e-e58e42565d2b",
+          "riotId": "plplpnm#이재빈"
+        }
+      ]
+    },
+    {
+      "handle": "Kai",
+      "team": "Trace Esports",
+      "teamCode": "TE",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "ee204c5d-591e-5ba6-82d2-a841f825e26e",
+          "riotId": "街仔头的王#511"
+        }
+      ]
+    },
+    {
+      "handle": "Knight",
+      "team": "Bilibili Gaming",
+      "teamCode": "BLG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "a1f1c4a7-3959-5f4f-a007-e7be367877f0",
+          "riotId": "XANTARES#QaQ"
+        }
+      ]
+    },
+    {
+      "handle": "Kushy",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "ID",
+      "accounts": [
+        {
+          "puuid": "980e8089-534b-578d-839e-06065067ebe1",
+          "riotId": "Vigil#Pray"
+        }
+      ]
+    },
+    {
+      "handle": "leo",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "se",
+      "accounts": [
+        {
+          "puuid": "071bf090-cbc0-5496-850b-1b5ae7a79f25",
+          "riotId": "Leo#janne"
+        }
+      ]
+    },
+    {
+      "handle": "Levius",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "a1ddefbd-9d20-55fd-b4e1-277b520abf5b",
+          "riotId": "CryCryCry#lulu"
+        }
+      ]
+    },
+    {
+      "handle": "Midi",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "fb10ee58-ab56-56cb-952e-73ef132260a7",
+          "riotId": "RUSTPROGAMER#133"
+        }
+      ]
+    },
+    {
+      "handle": "nephh",
+      "team": "Bilibili Gaming",
+      "teamCode": "BLG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "SG",
+      "accounts": [
+        {
+          "puuid": "b6948b7f-0913-575e-a89b-a7c1b095af66",
+          "riotId": "Tom Riddle#milky"
+        }
+      ]
+    },
+    {
+      "handle": "NGen",
+      "team": "DRX",
+      "teamCode": "DRX",
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "KR",
+      "accounts": [
+        {
+          "puuid": "d1f4713b-7f87-5a02-a9f0-68468b8480b6",
+          "riotId": "DRX NGen#1213"
+        }
+      ]
+    },
+    {
+      "handle": "nobody",
+      "team": "Trace Esports",
+      "teamCode": "TE",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "921060ad-b714-50a4-8586-1a6bc37526c3",
+          "riotId": "保持干燥#干干干"
+        }
+      ]
+    },
+    {
+      "handle": "Ramgi",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "KR",
+      "accounts": [
+        {
+          "puuid": "664a07e8-f508-5ae7-b89a-60ec495c1b31",
+          "riotId": "Ramgi#YeNa9"
+        }
+      ]
+    },
+    {
+      "handle": "rushia",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "8f5b7f52-4974-5ca5-a9b6-30c3936a5083",
+          "riotId": "P A I N 1997#LOV3"
+        }
+      ]
+    },
+    {
+      "handle": "Scales",
+      "team": "Any Questions Gaming",
+      "teamCode": "AQG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "412a0cac-bc8b-5317-b7f5-bd27956e0d46",
+          "riotId": "scales#sca"
+        }
+      ]
+    },
+    {
+      "handle": "Sharks",
+      "team": "TYLOO",
+      "teamCode": "TYL",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "43835372-de1f-5c08-a5c3-62f615874610",
+          "riotId": "TYLOO advent259#999"
+        }
+      ]
+    },
+    {
+      "handle": "SiuFatBB",
+      "team": "TYLOO",
+      "teamCode": "TYL",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "HK",
+      "accounts": [
+        {
+          "puuid": "b033af39-c518-5d0b-82fd-3a781afb75a7",
+          "riotId": "TYLOO S 주인#panda"
+        }
+      ]
+    },
+    {
+      "handle": "skuba",
+      "team": "NRG",
+      "teamCode": "NRG",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "US",
+      "accounts": [
+        {
+          "puuid": "00904b25-8b37-56cf-b257-ca1b656b9c50",
+          "riotId": "GETONROBLOX#sss"
+        }
+      ]
+    },
+    {
+      "handle": "slowly",
+      "team": "TYLOO",
+      "teamCode": "TYL",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "d386d74b-260e-5c51-bd05-c35e65d6885f",
+          "riotId": "在哪在哪我的唤水剑#2020"
+        }
+      ]
+    },
+    {
+      "handle": "Smoggy",
+      "team": "Bilibili Gaming",
+      "teamCode": "BLG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "2b7111a2-6164-5e98-87b7-fcf37478fef6",
+          "riotId": "商心慈#268"
+        }
+      ]
+    },
+    {
+      "handle": "SpiritZ1",
+      "team": "Dragon Ranger Gaming",
+      "teamCode": "DRG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "TW",
+      "accounts": [
+        {
+          "puuid": "daf9a7b9-9d07-5475-a25b-b93c4e2b3a32",
+          "riotId": "kyousuke#spz1"
+        }
+      ]
+    },
+    {
+      "handle": "stew",
+      "team": "EDward Gaming",
+      "teamCode": "EDG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "KR",
+      "accounts": [
+        {
+          "puuid": "4673746b-aa0c-5074-b5af-aa0994a3e06e",
+          "riotId": "X fiore#lala"
+        }
+      ]
+    },
+    {
+      "handle": "supamen",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "us",
+      "accounts": [
+        {
+          "puuid": "9793a4e2-c3ab-5479-a4a3-6f323bde3671",
+          "riotId": "supamen#612"
+        }
+      ]
+    },
+    {
+      "handle": "swagzor",
+      "team": "Nova Esports",
+      "teamCode": "NOVA",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "RU",
+      "accounts": [
+        {
+          "puuid": "6ab12b42-de06-53e1-b1e0-c25b5120da3b",
+          "riotId": "NOVA swagzor#shnq"
+        }
+      ]
+    },
+    {
+      "handle": "vora",
+      "team": "100 Thieves",
+      "teamCode": "100T",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "CA",
+      "accounts": [
+        {
+          "puuid": "e8cddaf0-2328-5c06-bd22-1abddd4587dc",
+          "riotId": "kadeem alford 1#1111"
+        }
+      ]
+    },
+    {
+      "handle": "whzy",
+      "team": "Bilibili Gaming",
+      "teamCode": "BLG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "6773c376-874c-53fc-b15c-72c812835e7b",
+          "riotId": "NOWIMBECOMEDEATH#BLG"
+        }
+      ]
+    },
+    {
+      "handle": "xRan",
+      "team": "Havoc & Yonder",
+      "teamCode": "HYG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "fa224807-9964-5962-af4d-4c9e77590492",
+          "riotId": "u mom boyfriend#yyyyy"
+        }
+      ]
+    },
+    {
+      "handle": "YoungX",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "075cb43c-e68a-5d34-9a3b-d567dc2ef3bf",
+          "riotId": "겨울 YoungX#너무추워요"
+        }
+      ]
+    }
+  ]
+}

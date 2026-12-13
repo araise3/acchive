@@ -1,0 +1,900 @@
+{
+  "generatedAt": "2026-12-13T00:48:03.474Z",
+  "riotIdsUpdatedAt": "2026-12-12T22:47:06.051Z",
+  "players": [
+    {
+      "handle": "AAK",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "ac166e98-39ef-5033-bda4-81a4781e2d95",
+          "riotId": "cuba#1200",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 866,
+            "act": "EPISODE 7: ACT III"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 866,
+        "act": "EPISODE 7: ACT III"
+      },
+      "peakRiotId": "cuba#1200",
+      "peakPuuid": "ac166e98-39ef-5033-bda4-81a4781e2d95"
+    },
+    {
+      "handle": "cb",
+      "team": "Nova Esports",
+      "teamCode": "NOVA",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "22d23163-21f8-5999-afb4-8b82523f3368",
+          "riotId": "NOVA гопник#人中龙凤",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1040,
+            "act": "EPISODE 9: ACT I"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1040,
+        "act": "EPISODE 9: ACT I"
+      },
+      "peakRiotId": "NOVA гопник#人中龙凤",
+      "peakPuuid": "22d23163-21f8-5999-afb4-8b82523f3368"
+    },
+    {
+      "handle": "Flex1n",
+      "team": "Dragon Ranger Gaming",
+      "teamCode": "DRG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "580079fb-b682-571b-a5e0-728663ee264f",
+          "riotId": "lost control#flex",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1018,
+            "act": "EPISODE 7: ACT I"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1018,
+        "act": "EPISODE 7: ACT I"
+      },
+      "peakRiotId": "lost control#flex",
+      "peakPuuid": "580079fb-b682-571b-a5e0-728663ee264f"
+    },
+    {
+      "handle": "Flora",
+      "team": "Dplus",
+      "teamCode": "DK",
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "KR",
+      "accounts": [
+        {
+          "puuid": "9daca8d7-a2ba-5d5e-8e3a-9aee490f282d",
+          "riotId": "DK Flora#2006",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1087,
+            "act": "V26: ACT V"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1087,
+        "act": "V26: ACT V"
+      },
+      "peakRiotId": "DK Flora#2006",
+      "peakPuuid": "9daca8d7-a2ba-5d5e-8e3a-9aee490f282d"
+    },
+    {
+      "handle": "gin",
+      "team": "HAM TIME",
+      "teamCode": "HAM",
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "VN",
+      "accounts": [
+        {
+          "puuid": "980525eb-5f8b-55d2-ae50-ccfd87a7dc1c",
+          "riotId": "gin#0523",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1153,
+            "act": "EPISODE 8: ACT III"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1153,
+        "act": "EPISODE 8: ACT III"
+      },
+      "peakRiotId": "gin#0523",
+      "peakPuuid": "980525eb-5f8b-55d2-ae50-ccfd87a7dc1c"
+    },
+    {
+      "handle": "hfmi0dzjc9",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "69b6fdb4-8f54-590a-85b5-f931e602035c",
+          "riotId": "SEMIFORMALPLAYER#noob",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 814,
+            "act": "V26: ACT I"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 814,
+        "act": "V26: ACT I"
+      },
+      "peakRiotId": "SEMIFORMALPLAYER#noob",
+      "peakPuuid": "69b6fdb4-8f54-590a-85b5-f931e602035c"
+    },
+    {
+      "handle": "JaebiN",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "KR",
+      "accounts": [
+        {
+          "puuid": "0bd9783d-7a23-518d-8f9e-e58e42565d2b",
+          "riotId": "plplpnm#이재빈",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 875,
+            "act": "V26: ACT V"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 875,
+        "act": "V26: ACT V"
+      },
+      "peakRiotId": "plplpnm#이재빈",
+      "peakPuuid": "0bd9783d-7a23-518d-8f9e-e58e42565d2b"
+    },
+    {
+      "handle": "Kai",
+      "team": "Trace Esports",
+      "teamCode": "TE",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "ee204c5d-591e-5ba6-82d2-a841f825e26e",
+          "riotId": "街仔头的王#511",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 859,
+            "act": "V26: ACT VI"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 859,
+        "act": "V26: ACT VI"
+      },
+      "peakRiotId": "街仔头的王#511",
+      "peakPuuid": "ee204c5d-591e-5ba6-82d2-a841f825e26e"
+    },
+    {
+      "handle": "Knight",
+      "team": "Bilibili Gaming",
+      "teamCode": "BLG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "a1f1c4a7-3959-5f4f-a007-e7be367877f0",
+          "riotId": "XANTARES#QaQ",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1171,
+            "act": "EPISODE 7: ACT II"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1171,
+        "act": "EPISODE 7: ACT II"
+      },
+      "peakRiotId": "XANTARES#QaQ",
+      "peakPuuid": "a1f1c4a7-3959-5f4f-a007-e7be367877f0"
+    },
+    {
+      "handle": "Kushy",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "ID",
+      "accounts": [
+        {
+          "puuid": "980e8089-534b-578d-839e-06065067ebe1",
+          "riotId": "Vigil#Pray",
+          "peak": null,
+          "peakStatus": "private",
+          "peakWhy": "no peak-rating segment; website source: privacy=premier"
+        }
+      ],
+      "peak": null,
+      "peakRiotId": null,
+      "peakPuuid": null
+    },
+    {
+      "handle": "leo",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "se",
+      "accounts": [
+        {
+          "puuid": "071bf090-cbc0-5496-850b-1b5ae7a79f25",
+          "riotId": "Leo#janne",
+          "peak": null,
+          "peakStatus": "private",
+          "peakWhy": "no peak-rating segment; website source: privacy=premier"
+        }
+      ],
+      "peak": null,
+      "peakRiotId": null,
+      "peakPuuid": null
+    },
+    {
+      "handle": "Levius",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "a1ddefbd-9d20-55fd-b4e1-277b520abf5b",
+          "riotId": "CryCryCry#lulu",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 778,
+            "act": "EPISODE 9: ACT II"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 778,
+        "act": "EPISODE 9: ACT II"
+      },
+      "peakRiotId": "CryCryCry#lulu",
+      "peakPuuid": "a1ddefbd-9d20-55fd-b4e1-277b520abf5b"
+    },
+    {
+      "handle": "Midi",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "fb10ee58-ab56-56cb-952e-73ef132260a7",
+          "riotId": "RUSTPROGAMER#133",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 735,
+            "act": "EPISODE 6: ACT III"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 735,
+        "act": "EPISODE 6: ACT III"
+      },
+      "peakRiotId": "RUSTPROGAMER#133",
+      "peakPuuid": "fb10ee58-ab56-56cb-952e-73ef132260a7"
+    },
+    {
+      "handle": "nephh",
+      "team": "Bilibili Gaming",
+      "teamCode": "BLG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "SG",
+      "accounts": [
+        {
+          "puuid": "b6948b7f-0913-575e-a89b-a7c1b095af66",
+          "riotId": "Tom Riddle#milky",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 882,
+            "act": "EPISODE 3: ACT III"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 882,
+        "act": "EPISODE 3: ACT III"
+      },
+      "peakRiotId": "Tom Riddle#milky",
+      "peakPuuid": "b6948b7f-0913-575e-a89b-a7c1b095af66"
+    },
+    {
+      "handle": "NGen",
+      "team": "DRX",
+      "teamCode": "DRX",
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "KR",
+      "accounts": [
+        {
+          "puuid": "d1f4713b-7f87-5a02-a9f0-68468b8480b6",
+          "riotId": "DRX NGen#1213",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 984,
+            "act": "V26: ACT V"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 984,
+        "act": "V26: ACT V"
+      },
+      "peakRiotId": "DRX NGen#1213",
+      "peakPuuid": "d1f4713b-7f87-5a02-a9f0-68468b8480b6"
+    },
+    {
+      "handle": "nobody",
+      "team": "Trace Esports",
+      "teamCode": "TE",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "921060ad-b714-50a4-8586-1a6bc37526c3",
+          "riotId": "保持干燥#干干干",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1028,
+            "act": "EPISODE 5: ACT III"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1028,
+        "act": "EPISODE 5: ACT III"
+      },
+      "peakRiotId": "保持干燥#干干干",
+      "peakPuuid": "921060ad-b714-50a4-8586-1a6bc37526c3"
+    },
+    {
+      "handle": "Ramgi",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "KR",
+      "accounts": [
+        {
+          "puuid": "664a07e8-f508-5ae7-b89a-60ec495c1b31",
+          "riotId": "Ramgi#YeNa9",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1157,
+            "act": "V26: ACT V"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1157,
+        "act": "V26: ACT V"
+      },
+      "peakRiotId": "Ramgi#YeNa9",
+      "peakPuuid": "664a07e8-f508-5ae7-b89a-60ec495c1b31"
+    },
+    {
+      "handle": "rushia",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "8f5b7f52-4974-5ca5-a9b6-30c3936a5083",
+          "riotId": "P A I N 1997#LOV3",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1080,
+            "act": "V26: ACT VI"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1080,
+        "act": "V26: ACT VI"
+      },
+      "peakRiotId": "P A I N 1997#LOV3",
+      "peakPuuid": "8f5b7f52-4974-5ca5-a9b6-30c3936a5083"
+    },
+    {
+      "handle": "Scales",
+      "team": "Any Questions Gaming",
+      "teamCode": "AQG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "412a0cac-bc8b-5317-b7f5-bd27956e0d46",
+          "riotId": "scales#sca",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 746,
+            "act": "EPISODE 9: ACT I"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 746,
+        "act": "EPISODE 9: ACT I"
+      },
+      "peakRiotId": "scales#sca",
+      "peakPuuid": "412a0cac-bc8b-5317-b7f5-bd27956e0d46"
+    },
+    {
+      "handle": "Sharks",
+      "team": "TYLOO",
+      "teamCode": "TYL",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "43835372-de1f-5c08-a5c3-62f615874610",
+          "riotId": "TYLOO advent259#999",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 729,
+            "act": "EPISODE 6: ACT III"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 729,
+        "act": "EPISODE 6: ACT III"
+      },
+      "peakRiotId": "TYLOO advent259#999",
+      "peakPuuid": "43835372-de1f-5c08-a5c3-62f615874610"
+    },
+    {
+      "handle": "SiuFatBB",
+      "team": "TYLOO",
+      "teamCode": "TYL",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "HK",
+      "accounts": [
+        {
+          "puuid": "b033af39-c518-5d0b-82fd-3a781afb75a7",
+          "riotId": "TYLOO S 주인#panda",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 775,
+            "act": "EPISODE 3: ACT III"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 775,
+        "act": "EPISODE 3: ACT III"
+      },
+      "peakRiotId": "TYLOO S 주인#panda",
+      "peakPuuid": "b033af39-c518-5d0b-82fd-3a781afb75a7"
+    },
+    {
+      "handle": "skuba",
+      "team": "NRG",
+      "teamCode": "NRG",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "US",
+      "accounts": [
+        {
+          "puuid": "00904b25-8b37-56cf-b257-ca1b656b9c50",
+          "riotId": "GETONROBLOX#sss",
+          "peak": {
+            "tier": 26,
+            "name": "Immortal 3",
+            "rr": 298,
+            "act": "V26: ACT VI"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 26,
+        "name": "Immortal 3",
+        "rr": 298,
+        "act": "V26: ACT VI"
+      },
+      "peakRiotId": "GETONROBLOX#sss",
+      "peakPuuid": "00904b25-8b37-56cf-b257-ca1b656b9c50"
+    },
+    {
+      "handle": "slowly",
+      "team": "TYLOO",
+      "teamCode": "TYL",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "d386d74b-260e-5c51-bd05-c35e65d6885f",
+          "riotId": "在哪在哪我的唤水剑#2020",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1072,
+            "act": "EPISODE 8: ACT II"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1072,
+        "act": "EPISODE 8: ACT II"
+      },
+      "peakRiotId": "在哪在哪我的唤水剑#2020",
+      "peakPuuid": "d386d74b-260e-5c51-bd05-c35e65d6885f"
+    },
+    {
+      "handle": "Smoggy",
+      "team": "Bilibili Gaming",
+      "teamCode": "BLG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "2b7111a2-6164-5e98-87b7-fcf37478fef6",
+          "riotId": "商心慈#268",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1010,
+            "act": "EPISODE 3: ACT II"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1010,
+        "act": "EPISODE 3: ACT II"
+      },
+      "peakRiotId": "商心慈#268",
+      "peakPuuid": "2b7111a2-6164-5e98-87b7-fcf37478fef6"
+    },
+    {
+      "handle": "SpiritZ1",
+      "team": "Dragon Ranger Gaming",
+      "teamCode": "DRG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "TW",
+      "accounts": [
+        {
+          "puuid": "daf9a7b9-9d07-5475-a25b-b93c4e2b3a32",
+          "riotId": "kyousuke#spz1",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 811,
+            "act": "EPISODE 9: ACT II"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 811,
+        "act": "EPISODE 9: ACT II"
+      },
+      "peakRiotId": "kyousuke#spz1",
+      "peakPuuid": "daf9a7b9-9d07-5475-a25b-b93c4e2b3a32"
+    },
+    {
+      "handle": "stew",
+      "team": "EDward Gaming",
+      "teamCode": "EDG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "KR",
+      "accounts": [
+        {
+          "puuid": "4673746b-aa0c-5074-b5af-aa0994a3e06e",
+          "riotId": "X fiore#lala",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1076,
+            "act": "EPISODE 6: ACT II"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1076,
+        "act": "EPISODE 6: ACT II"
+      },
+      "peakRiotId": "X fiore#lala",
+      "peakPuuid": "4673746b-aa0c-5074-b5af-aa0994a3e06e"
+    },
+    {
+      "handle": "supamen",
+      "team": null,
+      "teamCode": null,
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "us",
+      "accounts": [
+        {
+          "puuid": "9793a4e2-c3ab-5479-a4a3-6f323bde3671",
+          "riotId": "supamen#612",
+          "peak": null,
+          "peakStatus": "private",
+          "peakWhy": "no peak-rating segment; website source: private (HTTP 451, CollectorResultStatus::Private)"
+        }
+      ],
+      "peak": null,
+      "peakRiotId": null,
+      "peakPuuid": null
+    },
+    {
+      "handle": "swagzor",
+      "team": "Nova Esports",
+      "teamCode": "NOVA",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "RU",
+      "accounts": [
+        {
+          "puuid": "6ab12b42-de06-53e1-b1e0-c25b5120da3b",
+          "riotId": "NOVA swagzor#shnq",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1066,
+            "act": "EPISODE 7: ACT III"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1066,
+        "act": "EPISODE 7: ACT III"
+      },
+      "peakRiotId": "NOVA swagzor#shnq",
+      "peakPuuid": "6ab12b42-de06-53e1-b1e0-c25b5120da3b"
+    },
+    {
+      "handle": "vora",
+      "team": "100 Thieves",
+      "teamCode": "100T",
+      "region": "Americas",
+      "baseRegion": "Americas",
+      "countryCode": "CA",
+      "accounts": [
+        {
+          "puuid": "e8cddaf0-2328-5c06-bd22-1abddd4587dc",
+          "riotId": "kadeem alford 1#1111",
+          "peak": null,
+          "peakStatus": "private",
+          "peakWhy": "no peak-rating segment; website source: private (HTTP 451, CollectorResultStatus::Private)"
+        }
+      ],
+      "peak": null,
+      "peakRiotId": null,
+      "peakPuuid": null
+    },
+    {
+      "handle": "whzy",
+      "team": "Bilibili Gaming",
+      "teamCode": "BLG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "6773c376-874c-53fc-b15c-72c812835e7b",
+          "riotId": "NOWIMBECOMEDEATH#BLG",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1101,
+            "act": "EPISODE 6: ACT III"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1101,
+        "act": "EPISODE 6: ACT III"
+      },
+      "peakRiotId": "NOWIMBECOMEDEATH#BLG",
+      "peakPuuid": "6773c376-874c-53fc-b15c-72c812835e7b"
+    },
+    {
+      "handle": "xRan",
+      "team": "Havoc & Yonder",
+      "teamCode": "HYG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "fa224807-9964-5962-af4d-4c9e77590492",
+          "riotId": "u mom boyfriend#yyyyy",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 833,
+            "act": "V25: ACT II"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 833,
+        "act": "V25: ACT II"
+      },
+      "peakRiotId": "u mom boyfriend#yyyyy",
+      "peakPuuid": "fa224807-9964-5962-af4d-4c9e77590492"
+    },
+    {
+      "handle": "YoungX",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "075cb43c-e68a-5d34-9a3b-d567dc2ef3bf",
+          "riotId": "겨울 YoungX#너무추워요",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 776,
+            "act": "V25: ACT V"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 776,
+        "act": "V25: ACT V"
+      },
+      "peakRiotId": "겨울 YoungX#너무추워요",
+      "peakPuuid": "075cb43c-e68a-5d34-9a3b-d567dc2ef3bf"
+    }
+  ],
+  "resolvedAt": "2026-12-13T00:56:06.926Z",
+  "resolvedAccounts": 523
+}
