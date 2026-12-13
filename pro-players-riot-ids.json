@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T01:38:36.262Z",
+  "generatedAt": "2026-12-13T01:50:32.994Z",
   "riotIdsUpdatedAt": "2026-12-12T22:47:06.051Z",
   "players": [
     {
@@ -69,6 +69,20 @@
         {
           "puuid": "ac166e98-39ef-5033-bda4-81a4781e2d95",
           "riotId": "cuba#1200"
+        }
+      ]
+    },
+    {
+      "handle": "Abo",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "1050337b-83b1-5d15-b032-d5675857031e",
+          "riotId": null
         }
       ]
     },
@@ -367,6 +381,20 @@
       ]
     },
     {
+      "handle": "attention",
+      "team": "Douyu Gaming",
+      "teamCode": "DYG",
+      "region": "China",
+      "baseRegion": "Pacific",
+      "countryCode": "HK",
+      "accounts": [
+        {
+          "puuid": "f5cf140d-b9d4-5547-adbb-f15689de0cb6",
+          "riotId": null
+        }
+      ]
+    },
+    {
       "handle": "audaz",
       "team": "Beşiktaş Esports",
       "teamCode": "BJK",
@@ -433,6 +461,20 @@
         {
           "puuid": "099f5947-9874-5300-994d-1ee209c33ac0",
           "riotId": "AvovA#1337"
+        }
+      ]
+    },
+    {
+      "handle": "Awayk",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "KR",
+      "accounts": [
+        {
+          "puuid": "f0cc3ced-cd57-5889-b2f5-fbc1adc5c013",
+          "riotId": null
         }
       ]
     },
@@ -643,6 +685,20 @@
         {
           "puuid": "f74162df-6e66-51b6-81a9-e37dc2d793cb",
           "riotId": "TH benjyfishy#111"
+        }
+      ]
+    },
+    {
+      "handle": "BeomJun",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "KR",
+      "accounts": [
+        {
+          "puuid": "d6bad78d-8691-56dc-be4a-0018d8b643a4",
+          "riotId": null
         }
       ]
     },
@@ -1165,6 +1221,20 @@
       ]
     },
     {
+      "handle": "crazyguy",
+      "team": "GAM Esports",
+      "teamCode": "GAM",
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "VN",
+      "accounts": [
+        {
+          "puuid": "29572377-6291-5d76-bfef-ab90218e23e4",
+          "riotId": null
+        }
+      ]
+    },
+    {
       "handle": "crewen",
       "team": "Fire Flux Esports",
       "teamCode": "FFX",
@@ -1245,6 +1315,20 @@
         {
           "puuid": "b922ee7b-a437-5368-8f31-0eea5e9d909e",
           "riotId": "TRUE HUSSER#蒙古哨兵"
+        }
+      ]
+    },
+    {
+      "handle": "cxy0714",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "580ce911-0c1c-5ec8-b0f6-3ebf0442c972",
+          "riotId": null
         }
       ]
     },
@@ -2365,6 +2449,20 @@
         {
           "puuid": "9c7ac45c-9d36-5775-89e8-80cca52457f4",
           "riotId": "heat#LNWLF"
+        }
+      ]
+    },
+    {
+      "handle": "heybay",
+      "team": "Weibo Gaming",
+      "teamCode": "WBG",
+      "region": "China",
+      "baseRegion": "Pacific",
+      "countryCode": "HK",
+      "accounts": [
+        {
+          "puuid": "a916868f-3f16-56e3-b0f8-c489a061bec6",
+          "riotId": null
         }
       ]
     },
@@ -3959,6 +4057,20 @@
       ]
     },
     {
+      "handle": "mihloggg",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "VN",
+      "accounts": [
+        {
+          "puuid": "a6a2aa38-8f15-5a60-b2e8-51d42c54f44a",
+          "riotId": null
+        }
+      ]
+    },
+    {
       "handle": "mindfreak",
       "team": null,
       "teamCode": null,
@@ -4881,6 +4993,20 @@
       ]
     },
     {
+      "handle": "qpert",
+      "team": null,
+      "teamCode": null,
+      "region": "EMEA",
+      "baseRegion": "EMEA",
+      "countryCode": "RS",
+      "accounts": [
+        {
+          "puuid": "fc204285-5cfe-5391-8f44-dc97305c9e43",
+          "riotId": null
+        }
+      ]
+    },
+    {
       "handle": "raised",
       "team": "KRÜ Esports",
       "teamCode": "KRU",
@@ -5259,6 +5385,20 @@
       ]
     },
     {
+      "handle": "saucee",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "KR",
+      "accounts": [
+        {
+          "puuid": "163593cc-6931-5f72-b839-00af68b9ce6e",
+          "riotId": null
+        }
+      ]
+    },
+    {
       "handle": "sayf",
       "team": null,
       "teamCode": null,
@@ -5311,6 +5451,20 @@
         {
           "puuid": "cbccc3e2-805a-5837-888f-53618335bca7",
           "riotId": "MRG Seoldam#397"
+        }
+      ]
+    },
+    {
+      "handle": "SeolHo",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "KR",
+      "accounts": [
+        {
+          "puuid": "dbf73d05-53b8-5845-a283-679725288d58",
+          "riotId": null
         }
       ]
     },
@@ -5819,6 +5973,20 @@
         {
           "puuid": "7e08810a-210c-521e-a39c-3d05b5152d0f",
           "riotId": "snowman483920428#sf9w8"
+        }
+      ]
+    },
+    {
+      "handle": "ssun",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "KR",
+      "accounts": [
+        {
+          "puuid": "3318de39-ddcf-5efc-a6a3-87df8cf07a30",
+          "riotId": null
         }
       ]
     },
@@ -6901,6 +7069,20 @@
       ]
     },
     {
+      "handle": "xYU",
+      "team": null,
+      "teamCode": null,
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "CN",
+      "accounts": [
+        {
+          "puuid": "1197a195-ddbd-5e4c-af9b-96a2874771a4",
+          "riotId": null
+        }
+      ]
+    },
+    {
       "handle": "yatsuka",
       "team": "ZETA DIVISION",
       "teamCode": "ZETA",
@@ -7195,6 +7377,10 @@
         {
           "puuid": "57101dd8-4766-52e9-b560-c024de07ee43",
           "riotId": "ゼウス#ela"
+        },
+        {
+          "puuid": "112ef109-6b0d-52e1-b083-03eeeb7dc519",
+          "riotId": null
         }
       ]
     },

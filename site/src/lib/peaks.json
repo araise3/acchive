@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T00:48:03.474Z",
+ "generatedAt": "2026-12-13T01:50:32.994Z",
  "accounts": {
   "54536b12-3b06-53a4-8f68-aee0caf00ad1": {
    "tier": 27,
@@ -24,6 +24,12 @@
    "name": "Radiant",
    "rr": 1098,
    "act": "V26: ACT IV"
+  },
+  "ac166e98-39ef-5033-bda4-81a4781e2d95": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 866,
+   "act": "EPISODE 7: ACT III"
   },
   "4af4b440-0ad0-5489-a875-72da885956a7": {
    "tier": 27,
@@ -384,6 +390,12 @@
    "name": "Radiant",
    "rr": 1218,
    "act": "EPISODE 7: ACT II"
+  },
+  "22d23163-21f8-5999-afb4-8b82523f3368": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 1040,
+   "act": "EPISODE 9: ACT I"
   },
   "35ea484f-c6fd-5c85-bac5-f9b62166d120": {
    "tier": 27,
@@ -823,6 +835,12 @@
    "rr": 1168,
    "act": "V26: ACT IV"
   },
+  "580079fb-b682-571b-a5e0-728663ee264f": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 1018,
+   "act": "EPISODE 7: ACT I"
+  },
   "2a4d29cc-ff2c-500a-9553-e6af6f6c2717": {
    "tier": 27,
    "name": "Radiant",
@@ -834,6 +852,12 @@
    "name": "Radiant",
    "rr": 1078,
    "act": "EPISODE 7: ACT I"
+  },
+  "9daca8d7-a2ba-5d5e-8e3a-9aee490f282d": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 1087,
+   "act": "V26: ACT V"
   },
   "3127905e-a0e4-52c7-a8f1-09a12f66037c": {
    "tier": 27,
@@ -900,6 +924,12 @@
    "name": "Radiant",
    "rr": 739,
    "act": "EPISODE 7: ACT I"
+  },
+  "980525eb-5f8b-55d2-ae50-ccfd87a7dc1c": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 1153,
+   "act": "EPISODE 8: ACT III"
   },
   "1634a55b-8d42-5100-9159-9242ca38cf2d": {
    "tier": 27,
@@ -990,6 +1020,12 @@
    "name": "Radiant",
    "rr": 987,
    "act": "V26: ACT V"
+  },
+  "69b6fdb4-8f54-590a-85b5-f931e602035c": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 814,
+   "act": "V26: ACT I"
   },
   "fa9c52b9-ebe6-5ea8-93c0-efbdee85c6b7": {
    "tier": 27,
@@ -1098,6 +1134,12 @@
    "name": "Radiant",
    "rr": 1150,
    "act": "EPISODE 6: ACT III"
+  },
+  "0bd9783d-7a23-518d-8f9e-e58e42565d2b": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 875,
+   "act": "V26: ACT V"
   },
   "67ededf7-cd6f-574a-b619-5f0b66359a35": {
    "tier": 27,
@@ -1243,6 +1285,12 @@
    "rr": 960,
    "act": "V25: ACT VI"
   },
+  "ee204c5d-591e-5ba6-82d2-a841f825e26e": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 859,
+   "act": "V26: ACT VI"
+  },
   "3b0251b9-75db-5a47-bced-b95a56ebc47a": {
    "tier": 27,
    "name": "Radiant",
@@ -1332,6 +1380,12 @@
    "name": "Radiant",
    "rr": 1011,
    "act": "V25: ACT VI"
+  },
+  "a1f1c4a7-3959-5f4f-a007-e7be367877f0": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 1171,
+   "act": "EPISODE 7: ACT II"
   },
   "98d9e311-6e62-5931-a773-c62baa65f428": {
    "tier": 27,
@@ -1440,6 +1494,12 @@
    "name": "Radiant",
    "rr": 1082,
    "act": "EPISODE 5: ACT II"
+  },
+  "a1ddefbd-9d20-55fd-b4e1-277b520abf5b": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 778,
+   "act": "EPISODE 9: ACT II"
   },
   "1e4b67f2-08a5-5298-87a4-4c4f9724aaba": {
    "tier": 27,
@@ -1627,6 +1687,12 @@
    "rr": 1050,
    "act": "EPISODE 5: ACT III"
   },
+  "fb10ee58-ab56-56cb-952e-73ef132260a7": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 735,
+   "act": "EPISODE 6: ACT III"
+  },
   "eb76fbae-6312-5487-97ae-3bad5359bba5": {
    "tier": 27,
    "name": "Radiant",
@@ -1765,6 +1831,12 @@
    "rr": 1158,
    "act": "EPISODE 7: ACT I"
   },
+  "b6948b7f-0913-575e-a89b-a7c1b095af66": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 882,
+   "act": "EPISODE 3: ACT III"
+  },
   "7665bea0-a601-5de2-b4fc-a20e7942a76b": {
    "tier": 27,
    "name": "Radiant",
@@ -1782,6 +1854,12 @@
    "name": "Radiant",
    "rr": 1318,
    "act": "EPISODE 5: ACT III"
+  },
+  "d1f4713b-7f87-5a02-a9f0-68468b8480b6": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 984,
+   "act": "V26: ACT V"
   },
   "f6132ff0-e059-5c41-9b46-b0fc87408b1e": {
    "tier": 27,
@@ -1812,6 +1890,12 @@
    "name": "Radiant",
    "rr": 730,
    "act": "V26: ACT I"
+  },
+  "921060ad-b714-50a4-8586-1a6bc37526c3": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 1028,
+   "act": "EPISODE 5: ACT III"
   },
   "4c3149ca-8ddf-5156-af4c-994e040f9081": {
    "tier": 27,
@@ -2023,6 +2107,12 @@
    "rr": 919,
    "act": "V26: ACT IV"
   },
+  "664a07e8-f508-5ae7-b89a-60ec495c1b31": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 1157,
+   "act": "V26: ACT V"
+  },
   "74be7c62-1d2c-5b42-a603-2d8d6d2165dc": {
    "tier": 27,
    "name": "Radiant",
@@ -2100,6 +2190,12 @@
    "name": "Radiant",
    "rr": 1153,
    "act": "EPISODE 7: ACT II"
+  },
+  "8f5b7f52-4974-5ca5-a9b6-30c3936a5083": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 1080,
+   "act": "V26: ACT VI"
   },
   "db9c8e1a-6832-5bbc-bc53-acbe175f07c7": {
    "tier": 27,
@@ -2179,6 +2275,12 @@
    "rr": 1221,
    "act": "V25: ACT III"
   },
+  "412a0cac-bc8b-5317-b7f5-bd27956e0d46": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 746,
+   "act": "EPISODE 9: ACT I"
+  },
   "cbccc3e2-805a-5837-888f-53618335bca7": {
    "tier": 27,
    "name": "Radiant",
@@ -2220,6 +2322,12 @@
    "name": "Radiant",
    "rr": 983,
    "act": "V26: ACT IV"
+  },
+  "43835372-de1f-5c08-a5c3-62f615874610": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 729,
+   "act": "EPISODE 6: ACT III"
   },
   "fe7b0c51-a8ec-5151-a61c-3a89d9ee53bf": {
    "tier": 27,
@@ -2281,6 +2389,12 @@
    "rr": 378,
    "act": "EPISODE 6: ACT I"
   },
+  "b033af39-c518-5d0b-82fd-3a781afb75a7": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 775,
+   "act": "EPISODE 3: ACT III"
+  },
   "8143b84b-905c-59aa-8277-1a3cfba356e2": {
    "tier": 27,
    "name": "Radiant",
@@ -2298,6 +2412,24 @@
    "name": "Radiant",
    "rr": 736,
    "act": "V25: ACT II"
+  },
+  "00904b25-8b37-56cf-b257-ca1b656b9c50": {
+   "tier": 26,
+   "name": "Immortal 3",
+   "rr": 298,
+   "act": "V26: ACT VI"
+  },
+  "d386d74b-260e-5c51-bd05-c35e65d6885f": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 1072,
+   "act": "EPISODE 8: ACT II"
+  },
+  "2b7111a2-6164-5e98-87b7-fcf37478fef6": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 1010,
+   "act": "EPISODE 3: ACT II"
   },
   "a6c789eb-e61c-5d61-8073-7a201093e177": {
    "tier": 27,
@@ -2353,6 +2485,12 @@
    "rr": 1170,
    "act": "EPISODE 7: ACT I"
   },
+  "daf9a7b9-9d07-5475-a25b-b93c4e2b3a32": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 811,
+   "act": "EPISODE 9: ACT II"
+  },
   "76b3c483-800e-5255-b3e8-965b2ab09da4": {
    "tier": 27,
    "name": "Radiant",
@@ -2388,6 +2526,12 @@
    "name": "Radiant",
    "rr": 1009,
    "act": "EPISODE 3: ACT III"
+  },
+  "4673746b-aa0c-5074-b5af-aa0994a3e06e": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 1076,
+   "act": "EPISODE 6: ACT II"
   },
   "5cca7bb6-9c4f-5354-b201-382ba78c3b56": {
    "tier": 27,
@@ -2442,6 +2586,12 @@
    "name": "Radiant",
    "rr": 1142,
    "act": "EPISODE 3: ACT III"
+  },
+  "6ab12b42-de06-53e1-b1e0-c25b5120da3b": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 1066,
+   "act": "EPISODE 7: ACT III"
   },
   "41457026-d60b-5f8f-9a96-d0d39782cdd2": {
    "tier": 27,
@@ -2683,6 +2833,12 @@
    "rr": 1194,
    "act": "V26: ACT VI"
   },
+  "6773c376-874c-53fc-b15c-72c812835e7b": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 1101,
+   "act": "EPISODE 6: ACT III"
+  },
   "e618b090-072c-5764-8452-c56e926d1c96": {
    "tier": 27,
    "name": "Radiant",
@@ -2785,6 +2941,12 @@
    "rr": 1177,
    "act": "V26: ACT V"
   },
+  "fa224807-9964-5962-af4d-4c9e77590492": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 833,
+   "act": "V25: ACT II"
+  },
   "0b16779a-1574-54b6-bee5-4370ad4546fa": {
    "tier": 27,
    "name": "Radiant",
@@ -2832,6 +2994,12 @@
    "name": "Radiant",
    "rr": 1094,
    "act": "V26: ACT IV"
+  },
+  "075cb43c-e68a-5d34-9a3b-d567dc2ef3bf": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 776,
+   "act": "V25: ACT V"
   },
   "cdaf15fb-cd69-5f9f-8407-5eb7f73d7ca0": {
    "tier": 27,
@@ -2946,174 +3114,6 @@
    "name": "Radiant",
    "rr": 1094,
    "act": "EPISODE 4: ACT II"
-  },
-  "ac166e98-39ef-5033-bda4-81a4781e2d95": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 866,
-   "act": "EPISODE 7: ACT III"
-  },
-  "22d23163-21f8-5999-afb4-8b82523f3368": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 1040,
-   "act": "EPISODE 9: ACT I"
-  },
-  "580079fb-b682-571b-a5e0-728663ee264f": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 1018,
-   "act": "EPISODE 7: ACT I"
-  },
-  "9daca8d7-a2ba-5d5e-8e3a-9aee490f282d": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 1087,
-   "act": "V26: ACT V"
-  },
-  "980525eb-5f8b-55d2-ae50-ccfd87a7dc1c": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 1153,
-   "act": "EPISODE 8: ACT III"
-  },
-  "69b6fdb4-8f54-590a-85b5-f931e602035c": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 814,
-   "act": "V26: ACT I"
-  },
-  "0bd9783d-7a23-518d-8f9e-e58e42565d2b": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 875,
-   "act": "V26: ACT V"
-  },
-  "ee204c5d-591e-5ba6-82d2-a841f825e26e": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 859,
-   "act": "V26: ACT VI"
-  },
-  "a1f1c4a7-3959-5f4f-a007-e7be367877f0": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 1171,
-   "act": "EPISODE 7: ACT II"
-  },
-  "a1ddefbd-9d20-55fd-b4e1-277b520abf5b": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 778,
-   "act": "EPISODE 9: ACT II"
-  },
-  "fb10ee58-ab56-56cb-952e-73ef132260a7": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 735,
-   "act": "EPISODE 6: ACT III"
-  },
-  "b6948b7f-0913-575e-a89b-a7c1b095af66": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 882,
-   "act": "EPISODE 3: ACT III"
-  },
-  "d1f4713b-7f87-5a02-a9f0-68468b8480b6": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 984,
-   "act": "V26: ACT V"
-  },
-  "921060ad-b714-50a4-8586-1a6bc37526c3": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 1028,
-   "act": "EPISODE 5: ACT III"
-  },
-  "664a07e8-f508-5ae7-b89a-60ec495c1b31": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 1157,
-   "act": "V26: ACT V"
-  },
-  "8f5b7f52-4974-5ca5-a9b6-30c3936a5083": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 1080,
-   "act": "V26: ACT VI"
-  },
-  "412a0cac-bc8b-5317-b7f5-bd27956e0d46": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 746,
-   "act": "EPISODE 9: ACT I"
-  },
-  "43835372-de1f-5c08-a5c3-62f615874610": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 729,
-   "act": "EPISODE 6: ACT III"
-  },
-  "b033af39-c518-5d0b-82fd-3a781afb75a7": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 775,
-   "act": "EPISODE 3: ACT III"
-  },
-  "00904b25-8b37-56cf-b257-ca1b656b9c50": {
-   "tier": 26,
-   "name": "Immortal 3",
-   "rr": 298,
-   "act": "V26: ACT VI"
-  },
-  "d386d74b-260e-5c51-bd05-c35e65d6885f": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 1072,
-   "act": "EPISODE 8: ACT II"
-  },
-  "2b7111a2-6164-5e98-87b7-fcf37478fef6": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 1010,
-   "act": "EPISODE 3: ACT II"
-  },
-  "daf9a7b9-9d07-5475-a25b-b93c4e2b3a32": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 811,
-   "act": "EPISODE 9: ACT II"
-  },
-  "4673746b-aa0c-5074-b5af-aa0994a3e06e": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 1076,
-   "act": "EPISODE 6: ACT II"
-  },
-  "6ab12b42-de06-53e1-b1e0-c25b5120da3b": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 1066,
-   "act": "EPISODE 7: ACT III"
-  },
-  "6773c376-874c-53fc-b15c-72c812835e7b": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 1101,
-   "act": "EPISODE 6: ACT III"
-  },
-  "fa224807-9964-5962-af4d-4c9e77590492": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 833,
-   "act": "V25: ACT II"
-  },
-  "075cb43c-e68a-5d34-9a3b-d567dc2ef3bf": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 776,
-   "act": "V25: ACT V"
   }
  }
 }
