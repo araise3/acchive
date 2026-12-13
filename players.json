@@ -6736,6 +6736,19 @@
     ]
   },
   {
+    "handle": "santnas",
+    "team": null,
+    "teamCode": null,
+    "region": "Pacific",
+    "baseRegion": "Pacific",
+    "countryCode": "mn",
+    "accounts": [
+      {
+        "puuid": "dd089f32-77f6-5ab0-af69-a7eeb9036f08"
+      }
+    ]
+  },
+  {
     "handle": "Satellite",
     "team": null,
     "teamCode": null,
