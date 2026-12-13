@@ -4,14 +4,15 @@ name: Peaks
 # (scripts/resolve-peaks.mjs, 2 s cadence, resumable via peak-results.jsonl) and regenerates
 # site/src/lib/peaks.json for the site's Peak column and the README's status overview
 # (.github/assets/status.svg, scripts/build-status.mjs). Commits whatever changed back to main; an
-# unchanged run commits nothing. Runs every day, when players.json changes (new pros get their
-# peaks soon after being listed), and by hand.
+# unchanged run commits nothing. Runs every day, after every successful Riot IDs run (which follows
+# each change to players.json, so new pros get their peaks once their Riot IDs are known; only
+# accounts without a peak yet are looked up), and by hand.
 on:
   schedule:
     - cron: "47 5 * * *"
-  push:
-    branches: [main]
-    paths: [players.json]
+  workflow_run:
+    workflows: [Riot IDs]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -23,6 +24,7 @@ concurrency:
 
 jobs:
   peaks:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:

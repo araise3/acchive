@@ -131,10 +131,11 @@ every 6 hours and stores it with the site's Worker. The site then links tracker.
 
 ## Peaks
 
-Every day, and whenever `players.json` changes, the **Peaks** workflow looks up each account's
-lifetime peak rank and RR on tracker.gg (`scripts/resolve-peaks.mjs`), rebuilds the site's Peak
-column (`site/src/lib/peaks.json`) and the status overview, and commits whatever changed. It reads
-the Tracker Network API key from the `TRN_API_KEY` secret.
+Every day, and after every Riot IDs run, the **Peaks** workflow looks up each account's lifetime
+peak rank and RR on tracker.gg (`scripts/resolve-peaks.mjs`), rebuilds the site's Peak column
+(`site/src/lib/peaks.json`) and the status overview, and commits whatever changed. Riot IDs runs
+after every change to `players.json`, so new pros get their peak as soon as their Riot IDs are
+known. It reads the Tracker Network API key from the `TRN_API_KEY` secret.
 
 ## Rosters
 
