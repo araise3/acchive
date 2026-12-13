@@ -39,6 +39,10 @@ jobs:
         with:
           node-version: 24
 
+      # Every account in players.json with its current Riot ID, from the site's /api/players.
+      - name: List every account with its Riot ID
+        run: node scripts/peak-accounts.mjs
+
       - name: Resolve peaks for the pro list
         run: node scripts/resolve-peaks.mjs
         env:
@@ -59,7 +63,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add peak-results.jsonl pro-players-with-peaks.json players-missing-peaks-with-peaks.json site/src/lib/peaks.json .github/assets/status.svg
+          git add peak-results.jsonl pro-players-riot-ids.json pro-players-with-peaks.json players-missing-peaks-with-peaks.json site/src/lib/peaks.json .github/assets/status.svg
           if git diff --cached --quiet; then
             echo "No peak changes; nothing to commit."
           else
