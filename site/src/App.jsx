@@ -12,7 +12,6 @@ import { Toaster } from "@/components/ui/sonner";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
-import { TooltipProvider } from "@/components/ui/tooltip";
 import { CountryPicker } from "@/components/CountryPicker";
 import { Pager } from "@/components/Pager";
 import { PlayersTable, firstSortDir, sortPlayers } from "@/components/PlayersTable";
@@ -173,7 +172,7 @@ export default function App() {
   };
 
   return (
-    <TooltipProvider>
+    <>
       <SiteHeader />
       <main className="mx-auto max-w-5xl px-3 pt-10 pb-[calc(4rem+env(safe-area-inset-bottom))] sm:px-6 sm:pt-14">
         <section className="mb-8">
@@ -321,6 +320,6 @@ export default function App() {
         </footer>
       </main>
       <Toaster theme="dark" position="bottom-center" mobileOffset={{ bottom: "calc(16px + env(safe-area-inset-bottom, 0px))" }} />
-    </TooltipProvider>
+    </>
   );
 }
