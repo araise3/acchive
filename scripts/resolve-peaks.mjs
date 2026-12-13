@@ -20,7 +20,14 @@
 
 import { readFileSync, writeFileSync, appendFileSync, existsSync } from 'node:fs';
 
-const API_KEY = '***TRN_API_KEY_REMOVED***';
+// The Tracker Network client key, shipped in the Valorant Tracker app. Not a personal secret, but
+// kept out of the tree anyway: set it as the TRN_API_KEY repo/Actions secret (the workflow does)
+// or as an environment variable when running locally.
+const API_KEY = process.env.TRN_API_KEY;
+if (!API_KEY) {
+  console.error('TRN_API_KEY is not set. In CI it comes from the repo secret; locally: $env:TRN_API_KEY="..." (PowerShell) or TRN_API_KEY="..." node scripts/resolve-peaks.mjs');
+  process.exit(1);
+}
 // Overridable so the same script/cache can serve other player lists:
 //   node scripts/resolve-peaks.mjs --in players-missing-peaks.json --out players-missing-peaks-with-peaks.json
 const argVal = (flag, def) => { const i = process.argv.indexOf(flag); return i >= 0 && process.argv[i + 1] ? process.argv[i + 1] : def; };

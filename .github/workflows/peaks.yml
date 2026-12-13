@@ -32,9 +32,13 @@ jobs:
 
       - name: Resolve peaks for the pro list
         run: node scripts/resolve-peaks.mjs
+        env:
+          TRN_API_KEY: ${{ secrets.TRN_API_KEY }}
 
       - name: Resolve peaks for players-missing-peaks.json
         run: node scripts/resolve-peaks.mjs --in players-missing-peaks.json --out players-missing-peaks-with-peaks.json
+        env:
+          TRN_API_KEY: ${{ secrets.TRN_API_KEY }}
 
       - name: Rebuild the site's peaks.json
         run: node site/scripts/peaks.mjs
