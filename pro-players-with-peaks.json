@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T16:20:31.244Z",
-  "riotIdsUpdatedAt": "2026-12-16T06:53:23.436Z",
+  "generatedAt": "2026-12-16T18:07:49.436Z",
+  "riotIdsUpdatedAt": "2026-12-16T18:07:27.785Z",
   "players": [
     {
       "handle": "13RD",
@@ -8462,7 +8462,7 @@
       "accounts": [
         {
           "puuid": "644bd383-520b-517b-8d36-83366792c7f9",
-          "riotId": "FF redpanda#kchow",
+          "riotId": "TL redpanda#kchow",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -8478,7 +8478,7 @@
         "rr": 1057,
         "act": "V26: ACT IV"
       },
-      "peakRiotId": "FF redpanda#kchow",
+      "peakRiotId": "TL redpanda#kchow",
       "peakPuuid": "644bd383-520b-517b-8d36-83366792c7f9"
     },
     {
@@ -20761,6 +20761,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-16T16:20:42.335Z",
-  "resolvedAccounts": 733
+  "resolvedAt": "2026-12-16T18:08:02.790Z",
+  "resolvedAccounts": 734
 }
