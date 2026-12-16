@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:53:39.706Z",
+  "generatedAt": "2026-12-16T16:20:31.244Z",
   "riotIdsUpdatedAt": "2026-12-16T06:53:23.436Z",
   "players": [
     {
@@ -9683,7 +9683,7 @@
           "riotId": "Vigil#Pray",
           "peak": null,
           "peakStatus": "private",
-          "peakWhy": "no peak-rating segment; website source: privacy=premier"
+          "peakWhy": "no peak-rating segment; website source: private (HTTP 451, CollectorResultStatus::Private)"
         }
       ],
       "peak": null,
@@ -20761,6 +20761,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-16T06:53:54.764Z",
+  "resolvedAt": "2026-12-16T16:20:42.335Z",
   "resolvedAccounts": 733
 }

@@ -276,7 +276,7 @@
           "riotId": "Vigil#Pray",
           "peak": null,
           "peakStatus": "private",
-          "peakWhy": "no peak-rating segment; website source: privacy=premier"
+          "peakWhy": "no peak-rating segment; website source: private (HTTP 451, CollectorResultStatus::Private)"
         }
       ],
       "peak": null,
@@ -895,6 +895,6 @@
       "peakPuuid": "075cb43c-e68a-5d34-9a3b-d567dc2ef3bf"
     }
   ],
-  "resolvedAt": "2026-12-13T00:56:06.926Z",
+  "resolvedAt": "2026-12-16T16:20:51.088Z",
   "resolvedAccounts": 733
 }
