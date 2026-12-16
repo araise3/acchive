@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T01:36:46.912Z",
-  "riotIdsUpdatedAt": "2026-12-15T10:59:25.730Z",
+  "generatedAt": "2026-12-16T06:53:39.706Z",
+  "riotIdsUpdatedAt": "2026-12-16T06:53:23.436Z",
   "players": [
     {
       "handle": "13RD",
@@ -5870,7 +5870,7 @@
       "accounts": [
         {
           "puuid": "3da7caff-80f3-5a34-b817-caa2e29a74cc",
-          "riotId": "foeluvhartyuann#vogue",
+          "riotId": "SGE foe#анюта",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -5886,7 +5886,7 @@
         "rr": 1377,
         "act": "V26: ACT IV"
       },
-      "peakRiotId": "foeluvhartyuann#vogue",
+      "peakRiotId": "SGE foe#анюта",
       "peakPuuid": "3da7caff-80f3-5a34-b817-caa2e29a74cc"
     },
     {
@@ -7204,7 +7204,7 @@
       "accounts": [
         {
           "puuid": "e285f820-fbd1-5afc-bb85-03fd9f108282",
-          "riotId": "FUT ibonata#nata",
+          "riotId": "ibonata#nata",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -7220,7 +7220,7 @@
         "rr": 883,
         "act": "EPISODE 9: ACT III"
       },
-      "peakRiotId": "FUT ibonata#nata",
+      "peakRiotId": "ibonata#nata",
       "peakPuuid": "e285f820-fbd1-5afc-bb85-03fd9f108282"
     },
     {
@@ -14114,7 +14114,7 @@
       "accounts": [
         {
           "puuid": "74be7c62-1d2c-5b42-a603-2d8d6d2165dc",
-          "riotId": "zmpxo on x#yawn",
+          "riotId": "XLG Rarga#yanni",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -14130,7 +14130,7 @@
         "rr": 930,
         "act": "EPISODE 7: ACT I"
       },
-      "peakRiotId": "zmpxo on x#yawn",
+      "peakRiotId": "XLG Rarga#yanni",
       "peakPuuid": "74be7c62-1d2c-5b42-a603-2d8d6d2165dc"
     },
     {
@@ -20761,6 +20761,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-15T11:01:52.823Z",
-  "resolvedAccounts": 731
+  "resolvedAt": "2026-12-16T06:53:54.764Z",
+  "resolvedAccounts": 733
 }
