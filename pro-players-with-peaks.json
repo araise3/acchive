@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T11:56:50.959Z",
-  "riotIdsUpdatedAt": "2026-12-17T06:42:53.765Z",
+  "generatedAt": "2026-12-17T13:55:41.171Z",
+  "riotIdsUpdatedAt": "2026-12-17T13:55:24.214Z",
   "players": [
     {
       "handle": "13RD",
@@ -1520,7 +1520,7 @@
       "accounts": [
         {
           "puuid": "309605f5-d47c-5514-82f8-bdf0a0aa1aab",
-          "riotId": "bahalas#sss",
+          "riotId": "FF bahalas#zin",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -1536,7 +1536,7 @@
         "rr": 919,
         "act": "V26: ACT IV"
       },
-      "peakRiotId": "bahalas#sss",
+      "peakRiotId": "FF bahalas#zin",
       "peakPuuid": "309605f5-d47c-5514-82f8-bdf0a0aa1aab"
     },
     {
@@ -20761,6 +20761,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-17T01:01:11.494Z",
-  "resolvedAccounts": 735
+  "resolvedAt": "2026-12-17T13:55:53.881Z",
+  "resolvedAccounts": 736
 }
