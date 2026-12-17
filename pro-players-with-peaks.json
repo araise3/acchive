@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T18:07:49.436Z",
-  "riotIdsUpdatedAt": "2026-12-16T18:07:27.785Z",
+  "generatedAt": "2026-12-17T01:00:58.510Z",
+  "riotIdsUpdatedAt": "2026-12-17T01:00:42.800Z",
   "players": [
     {
       "handle": "13RD",
@@ -8868,7 +8868,7 @@
       "accounts": [
         {
           "puuid": "60645f1a-5c7c-5efe-aff0-f437faeebbe9",
-          "riotId": "MDR Kicks#BONK",
+          "riotId": "Liquid Kicks#BONK",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -8884,7 +8884,7 @@
         "rr": 1137,
         "act": "EPISODE 7: ACT I"
       },
-      "peakRiotId": "MDR Kicks#BONK",
+      "peakRiotId": "Liquid Kicks#BONK",
       "peakPuuid": "60645f1a-5c7c-5efe-aff0-f437faeebbe9"
     },
     {
@@ -20761,6 +20761,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-16T18:08:02.790Z",
-  "resolvedAccounts": 734
+  "resolvedAt": "2026-12-17T01:01:11.494Z",
+  "resolvedAccounts": 735
 }
