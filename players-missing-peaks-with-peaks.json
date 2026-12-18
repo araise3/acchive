@@ -750,8 +750,7 @@
           "puuid": "9793a4e2-c3ab-5479-a4a3-6f323bde3671",
           "riotId": "supamen#612",
           "peak": null,
-          "peakStatus": "private",
-          "peakWhy": "no peak-rating segment; website source: private (HTTP 451, CollectorResultStatus::Private)"
+          "peakStatus": "notFound"
         }
       ],
       "peak": null,
@@ -895,6 +894,6 @@
       "peakPuuid": "075cb43c-e68a-5d34-9a3b-d567dc2ef3bf"
     }
   ],
-  "resolvedAt": "2026-12-16T16:20:51.088Z",
-  "resolvedAccounts": 741
+  "resolvedAt": "2026-12-18T06:14:26.917Z",
+  "resolvedAccounts": 742
 }

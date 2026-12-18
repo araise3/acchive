@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T23:00:04.469Z",
-  "riotIdsUpdatedAt": "2026-12-17T22:59:32.771Z",
+  "generatedAt": "2026-12-18T06:14:01.389Z",
+  "riotIdsUpdatedAt": "2026-12-18T06:13:39.268Z",
   "players": [
     {
       "handle": "13RD",
@@ -17141,15 +17141,24 @@
       "accounts": [
         {
           "puuid": "9793a4e2-c3ab-5479-a4a3-6f323bde3671",
-          "riotId": "supamen#612",
-          "peak": null,
-          "peakStatus": "private",
-          "peakWhy": "no peak-rating segment; website source: private (HTTP 451, CollectorResultStatus::Private)"
+          "riotId": "世界の破壊者#333",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 955,
+            "act": "EPISODE 9: ACT III"
+          },
+          "peakStatus": "ok"
         }
       ],
-      "peak": null,
-      "peakRiotId": null,
-      "peakPuuid": null
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 955,
+        "act": "EPISODE 9: ACT III"
+      },
+      "peakRiotId": "世界の破壊者#333",
+      "peakPuuid": "9793a4e2-c3ab-5479-a4a3-6f323bde3671"
     },
     {
       "handle": "surf",
@@ -20761,6 +20770,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-17T23:00:25.104Z",
-  "resolvedAccounts": 741
+  "resolvedAt": "2026-12-18T06:14:11.966Z",
+  "resolvedAccounts": 742
 }
