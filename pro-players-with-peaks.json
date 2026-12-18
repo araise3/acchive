@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T11:39:11.002Z",
-  "riotIdsUpdatedAt": "2026-12-18T06:13:39.268Z",
+  "generatedAt": "2026-12-18T13:36:40.310Z",
+  "riotIdsUpdatedAt": "2026-12-18T13:36:02.960Z",
   "players": [
     {
       "handle": "13RD",
@@ -14897,7 +14897,7 @@
       "accounts": [
         {
           "puuid": "3d4bebfa-82ec-57f3-90f3-97fdd699b42e",
-          "riotId": "Sabortzzz#Moa",
+          "riotId": "sentryY#Moa",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -14913,7 +14913,7 @@
         "rr": 693,
         "act": "V25: ACT I"
       },
-      "peakRiotId": "Sabortzzz#Moa",
+      "peakRiotId": "sentryY#Moa",
       "peakPuuid": "3d4bebfa-82ec-57f3-90f3-97fdd699b42e"
     },
     {
@@ -20770,6 +20770,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-18T06:14:11.966Z",
-  "resolvedAccounts": 742
+  "resolvedAt": "2026-12-18T13:36:50.359Z",
+  "resolvedAccounts": 743
 }
