@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T13:36:40.310Z",
-  "riotIdsUpdatedAt": "2026-12-18T13:36:02.960Z",
+  "generatedAt": "2026-12-18T22:51:02.842Z",
+  "riotIdsUpdatedAt": "2026-12-18T22:50:45.882Z",
   "players": [
     {
       "handle": "13RD",
@@ -12294,7 +12294,7 @@
       "accounts": [
         {
           "puuid": "8de333ab-fb7f-52f1-b90d-484139743198",
-          "riotId": "Neqa#SEFIR",
+          "riotId": "god emperor doom#neqa",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -12310,7 +12310,7 @@
         "rr": 1078,
         "act": "V26: ACT IV"
       },
-      "peakRiotId": "Neqa#SEFIR",
+      "peakRiotId": "god emperor doom#neqa",
       "peakPuuid": "8de333ab-fb7f-52f1-b90d-484139743198"
     },
     {
@@ -20770,6 +20770,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-18T13:36:50.359Z",
-  "resolvedAccounts": 743
+  "resolvedAt": "2026-12-18T22:51:13.251Z",
+  "resolvedAccounts": 744
 }
