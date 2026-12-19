@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T11:03:25.825Z",
-  "riotIdsUpdatedAt": "2026-12-19T05:58:36.410Z",
+  "generatedAt": "2026-12-19T12:57:07.863Z",
+  "riotIdsUpdatedAt": "2026-12-19T12:56:49.841Z",
   "players": [
     {
       "handle": "13RD",
@@ -20293,7 +20293,7 @@
       "accounts": [
         {
           "puuid": "cfd60b33-b0eb-5a78-a091-ba47b98c2eed",
-          "riotId": "YDG zanks#16yr",
+          "riotId": "twitch zanks#16yr",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -20309,7 +20309,7 @@
         "rr": 1030,
         "act": "V26: ACT V"
       },
-      "peakRiotId": "YDG zanks#16yr",
+      "peakRiotId": "twitch zanks#16yr",
       "peakPuuid": "cfd60b33-b0eb-5a78-a091-ba47b98c2eed"
     },
     {
@@ -20770,6 +20770,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-18T22:51:13.251Z",
-  "resolvedAccounts": 744
+  "resolvedAt": "2026-12-19T12:57:16.386Z",
+  "resolvedAccounts": 745
 }
