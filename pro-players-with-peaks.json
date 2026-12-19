@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T17:56:20.669Z",
-  "riotIdsUpdatedAt": "2026-12-19T17:56:00.547Z",
+  "generatedAt": "2026-12-19T22:08:40.619Z",
+  "riotIdsUpdatedAt": "2026-12-19T22:08:20.763Z",
   "players": [
     {
       "handle": "13RD",
@@ -4072,7 +4072,7 @@
       "accounts": [
         {
           "puuid": "6dfeab9a-5de2-57ef-97dd-ec87eb3177f3",
-          "riotId": "PolymarketDeus#david",
+          "riotId": "KRÜ david#777",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -4088,7 +4088,7 @@
         "rr": 938,
         "act": "V25: ACT V"
       },
-      "peakRiotId": "PolymarketDeus#david",
+      "peakRiotId": "KRÜ david#777",
       "peakPuuid": "6dfeab9a-5de2-57ef-97dd-ec87eb3177f3"
     },
     {
@@ -20770,6 +20770,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-19T12:57:16.386Z",
-  "resolvedAccounts": 745
+  "resolvedAt": "2026-12-19T22:08:50.897Z",
+  "resolvedAccounts": 746
 }
