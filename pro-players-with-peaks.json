@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T13:04:12.485Z",
-  "riotIdsUpdatedAt": "2026-12-20T13:03:52.288Z",
+  "generatedAt": "2026-12-20T18:13:07.763Z",
+  "riotIdsUpdatedAt": "2026-12-20T18:12:47.614Z",
   "players": [
     {
       "handle": "13RD",
@@ -15941,7 +15941,7 @@
       "accounts": [
         {
           "puuid": "b94d0ad6-4d8a-5080-a227-f119139b0866",
-          "riotId": "GG Simplex#süper",
+          "riotId": "imagination#lvv",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -15957,7 +15957,7 @@
         "rr": 1001,
         "act": "EPISODE 7: ACT II"
       },
-      "peakRiotId": "GG Simplex#süper",
+      "peakRiotId": "imagination#lvv",
       "peakPuuid": "b94d0ad6-4d8a-5080-a227-f119139b0866"
     },
     {
@@ -20770,6 +20770,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-20T13:04:21.035Z",
-  "resolvedAccounts": 748
+  "resolvedAt": "2026-12-20T18:13:18.087Z",
+  "resolvedAccounts": 749
 }
