@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T18:13:07.763Z",
-  "riotIdsUpdatedAt": "2026-12-20T18:12:47.614Z",
+  "generatedAt": "2026-12-20T22:28:00.137Z",
+  "riotIdsUpdatedAt": "2026-12-20T22:27:43.605Z",
   "players": [
     {
       "handle": "13RD",
@@ -13998,7 +13998,7 @@
       "accounts": [
         {
           "puuid": "87a6fa2e-2f15-5460-94f2-7df1d0d4a187",
-          "riotId": "raised#love",
+          "riotId": "KRÜ raised#love",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -14014,7 +14014,7 @@
         "rr": 919,
         "act": "V26: ACT IV"
       },
-      "peakRiotId": "raised#love",
+      "peakRiotId": "KRÜ raised#love",
       "peakPuuid": "87a6fa2e-2f15-5460-94f2-7df1d0d4a187"
     },
     {
@@ -20770,6 +20770,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-20T18:13:18.087Z",
-  "resolvedAccounts": 749
+  "resolvedAt": "2026-12-20T22:28:09.993Z",
+  "resolvedAccounts": 750
 }
