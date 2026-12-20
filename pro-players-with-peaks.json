@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T22:08:40.619Z",
-  "riotIdsUpdatedAt": "2026-12-19T22:08:20.763Z",
+  "generatedAt": "2026-12-20T05:50:49.213Z",
+  "riotIdsUpdatedAt": "2026-12-20T05:50:31.686Z",
   "players": [
     {
       "handle": "13RD",
@@ -20061,7 +20061,7 @@
       "accounts": [
         {
           "puuid": "cdaf15fb-cd69-5f9f-8407-5eb7f73d7ca0",
-          "riotId": "Bladeh#hub",
+          "riotId": "bladeh#magic",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -20077,7 +20077,7 @@
         "rr": 835,
         "act": "EPISODE 9: ACT III"
       },
-      "peakRiotId": "Bladeh#hub",
+      "peakRiotId": "bladeh#magic",
       "peakPuuid": "cdaf15fb-cd69-5f9f-8407-5eb7f73d7ca0"
     },
     {
@@ -20770,6 +20770,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-19T22:08:50.897Z",
-  "resolvedAccounts": 746
+  "resolvedAt": "2026-12-20T05:50:59.110Z",
+  "resolvedAccounts": 747
 }
