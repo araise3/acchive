@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T22:28:00.137Z",
-  "riotIdsUpdatedAt": "2026-12-20T22:27:43.605Z",
+  "generatedAt": "2026-12-21T06:28:28.814Z",
+  "riotIdsUpdatedAt": "2026-12-21T06:27:54.912Z",
   "players": [
     {
       "handle": "13RD",
@@ -99,12 +99,12 @@
       "accounts": [
         {
           "puuid": "17ce4631-9f6f-5d5f-a204-fb1f4d7d4be2",
-          "riotId": "俺でキャリーでtv#aace",
+          "riotId": "CR Aace#star",
           "peak": {
             "tier": 27,
             "name": "Radiant",
-            "rr": 1098,
-            "act": "V26: ACT IV"
+            "rr": 1100,
+            "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
         }
@@ -112,10 +112,10 @@
       "peak": {
         "tier": 27,
         "name": "Radiant",
-        "rr": 1098,
-        "act": "V26: ACT IV"
+        "rr": 1100,
+        "act": "V26: ACT VI"
       },
-      "peakRiotId": "俺でキャリーでtv#aace",
+      "peakRiotId": "CR Aace#star",
       "peakPuuid": "17ce4631-9f6f-5d5f-a204-fb1f4d7d4be2"
     },
     {
@@ -20770,6 +20770,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-20T22:28:09.993Z",
-  "resolvedAccounts": 750
+  "resolvedAt": "2026-12-21T06:28:41.002Z",
+  "resolvedAccounts": 751
 }
