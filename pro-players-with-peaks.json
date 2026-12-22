@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T14:52:03.066Z",
-  "riotIdsUpdatedAt": "2026-12-22T14:51:40.723Z",
+  "generatedAt": "2026-12-22T23:58:57.123Z",
+  "riotIdsUpdatedAt": "2026-12-22T23:58:39.665Z",
   "players": [
     {
       "handle": "13RD",
@@ -5696,7 +5696,7 @@
       "accounts": [
         {
           "puuid": "580079fb-b682-571b-a5e0-728663ee264f",
-          "riotId": "lost control#flex",
+          "riotId": "IceinmYblØod#flex",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -5712,7 +5712,7 @@
         "rr": 1018,
         "act": "EPISODE 7: ACT I"
       },
-      "peakRiotId": "lost control#flex",
+      "peakRiotId": "IceinmYblØod#flex",
       "peakPuuid": "580079fb-b682-571b-a5e0-728663ee264f"
     },
     {
@@ -15796,7 +15796,7 @@
       "accounts": [
         {
           "puuid": "8668ac79-7cf6-5e35-910c-c0121e9897e3",
-          "riotId": "TulaShyydeuS#Flo",
+          "riotId": "KRÜ TulaShyy#Flo",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -15812,7 +15812,7 @@
         "rr": 1184,
         "act": "EPISODE 7: ACT I"
       },
-      "peakRiotId": "TulaShyydeuS#Flo",
+      "peakRiotId": "KRÜ TulaShyy#Flo",
       "peakPuuid": "8668ac79-7cf6-5e35-910c-c0121e9897e3"
     },
     {
@@ -20770,6 +20770,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-22T14:52:13.444Z",
-  "resolvedAccounts": 758
+  "resolvedAt": "2026-12-22T23:59:08.628Z",
+  "resolvedAccounts": 760
 }
