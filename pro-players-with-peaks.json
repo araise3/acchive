@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T16:07:17.057Z",
-  "riotIdsUpdatedAt": "2026-12-21T16:06:56.137Z",
+  "generatedAt": "2026-12-22T01:30:23.332Z",
+  "riotIdsUpdatedAt": "2026-12-22T01:30:03.341Z",
   "players": [
     {
       "handle": "13RD",
@@ -10891,7 +10891,7 @@
         },
         {
           "puuid": "1af4daa7-97b9-5e6d-99b7-4ace50db0af8",
-          "riotId": "m8rteen#amure",
+          "riotId": "fnateen#ure",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -10907,7 +10907,7 @@
         "rr": 1205,
         "act": "EPISODE 7: ACT II"
       },
-      "peakRiotId": "m8rteen#amure",
+      "peakRiotId": "fnateen#ure",
       "peakPuuid": "1af4daa7-97b9-5e6d-99b7-4ace50db0af8"
     },
     {
@@ -13019,7 +13019,7 @@
       "accounts": [
         {
           "puuid": "f926a805-dd4e-5b35-9928-04a41cb3dce4",
-          "riotId": "GZE Opex#381",
+          "riotId": "Opex#2323",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -13035,7 +13035,7 @@
         "rr": 926,
         "act": "V25: ACT VI"
       },
-      "peakRiotId": "GZE Opex#381",
+      "peakRiotId": "Opex#2323",
       "peakPuuid": "f926a805-dd4e-5b35-9928-04a41cb3dce4"
     },
     {
@@ -14201,7 +14201,7 @@
       "accounts": [
         {
           "puuid": "b24c394f-8967-528d-a870-e15bb5dda30f",
-          "riotId": "FF rzz#nathz",
+          "riotId": "reazydemon#nathz",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -14217,7 +14217,7 @@
         "rr": 1077,
         "act": "EPISODE 8: ACT II"
       },
-      "peakRiotId": "FF rzz#nathz",
+      "peakRiotId": "reazydemon#nathz",
       "peakPuuid": "b24c394f-8967-528d-a870-e15bb5dda30f"
     },
     {
@@ -20770,6 +20770,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-21T16:07:32.889Z",
-  "resolvedAccounts": 754
+  "resolvedAt": "2026-12-22T01:30:37.440Z",
+  "resolvedAccounts": 757
 }
