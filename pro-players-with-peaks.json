@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T23:58:57.123Z",
-  "riotIdsUpdatedAt": "2026-12-22T23:58:39.665Z",
+  "generatedAt": "2026-12-23T06:54:08.566Z",
+  "riotIdsUpdatedAt": "2026-12-23T06:53:31.547Z",
   "players": [
     {
       "handle": "13RD",
@@ -7117,7 +7117,7 @@
       "accounts": [
         {
           "puuid": "75230306-a6e5-5f32-8068-b1b9ec777433",
-          "riotId": "hype#8124",
+          "riotId": "February#xoxo",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -7133,7 +7133,7 @@
         "rr": 1045,
         "act": "EPISODE 7: ACT II"
       },
-      "peakRiotId": "hype#8124",
+      "peakRiotId": "February#xoxo",
       "peakPuuid": "75230306-a6e5-5f32-8068-b1b9ec777433"
     },
     {
@@ -16938,7 +16938,7 @@
       "accounts": [
         {
           "puuid": "b26c6c73-ce01-593f-8b20-57cce0642971",
-          "riotId": "twitch stunna#val",
+          "riotId": "twitch stunna#meli",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -16954,7 +16954,7 @@
         "rr": 1023,
         "act": "V26: ACT V"
       },
-      "peakRiotId": "twitch stunna#val",
+      "peakRiotId": "twitch stunna#meli",
       "peakPuuid": "b26c6c73-ce01-593f-8b20-57cce0642971"
     },
     {
@@ -20770,6 +20770,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-22T23:59:08.628Z",
-  "resolvedAccounts": 760
+  "resolvedAt": "2026-12-23T06:54:21.093Z",
+  "resolvedAccounts": 762
 }
