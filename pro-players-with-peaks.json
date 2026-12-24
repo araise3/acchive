@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T12:49:52.900Z",
-  "riotIdsUpdatedAt": "2026-12-24T06:54:54.108Z",
+  "generatedAt": "2026-12-24T14:42:15.265Z",
+  "riotIdsUpdatedAt": "2026-12-24T14:41:56.870Z",
   "players": [
     {
       "handle": "13RD",
@@ -16706,7 +16706,7 @@
       "accounts": [
         {
           "puuid": "7e08810a-210c-521e-a39c-3d05b5152d0f",
-          "riotId": "snowman483920428#sf9w8",
+          "riotId": "sScary#CHILL",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -16722,7 +16722,7 @@
         "rr": 791,
         "act": "EPISODE 2: ACT I"
       },
-      "peakRiotId": "snowman483920428#sf9w8",
+      "peakRiotId": "sScary#CHILL",
       "peakPuuid": "7e08810a-210c-521e-a39c-3d05b5152d0f"
     },
     {
@@ -20770,6 +20770,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-24T06:55:25.141Z",
-  "resolvedAccounts": 763
+  "resolvedAt": "2026-12-24T14:42:25.114Z",
+  "resolvedAccounts": 764
 }
