@@ -5,6 +5,11 @@ export const REGIONS = ["Americas", "EMEA", "Pacific", "China"];
 // accents dropped, case-insensitive (same folding as the repo's handle check)
 export const fold = (s) => String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLocaleLowerCase("en");
 
+// One collator for every comparison: localeCompare builds its own each time, which made sorting the slowest
+// part of a filter change.
+const handles = new Intl.Collator();
+export const byHandle = (a, b) => handles.compare(a._handle, b._handle);
+
 const regionNames = new Intl.DisplayNames(["en"], { type: "region" });
 export function countryName(code) {
   if (!code) return "Unknown country";
@@ -54,7 +59,7 @@ export function filterPlayers(players, { query, region, country, partnersOnly })
     const s = score(p, term);
     if (s != null) out.push([s, p]);
   }
-  out.sort((a, b) => a[0] - b[0] || (term ? 0 : !a[1].partner - !b[1].partner) || a[1]._handle.localeCompare(b[1]._handle));
+  out.sort((a, b) => a[0] - b[0] || (term ? 0 : !a[1].partner - !b[1].partner) || byHandle(a[1], b[1]));
   return out.map((x) => x[1]);
 }
 
@@ -74,7 +79,7 @@ export function teamsOf(players, { query, region, country }) {
     if (country) t.players = t.players.filter((p) => p.countryCode === country);
     if (!t.players.length) continue;
     if (term && !fold(t.name).includes(term) && fold(t.code) !== term && !t.players.some((p) => p._handle.includes(term))) continue;
-    t.players.sort((a, b) => a._handle.localeCompare(b._handle));
+    t.players.sort(byHandle);
     teams.push(t);
   }
   return teams.sort((a, b) => REGIONS.indexOf(a.region) - REGIONS.indexOf(b.region) || a.name.localeCompare(b.name));

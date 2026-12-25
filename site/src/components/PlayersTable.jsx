@@ -1,12 +1,13 @@
-import { useLayoutEffect, useRef } from "react";
+import { memo, useLayoutEffect, useRef } from "react";
 import { ArrowUpIcon, ChevronsUpDownIcon } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { AccountActions } from "@/components/AccountActions";
 import { Flag } from "@/components/Flag";
 import { TeamLogo, hasTeamLogo } from "@/components/TeamLogo";
+import { TeamName } from "@/components/TeamName";
 import { RegionLabel } from "@/components/RegionLogo";
-import { countryName } from "@/lib/players";
+import { byHandle, countryName } from "@/lib/players";
 import playerLinks from "@/lib/player-links.json"; // handle -> Liquipedia page, else vlr.gg (scripts/build-player-links.mjs)
 
 // The player directory as a table: one fact per column, headers you can sort by, the tracker.gg
@@ -43,7 +44,8 @@ const VALUE = {
   peak: (p) => (p.peak?.rr != null ? p.peak.tier * 1e5 + p.peak.rr : null),
 };
 
-const compare = (x, y) => (typeof x === "number" ? x - y : x.localeCompare(y, "en", { sensitivity: "base" }));
+const words = new Intl.Collator("en", { sensitivity: "base" }); // one for all, see byHandle
+const compare = (x, y) => (typeof x === "number" ? x - y : words.compare(x, y));
 
 // Sorted copy; blanks (no team, no country, no peak) always last.
 export function sortPlayers(players, sort) {
@@ -54,7 +56,7 @@ export function sortPlayers(players, sort) {
     const x = get(a), y = get(b);
     const blankX = x == null || x === "", blankY = y == null || y === "";
     if (blankX !== blankY) return blankX ? 1 : -1;
-    return (blankX ? 0 : dir * compare(x, y)) || a._handle.localeCompare(b._handle);
+    return (blankX ? 0 : dir * compare(x, y)) || byHandle(a, b);
   });
 }
 
@@ -112,7 +114,74 @@ function useRowsFade(key) {
   return body;
 }
 
-export function PlayersTable({ players, page, sort, onSort }) {
+// memo: a filter or sort change redraws only the rows that are new, not all 50 with their menus.
+const PlayerRow = memo(function PlayerRow({ player: p }) {
+  const alts = (p.accounts || []).length - 1;
+  return (
+    <TableRow className="h-12">
+      <TableHead scope="row" className="h-auto font-medium">
+        <span className="flex min-w-0 items-center gap-2.5">
+          <Flag code={p.countryCode} className="lg:hidden!" />
+          {playerLinks[p.handle] ? (
+            <a
+              href={playerLinks[p.handle]}
+              target="_blank"
+              rel="noopener"
+              className="truncate decoration-dotted underline-offset-4 hover:underline pointer-coarse:py-3"
+              title={`${p.handle} on ${playerLinks[p.handle].includes("liquipedia.net") ? "Liquipedia" : "vlr.gg"}`}
+            >
+              {p.handle}
+            </a>
+          ) : (
+            <span className="truncate" title={p.handle}>{p.handle}</span>
+          )}
+          {alts > 0 && (
+            <Badge variant="secondary" className="shrink-0 tabular-nums" title={`${alts} more ${alts === 1 ? "account" : "accounts"}`}>
+              +{alts}
+            </Badge>
+          )}
+        </span>
+      </TableHead>
+      <TableCell className="max-lg:hidden">
+        {p.countryCode && (
+          <span className="flex min-w-0 items-center gap-2.5" title={countryName(p.countryCode)}>
+            <Flag code={p.countryCode} />
+            <span className="truncate text-muted-foreground">{countryName(p.countryCode)}</span>
+          </span>
+        )}
+      </TableCell>
+      <TableCell>
+        {p.teamCode && hasTeamLogo(p.teamCode) && (
+          <span className="flex min-w-0 items-center gap-2" title={p.team}>
+            <TeamLogo code={p.teamCode} className="-ml-2 sm:-ml-1.5" />
+            {/* phones show the logo alone; the name stays for screen readers */}
+            <TeamName name={p.team} code={p.teamCode} className="max-sm:sr-only" />
+          </span>
+        )}
+        {p.teamCode && !hasTeamLogo(p.teamCode) && (
+          // No logo (not a partner team): an empty logo slot keeps the names in line on wider
+          // screens; phones, which show logos alone, show the team's code instead.
+          <span className="flex min-w-0 items-center gap-2" title={p.team}>
+            <span aria-hidden="true" className="-ml-1.5 h-6 w-9 shrink-0 max-sm:hidden" />
+            <TeamName name={p.team} code={p.teamCode} className="max-sm:sr-only" />
+            <span aria-hidden="true" className="truncate text-xs font-medium text-muted-foreground sm:hidden">{p.teamCode}</span>
+          </span>
+        )}
+      </TableCell>
+      <TableCell className="text-muted-foreground max-md:hidden"><RegionLabel region={p.region} /></TableCell>
+      <TableCell>
+        <PeakCell peak={p.peak} />
+      </TableCell>
+      <TableCell>
+        <div className="flex justify-end">
+          <AccountActions player={p} />
+        </div>
+      </TableCell>
+    </TableRow>
+  );
+});
+
+export const PlayersTable = memo(function PlayersTable({ players, page, sort, onSort }) {
   const body = useRowsFade(`${page} ${sort?.key} ${sort?.dir}`);
   return (
     <Table className="table-fixed [&_tr>*]:px-2 sm:[&_tr>*]:px-3 [&_tr>:first-child]:pl-3 sm:[&_tr>:first-child]:pl-4 [&_tr>:last-child]:pr-3 sm:[&_tr>:last-child]:pr-4">
@@ -131,72 +200,8 @@ export function PlayersTable({ players, page, sort, onSort }) {
         </TableRow>
       </TableHeader>
       <TableBody ref={body}>
-        {players.map((p) => {
-          const alts = (p.accounts || []).length - 1;
-          return (
-            <TableRow key={p.handle} className="h-12">
-              <TableHead scope="row" className="h-auto font-medium">
-                <span className="flex min-w-0 items-center gap-2.5">
-                  <Flag code={p.countryCode} className="lg:hidden!" />
-                  {playerLinks[p.handle] ? (
-                    <a
-                      href={playerLinks[p.handle]}
-                      target="_blank"
-                      rel="noopener"
-                      className="truncate underline-offset-4 hover:underline pointer-coarse:py-3"
-                      title={`${p.handle} on ${playerLinks[p.handle].includes("liquipedia.net") ? "Liquipedia" : "vlr.gg"}`}
-                    >
-                      {p.handle}
-                    </a>
-                  ) : (
-                    <span className="truncate" title={p.handle}>{p.handle}</span>
-                  )}
-                  {alts > 0 && (
-                    <Badge variant="secondary" className="shrink-0 tabular-nums" title={`${alts} more ${alts === 1 ? "account" : "accounts"}`}>
-                      +{alts}
-                    </Badge>
-                  )}
-                </span>
-              </TableHead>
-              <TableCell className="max-lg:hidden">
-                {p.countryCode && (
-                  <span className="flex min-w-0 items-center gap-2.5" title={countryName(p.countryCode)}>
-                    <Flag code={p.countryCode} />
-                    <span className="truncate text-muted-foreground">{countryName(p.countryCode)}</span>
-                  </span>
-                )}
-              </TableCell>
-              <TableCell>
-                {p.teamCode && hasTeamLogo(p.teamCode) && (
-                  <span className="flex min-w-0 items-center gap-2" title={p.team}>
-                    <TeamLogo code={p.teamCode} className="-ml-2 sm:-ml-1.5" />
-                    {/* phones show the logo alone; the name stays for screen readers */}
-                    <span className="truncate max-sm:sr-only">{p.team}</span>
-                  </span>
-                )}
-                {p.teamCode && !hasTeamLogo(p.teamCode) && (
-                  // No logo (not a partner team): an empty logo slot keeps the names in line on wider
-                  // screens; phones, which show logos alone, show the team's code instead.
-                  <span className="flex min-w-0 items-center gap-2" title={p.team}>
-                    <span aria-hidden="true" className="-ml-1.5 h-6 w-9 shrink-0 max-sm:hidden" />
-                    <span className="truncate max-sm:sr-only">{p.team}</span>
-                    <span aria-hidden="true" className="truncate text-xs font-medium text-muted-foreground sm:hidden">{p.teamCode}</span>
-                  </span>
-                )}
-              </TableCell>
-              <TableCell className="text-muted-foreground max-md:hidden"><RegionLabel region={p.region} /></TableCell>
-              <TableCell>
-                <PeakCell peak={p.peak} />
-              </TableCell>
-              <TableCell>
-                <div className="flex justify-end">
-                  <AccountActions player={p} />
-                </div>
-              </TableCell>
-            </TableRow>
-          );
-        })}
+        {players.map((p) => <PlayerRow key={p.handle} player={p} />)}
       </TableBody>
     </Table>
   );
-}
+});

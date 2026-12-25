@@ -1,13 +1,15 @@
+import { memo } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { AccountActions } from "@/components/AccountActions";
 import { Flag } from "@/components/Flag";
 import { TeamLogo } from "@/components/TeamLogo";
+import { TeamName } from "@/components/TeamName";
 import { RegionLabel } from "@/components/RegionLogo";
 import { fold } from "@/lib/players";
 
 // One card per VCT partner team with each player's tracker links.
-export function TeamsView({ teams, query }) {
+export const TeamsView = memo(function TeamsView({ teams, query }) {
   const term = fold(query.trim());
   return (
     <div className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -16,7 +18,7 @@ export function TeamsView({ teams, query }) {
           <CardHeader className="flex items-center gap-3">
             <TeamLogo code={t.code} size="lg" />
             <div className="grid min-w-0 flex-1 gap-0.5">
-              <CardTitle className="truncate" title={t.name}>{t.name}</CardTitle>
+              <CardTitle title={t.name}><TeamName name={t.name} code={t.code} /></CardTitle>
               <CardDescription><RegionLabel region={t.region} /></CardDescription>
             </div>
             <Badge variant="secondary" className="tabular-nums" title={`${t.players.length} ${t.players.length === 1 ? "player" : "players"} listed`}>{t.players.length}</Badge>
@@ -42,4 +44,4 @@ export function TeamsView({ teams, query }) {
       ))}
     </div>
   );
-}
+});

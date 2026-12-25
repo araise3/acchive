@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { ArrowUpRightIcon, GlobeIcon, ListIcon, SearchIcon, SearchXIcon, UsersIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader } from "@/components/ui/card";
@@ -22,6 +22,7 @@ import { cn } from "@/lib/utils";
 import { REGIONS, countriesOf, filterPlayers, prepare, teamsOf } from "@/lib/players";
 
 const PAGE_SIZE = 50;
+const NO_PLAYERS = [];
 const REPO = "https://github.com/araise3/acchive";
 
 function initialParams() {
@@ -174,8 +175,12 @@ export default function App() {
   const [region, setRegion] = useState(init.region);
   const [country, setCountry] = useState(init.country);
   const [partnersOnly, setPartnersOnly] = useState(init.partnersOnly);
-  const [page, setPage] = useState(1);
   const [sort, setSort] = useState(init.sort); // null = best match / partner players first; else { key, dir }
+  // What the list shows. It may lag a moment behind the controls: the switch, the search and the menus
+  // react at once, and the list follows when it is ready instead of holding them up.
+  const list = useDeferredValue(useMemo(() => ({ query, region, country, partnersOnly, sort }), [query, region, country, partnersOnly, sort]));
+  const [paging, setPaging] = useState({ list, page: 1 });
+  const page = paging.list === list ? paging.page : 1; // another list starts at page 1
   const search = useRef(null);
   const listTop = useRef(null);
 
@@ -206,7 +211,7 @@ export default function App() {
     return () => document.removeEventListener("keydown", onKey);
   }, []);
 
-  // keep filters shareable in the URL; any filter change goes back to page 1
+  // keep filters shareable in the URL
   useEffect(() => {
     const u = new URL(location.href);
     const set = (k, v) => (v ? u.searchParams.set(k, v) : u.searchParams.delete(k));
@@ -217,24 +222,22 @@ export default function App() {
     set("sort", sort ? `${sort.key}-${sort.dir}` : "");
     set("view", view === "teams" ? "teams" : "");
     history.replaceState(null, "", u);
-    setPage(1);
   }, [query, region, country, partnersOnly, view, sort]);
 
-  const players = data?.players || [];
-  const filters = { query, region, country, partnersOnly };
-  const results = useMemo(() => sortPlayers(filterPlayers(players, filters), sort), [players, query, region, country, partnersOnly, sort]); // eslint-disable-line react-hooks/exhaustive-deps
+  const players = data?.players || NO_PLAYERS;
+  const results = useMemo(() => sortPlayers(filterPlayers(players, list), list.sort), [players, list]);
   // header click: first direction (ascending; descending for numbers), then the other, then the default order
-  const onSort = (key) =>
+  const onSort = useCallback((key) =>
     setSort((s) => {
       const first = firstSortDir(key);
       if (s?.key !== key) return { key, dir: first };
       return s.dir === first ? { key, dir: first === "asc" ? "desc" : "asc" } : null;
-    });
-  const teams = useMemo(() => teamsOf(players, filters), [players, query, region, country]); // eslint-disable-line react-hooks/exhaustive-deps
+    }), []);
+  const teams = useMemo(() => teamsOf(players, list), [players, list]);
   // only countries that give a result with the other filters, counted the same way (Teams is partner teams only)
   const countries = useMemo(
-    () => countriesOf(filterPlayers(players, { query: "", region, country: "", partnersOnly: partnersOnly || view === "teams" }), country),
-    [players, region, country, partnersOnly, view],
+    () => countriesOf(filterPlayers(players, { query: "", region: list.region, country: "", partnersOnly: list.partnersOnly || view === "teams" }), list.country),
+    [players, list.region, list.country, list.partnersOnly, view],
   );
   const stats = useMemo(
     () => ({
@@ -244,28 +247,29 @@ export default function App() {
     [players],
   );
 
-  const term = query.trim();
+  const term = list.query.trim();
   const isTeams = view === "teams";
-  const filtered = !!(region || country || (partnersOnly && !isTeams));
+  const filtered = !!(list.region || list.country || (list.partnersOnly && !isTeams));
   const noResults = () => {
-    const open = { query, region: "", country: "", partnersOnly: false };
+    const open = { query: list.query, region: "", country: "", partnersOnly: false };
     return (
       <NoResults
         term={term}
         teams={isTeams}
         filtered={filtered}
         unfilteredCount={filtered ? (isTeams ? teamsOf(players, open) : filterPlayers(players, open)).length : 0}
-        playersCount={isTeams ? filterPlayers(players, { ...filters, partnersOnly: false }).length : 0}
+        playersCount={isTeams ? filterPlayers(players, { ...list, partnersOnly: false }).length : 0}
         onClearFilters={() => { setRegion(""); setCountry(""); if (!isTeams) setPartnersOnly(false); }}
-        onShowPlayers={() => { setPartnersOnly(false); setView("players"); }}
+        onShowPlayers={() => { setPartnersOnly(false); changeView("players"); }}
       />
     );
   };
   const pageCount = Math.max(1, Math.ceil(results.length / PAGE_SIZE));
-  const pageRows = results.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+  const pageRows = useMemo(() => results.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE), [results, page]);
+  const changeView = (v) => { setView(v); setPaging({ list, page: 1 }); };
   // New page: jump (no smooth scroll, paging is frequent) back to the top of the list if it's scrolled out of view.
   const changePage = (n) => {
-    setPage(n);
+    setPaging({ list, page: n });
     if (listTop.current && listTop.current.getBoundingClientRect().top < 0) listTop.current.scrollIntoView({ block: "start" });
   };
 
@@ -297,7 +301,7 @@ export default function App() {
           )}
         </section>
 
-        <Tabs value={view} onValueChange={setView} className="gap-4">
+        <Tabs value={view} onValueChange={changeView} className="gap-4">
           <div ref={listTop} className="flex scroll-mt-20 flex-col gap-3">
             <InputGroup className="h-11 bg-card">
               <InputGroupAddon>
@@ -381,7 +385,7 @@ export default function App() {
                 ) : results.length === 0 ? (
                   noResults()
                 ) : (
-                  <PlayersTable players={pageRows} page={page} sort={sort} onSort={onSort} />
+                  <PlayersTable players={pageRows} page={page} sort={list.sort} onSort={onSort} />
                 )}
               </CardContent>
               {pageCount > 1 && (
@@ -402,7 +406,7 @@ export default function App() {
             ) : teams.length === 0 ? (
               <Card>{noResults()}</Card>
             ) : (
-              <TeamsView teams={teams} query={query} />
+              <TeamsView teams={teams} query={list.query} />
             )}
           </TabsContent>
         </Tabs>
