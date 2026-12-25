@@ -160,7 +160,7 @@ export function SuggestDialog({ children, initialHandle = "" }) {
               </Field>
 
               <Field id="s-accounts" label="Riot ID" wide hint="Several accounts? Put each on its own line." error={errors.accounts}>
-                <Textarea id="s-accounts" value={form.accounts} onChange={set("accounts")} placeholder="Name#TAG" rows={1} className="min-h-9 resize-none py-[5px]" autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false} aria-invalid={!!errors.accounts} aria-describedby={describe("accounts", true)} />
+                <Textarea id="s-accounts" value={form.accounts} onChange={set("accounts")} placeholder="Name#TAG" rows={1} className="min-h-9 resize-none py-[7px]" autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false} aria-invalid={!!errors.accounts} aria-describedby={describe("accounts", true)} />
               </Field>
 
               <Field id="s-team" label="Team" optional>
