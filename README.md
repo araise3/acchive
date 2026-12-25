@@ -2,13 +2,13 @@
 
 <img src="site/public/favicon.svg" width="72" height="72" alt="">
 
-# prodex
+# acchive
 
 **The open index of VALORANT pro accounts.**<br>
 Every known account of every listed pro, matched to the player by PUUID, so you always find the real one.
 
-[![Pros](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Faraise3%2Fprodex%2Freleases%2Flatest%2Fdownload%2Fpro-players.json&query=%24.playerCount&label=pros&style=flat-square&labelColor=1b1b1f&color=c6f432)](https://github.com/araise3/prodex/releases/latest)
-[![Accounts](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Faraise3%2Fprodex%2Freleases%2Flatest%2Fdownload%2Fpro-players.json&query=%24.accountCount&label=accounts&style=flat-square&labelColor=1b1b1f&color=c6f432)](https://github.com/araise3/prodex/releases/latest)
+[![Pros](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Faraise3%2Fprodex%2Freleases%2Flatest%2Fdownload%2Fpro-players.json&query=%24.playerCount&label=pros&style=flat-square&labelColor=1b1b1f&color=dcc9a3)](https://github.com/araise3/prodex/releases/latest)
+[![Accounts](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Faraise3%2Fprodex%2Freleases%2Flatest%2Fdownload%2Fpro-players.json&query=%24.accountCount&label=accounts&style=flat-square&labelColor=1b1b1f&color=dcc9a3)](https://github.com/araise3/prodex/releases/latest)
 [![Latest release](https://img.shields.io/github/v/release/araise3/prodex?label=release&style=flat-square&labelColor=1b1b1f&color=3f3f46)](https://github.com/araise3/prodex/releases)
 [![Check](https://img.shields.io/github/actions/workflow/status/araise3/prodex/check.yml?branch=main&label=check&style=flat-square&labelColor=1b1b1f)](https://github.com/araise3/prodex/actions/workflows/check.yml)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-3f3f46?style=flat-square&labelColor=1b1b1f)](LICENSE)
@@ -21,7 +21,7 @@ Every known account of every listed pro, matched to the player by PUUID, so you 
 <br>
 
 <a href="https://valorant-pro-trackers.araise197.workers.dev">
-  <img src=".github/assets/site.png" width="860" alt="The prodex site: a searchable table of VALORANT pros with country, team, region, peak RR and a tracker.gg button for each">
+  <img src=".github/assets/site.png" width="860" alt="The acchive site: a searchable table of VALORANT pros with country, team, region, peak RR and a tracker.gg button for each">
 </a>
 
 </div>
@@ -31,7 +31,7 @@ Every known account of every listed pro, matched to the player by PUUID, so you 
 ## Why
 
 Fans often play under their favorite pro's name, so searching a handle on tracker.gg rarely lands
-on the real account. prodex keeps the accounts that actually belong to each pro, by PUUID: the one
+on the real account. acchive keeps the accounts that actually belong to each pro, by PUUID: the one
 account identifier that never changes, even when the player renames.
 
 - **Every account**, not just the main: alts are listed in order, main first.
@@ -125,7 +125,7 @@ is never enough. The list started as the pro search index of
 
 ## The site
 
-[The prodex site](https://valorant-pro-trackers.araise197.workers.dev) is built on this list:
+[The acchive site](https://valorant-pro-trackers.araise197.workers.dev) is built on this list:
 search any pro, filter by region, country or partner teams, sort by peak RR, and open the real
 tracker.gg profile in one click. Each name links to the pro's Liquipedia page, or to vlr.gg when
 they have none. Anyone can suggest a missing pro right on the site, no GitHub
@@ -171,7 +171,7 @@ data/               tier 1 and 2 players since 2023, for the status overview
 scripts/            check, format and build the release files, resolve Riot IDs and peaks, compare rosters,
                     build player links and the status overview (Node 20+, no dependencies)
 tests/              tests for the scripts
-site/               the prodex site and its Worker
+site/               the acchive site and its Worker
 .github/            issue forms, the status overview, and the Check, Release, Riot IDs, Rosters and Peaks workflows
 ```
 
@@ -192,4 +192,4 @@ details, including how to find a PUUID and what counts as evidence.
 The data is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and the scripts under
 the MIT license; see [LICENSE](LICENSE).
 
-<sub>VALORANT is a trademark of Riot Games. prodex is not affiliated with Riot Games or Tracker Network.</sub>
+<sub>VALORANT is a trademark of Riot Games. acchive is not affiliated with Riot Games or Tracker Network.</sub>

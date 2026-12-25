@@ -26,7 +26,7 @@ import { fold, canonicalize, serialize, validate, PARTNER_TEAMS, LIQUIPEDIA_PAGE
 
 const API = 'https://liquipedia.net/valorant/api.php';
 // Liquipedia's API rules: identify the project and a way to reach it.
-const UA = 'prodex-rosters/1.0 (https://github.com/araise3/prodex)';
+const UA = 'acchive-rosters/1.0 (https://github.com/araise3/prodex)';
 const GAP_MS = 2_500;
 // Partner team names used here that differ from Liquipedia's.
 const OUR_NAME = { 'Gen.G Esports': 'Gen.G', 'JD Gaming': 'JDG Esports', 'XLG Esports': 'Xi Lai Gaming' };

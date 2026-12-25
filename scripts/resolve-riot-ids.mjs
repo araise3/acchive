@@ -55,7 +55,7 @@ let lastProblem = "";
 async function lookup(puuid, pool) {
   try {
     const res = await fetch(ACCOUNT_API + puuid, {
-      headers: { Accept: "application/json", "User-Agent": "prodex-riot-ids", ...(pool === "workflow" ? { "X-Name-Lookup": "teammate" } : {}) },
+      headers: { Accept: "application/json", "User-Agent": "acchive-riot-ids", ...(pool === "workflow" ? { "X-Name-Lookup": "teammate" } : {}) },
       signal: AbortSignal.timeout(20000),
     });
     if (res.status === 429) {

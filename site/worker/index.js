@@ -1,4 +1,4 @@
-// prodex: a searchable list of VALORANT pros with links to their tracker.gg profiles.
+// acchive: a searchable list of VALORANT pros with links to their tracker.gg profiles.
 //
 // The player list is this repository's latest release (pro-players.json), so a merged pull request
 // shows up on the site within CACHE_SECONDS without a redeploy. The copy of players.json bundled at
@@ -41,7 +41,7 @@ const json = (body, status = 200, headers = {}) =>
 
 const page = (status, text) =>
   new Response(
-    `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>prodex</title><p style="font:16px system-ui;padding:2rem">${text} <a href="/">Back to prodex</a></p>`,
+    `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>acchive</title><p style="font:16px system-ui;padding:2rem">${text} <a href="/">Back to acchive</a></p>`,
     { status, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Robots-Tag": "noindex" } },
   );
 
@@ -156,7 +156,7 @@ async function suggest(request, env) {
     section("Country", quiet(clip(f.country, 40))),
     section("How do you know this account is theirs?", quiet(evidence)),
     section("Contact", quiet(clip(f.contact, 60))),
-    "---\n<sub>Sent from the prodex site.</sub>",
+    "---\n<sub>Sent from the acchive site.</sub>",
   ].join("\n\n");
 
   const res = await fetch(ISSUES_API, {
@@ -165,7 +165,7 @@ async function suggest(request, env) {
       Authorization: `Bearer ${env.GITHUB_TOKEN}`,
       Accept: "application/vnd.github+json",
       "X-GitHub-Api-Version": "2022-11-28",
-      "User-Agent": "prodex-site",
+      "User-Agent": "acchive-site",
       "Content-Type": "application/json",
     },
     body: JSON.stringify({ title: `Add: ${handle}`, body, labels: ["add player"] }),

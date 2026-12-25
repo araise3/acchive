@@ -18,12 +18,12 @@ import { join } from 'node:path';
 
 const args = process.argv.slice(2);
 const opt = (flag, def) => (args.includes(flag) ? args[args.indexOf(flag) + 1] : def);
-const CACHE = opt('--cache', join(tmpdir(), 'prodex-vct-players'));
+const CACHE = opt('--cache', join(tmpdir(), 'acchive-vct-players'));
 const YEARS = opt('--years', '2023,2024,2025,2026').split(',');
 mkdirSync(join(CACHE, 'html'), { recursive: true });
 
 const API = 'https://liquipedia.net/valorant/api.php';
-const UA = 'prodex-rosters/1.0 (https://github.com/araise3/prodex)';
+const UA = 'acchive-rosters/1.0 (https://github.com/araise3/prodex)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const cached = (name, make) => async () => {
   const file = join(CACHE, name);

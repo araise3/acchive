@@ -11,7 +11,7 @@ const API = args.includes('--api') ? args[args.indexOf('--api') + 1] : 'https://
 const OUT = new URL('../pro-players-riot-ids.json', import.meta.url);
 
 const players = JSON.parse(readFileSync(new URL('../players.json', import.meta.url), 'utf8'));
-const res = await fetch(API, { headers: { 'User-Agent': 'prodex-peaks (https://github.com/araise3/prodex)' } });
+const res = await fetch(API, { headers: { 'User-Agent': 'acchive-peaks (https://github.com/araise3/prodex)' } });
 if (!res.ok) throw new Error(`${API} answered HTTP ${res.status}`);
 const live = await res.json();
 

@@ -39,9 +39,10 @@ function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b bg-background/80 pt-[env(safe-area-inset-top)] backdrop-blur supports-backdrop-filter:bg-background/60">
       <div className="mx-auto flex h-14 max-w-5xl items-center gap-3 px-3 sm:px-6">
-        <a href="/" className="flex items-center gap-2 font-heading font-semibold">
+        <a href="/" aria-label="acchive" className="flex items-center gap-2 font-heading font-semibold">
           <img src="/favicon.svg" alt="" className="size-6" />
-          prodex
+          {/* acc + archive: the tinted "acc" shows how to read the name */}
+          <span aria-hidden="true"><span className="text-[#dcc9a3]">acc</span>hive</span>
         </a>
         <div className="ml-auto flex items-center gap-1">
           <Button variant="ghost" size="sm" asChild>
@@ -349,7 +350,7 @@ export default function App() {
         <footer className="grid max-w-[65ch] gap-1.5 text-sm text-muted-foreground text-pretty">
           <p>Some profiles are private on tracker.gg until the player makes them public there. Riot IDs change, so links follow each account to its current one, checked every few hours.</p>
           <p>
-            Data: <a className="text-foreground underline" href={REPO}>prodex</a> (CC BY 4.0). Not affiliated with Riot
+            Data: <a className="text-foreground underline" href={REPO}>acchive</a> (CC BY 4.0). Not affiliated with Riot
             Games or Tracker Network.
           </p>
         </footer>
