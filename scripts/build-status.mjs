@@ -23,8 +23,8 @@ const vctFile = new URL('../data/vct-players.json', import.meta.url);
 
 const REGIONS = ['Americas', 'EMEA', 'Pacific', 'China'];
 const RM_REGION = { AMER: 'Americas', EMEA: 'EMEA', APAC: 'Pacific', CN: 'China' };
-const W = 900, PAD = 16, CELL = 11, GAP = 2;
-const C = { bg: '#0d1117', panel: '#161b22', line: '#30363d', text: '#e6edf3', dim: '#8b949e', on: '#3fb950', off: '#6e7681' };
+const W = 900, PAD = 16;
+const C = { bg: '#0d1117', panel: '#161b22', line: '#30363d', text: '#e6edf3', dim: '#8b949e', on: '#3fb950', off: '#565e69' };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const pct = (a, b) => `${b ? ((100 * a) / b).toFixed(1).replace(/\.0$/, '') : 0}% (${a}/${b})`;
 
@@ -33,39 +33,89 @@ let y = PAD;
 const text = (x, ty, s, { size = 13, fill = C.text, weight = 400 } = {}) =>
   svg.push(`<text x="${x}" y="${ty}" font-size="${size}" font-weight="${weight}" fill="${fill}">${esc(s)}</text>`);
 
-// A box with a label and its items as squares, filled left to right, top to bottom.
-// Small squares (cell < 8) leave out the names: thousands of them would only bloat the file.
-function tile(x, ty, w, label, items, cell = CELL, gap = GAP) {
-  const cols = Math.max(1, Math.floor((w - 12 + gap) / (cell + gap)));
-  const rows = Math.max(1, Math.ceil(items.length / cols));
-  const h = 24 + rows * (cell + gap) - gap + 8;
-  svg.push(`<rect x="${x}" y="${ty}" width="${w}" height="${h}" rx="4" fill="${C.panel}" stroke="${C.line}"/>`);
-  text(x + 6, ty + 16, label, { size: 11, fill: C.dim });
+const share = items => pct(items.filter(i => i.ok).length, items.length);
+
+// Items as squares, filled left to right, top to bottom. Small squares (cell < 8) leave out the names
+// and are drawn as one path per colour: thousands of elements would only bloat the file.
+function squares(x, ty, cols, items, cell, gap) {
+  const at = i => [x + (i % cols) * (cell + gap), ty + Math.floor(i / cols) * (cell + gap)];
+  if (cell < 8) {
+    for (const ok of [true, false]) {
+      const d = items.map((it, i) => (it.ok === ok ? `M${at(i).join(' ')}h${cell}v${cell}h-${cell}z` : '')).join('');
+      if (d) svg.push(`<path fill="${ok ? C.on : C.off}" d="${d}"/>`);
+    }
+    return;
+  }
   items.forEach((it, i) => {
-    const cx = x + 6 + (i % cols) * (cell + gap), cy = ty + 24 + Math.floor(i / cols) * (cell + gap);
-    const fill = it.ok ? C.on : C.off;
-    svg.push(cell < 8
-      ? `<rect x="${cx}" y="${cy}" width="${cell}" height="${cell}" fill="${fill}"/>`
-      : `<rect x="${cx}" y="${cy}" width="${cell}" height="${cell}" rx="2" fill="${fill}"><title>${esc(it.name)}</title></rect>`);
+    const [cx, cy] = at(i);
+    svg.push(`<rect x="${cx}" y="${cy}" width="${cell}" height="${cell}" rx="2" fill="${it.ok ? C.on : C.off}"><title>${esc(it.name)}</title></rect>`);
+  });
+}
+const box = (x, ty, w, h) => svg.push(`<rect x="${x}" y="${ty}" width="${w}" height="${h}" rx="4" fill="${C.panel}" stroke="${C.line}"/>`);
+
+// A row of boxes, one per group: the name, its share on a second line, then the squares. Every box
+// has the same number of square rows, so they end level and their widths compare the group sizes.
+// Groups too small to fill a box as wide as their label share the last column, stacked.
+// Returns the row's height.
+const BOX_PAD = 8, HEAD = 42, BOX_GAP = 6, MIN = 112;
+function row(ty, groups, cell, gap) {
+  groups = groups.filter(g => g.items.length);
+  const step = cell + gap, free = W - 2 * PAD;
+  const width = cols => 2 * BOX_PAD + cols * step - gap;
+  const fit = rows => {
+    const big = [], small = [];
+    for (const g of groups) {
+      const cols = Math.ceil(g.items.length / rows);
+      if (width(cols) < MIN) small.push(g);
+      else big.push({ ...g, cols, w: width(cols) });
+    }
+    const n = big.length + (small.length ? 1 : 0);
+    const spare = free - big.reduce((sum, g) => sum + g.w, 0) - (small.length ? MIN : 0) - (n - 1) * BOX_GAP;
+    return { rows, big, small, spare };
+  };
+  let rows = 1;
+  while (fit(rows).spare < 0) rows++;
+  const { big, small, spare } = fit(rows);
+  const height = n => HEAD + n * step - gap + BOX_PAD;
+
+  // what's left of the row goes to the stacked column, or else evenly to the boxes
+  const smallW = MIN + spare, smallCols = Math.floor((smallW - 2 * BOX_PAD + gap) / step);
+  const smallH = small.map(g => height(Math.ceil(g.items.length / smallCols)));
+  const h = Math.max(big.length ? height(rows) : 0, smallH.reduce((a, b) => a + b, 0) + Math.max(0, small.length - 1) * BOX_GAP);
+
+  const draw = (g, x, by, w, bh, cols) => {
+    box(x, by, w, bh);
+    text(x + BOX_PAD, by + 17, g.label, { size: 12, weight: 600 });
+    text(x + BOX_PAD, by + 32, share(g.items), { size: 11, fill: C.dim });
+    squares(x + BOX_PAD, by + HEAD, cols, g.items, cell, gap);
+  };
+  let x = PAD;
+  big.forEach((g, i) => {
+    const extra = small.length ? 0 : Math.floor(spare / big.length) + (i < spare % big.length ? 1 : 0);
+    draw(g, x, ty, g.w + extra, h, g.cols);
+    x += g.w + extra + BOX_GAP;
+  });
+  // stacked boxes split the row's height evenly when they fit that way
+  const even = Math.floor((h - (small.length - 1) * BOX_GAP) / small.length);
+  const stretch = smallH.every(sh => sh <= even);
+  let by = ty;
+  small.forEach((g, i) => {
+    const bh = i === small.length - 1 ? ty + h - by : stretch ? even : smallH[i];
+    draw(g, x, by, smallW, bh, smallCols);
+    by += bh + BOX_GAP;
   });
   return h;
 }
 
-// A row of boxes, one per group, each as wide as its share of the items but at least wide enough
-// for its label. Returns the row's height.
-function row(ty, groups, cell = CELL, gap = GAP) {
-  groups = groups.filter(g => g.items.length);
-  const total = groups.reduce((n, g) => n + g.items.length, 0);
-  const MIN = 120, free = W - 2 * PAD - (groups.length - 1) * 6;
-  const small = groups.filter(g => (free * g.items.length) / total < MIN);
-  const big = total - small.reduce((n, g) => n + g.items.length, 0), rest = free - small.length * MIN;
-  let x = PAD, h = 0;
-  for (const g of groups) {
-    const w = small.includes(g) ? MIN : g === groups.at(-1) ? W - PAD - x : Math.round((rest * g.items.length) / big);
-    h = Math.max(h, tile(x, ty, w, `${g.label}: ${pct(g.items.filter(i => i.ok).length, g.items.length)}`, g.items, cell, gap));
-    x += w + 6;
+// What the colours mean, at the top right.
+{
+  let x = W - PAD;
+  for (const [label, fill, w] of [['Missing', C.off, 58], ['Covered', C.on, 62]]) {
+    x -= w;
+    svg.push(`<rect x="${x}" y="${y + 4}" width="10" height="10" rx="2" fill="${fill}"/>`);
+    text(x + 15, y + 13, label, { size: 11, fill: C.dim });
+    x -= 12;
   }
-  return h;
 }
 
 // ---- Partner rosters, from Rostermania ----
@@ -96,22 +146,27 @@ if (existsSync(rmPath)) {
   const all = byRegion.flatMap(r => r.teams.flatMap(t => t.players));
   text(PAD, y + 14, `Partner rosters on the list: ${pct(all.filter(p => p.ok).length, all.length)}`, { size: 15, weight: 600 });
   y += 28;
-  // Regions two by two, their teams four to a row.
-  const rw = (W - 2 * PAD - PAD) / 2, tw = (rw - 3 * 6) / 4;
+  // Regions two by two, their teams four to a row. The squares are as large as lets the biggest
+  // roster stay on one line, so every box is the same height.
+  const rw = (W - 2 * PAD - PAD) / 2, tw = (rw - 3 * BOX_GAP) / 4;
+  const most = Math.max(...byRegion.flatMap(r => r.teams.map(t => t.players.length)));
+  const cell = Math.max(8, Math.min(11, Math.floor((tw - 2 * BOX_PAD + 2) / most) - 2));
+  const cols = Math.floor((tw - 2 * BOX_PAD + 2) / (cell + 2));
+  const teamH = 26 + Math.ceil(most / cols) * (cell + 2) - 2 + BOX_PAD;
   for (let i = 0; i < byRegion.length; i += 2) {
-    let rowH = 0;
-    byRegion.slice(i, i + 2).forEach((r, j) => {
+    const pair = byRegion.slice(i, i + 2);
+    pair.forEach((r, j) => {
       const x = PAD + j * (rw + PAD);
-      const ps = r.teams.flatMap(t => t.players);
-      text(x, y + 12, `${r.region}: ${pct(ps.filter(p => p.ok).length, ps.length)}`, { size: 12 });
-      let ty = y + 20, h = 0;
+      text(x, y + 12, `${r.region}: ${share(r.teams.flatMap(t => t.players))}`, { size: 12 });
       r.teams.forEach((t, k) => {
-        if (k && k % 4 === 0) { ty += h + 6; h = 0; }
-        const ok = t.players.filter(p => p.ok).length;
-        h = Math.max(h, tile(x + (k % 4) * (tw + 6), ty, tw, `${t.code} ${ok}/${t.players.length}`, t.players));
+        const tx = x + (k % 4) * (tw + BOX_GAP), ty = y + 20 + Math.floor(k / 4) * (teamH + BOX_GAP);
+        box(tx, ty, tw, teamH);
+        text(tx + BOX_PAD, ty + 17, `${t.code} ${t.players.filter(p => p.ok).length}/${t.players.length}`, { size: 11, fill: C.dim });
+        squares(tx + BOX_PAD, ty + 26, cols, t.players, cell, 2);
       });
-      rowH = Math.max(rowH, ty + h - y);
     });
+    const lines = Math.ceil(Math.max(...pair.map(r => r.teams.length)) / 4);
+    const rowH = 20 + lines * (teamH + BOX_GAP) - BOX_GAP;
     y += rowH + 16;
   }
   y += 8;
@@ -137,7 +192,7 @@ if (existsSync(vctFile)) {
       label: region,
       items: mine.filter(i => i.region === region).sort((a, b) => b.ok - a.ok || a.name.localeCompare(b.name)),
     }));
-    y += row(y, groups, tier === 1 ? 7 : 5, 1) + 12;
+    y += row(y, groups, tier === 1 ? 7 : 5, 1) + 14;
   }
   y += 8;
 } else console.warn('No data/vct-players.json: leaving out the tier 1 and 2 panel.');
@@ -156,7 +211,7 @@ y += 28;
     label: region,
     items: accounts.filter(a => a.region === region).sort((a, b) => b.ok - a.ok || a.key.localeCompare(b.key)),
   }));
-  y += row(y, groups) + PAD;
+  y += row(y, groups, 8, 2) + PAD;
 }
 
 const out = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${y}" viewBox="0 0 ${W} ${y}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
