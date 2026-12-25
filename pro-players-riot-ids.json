@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:48:48.659Z",
+  "generatedAt": "2026-12-25T01:54:28.445Z",
   "riotIdsUpdatedAt": "2026-12-24T23:48:32.069Z",
   "players": [
     {
@@ -2202,8 +2202,8 @@
     },
     {
       "handle": "doozy",
-      "team": "Dark Passage",
-      "teamCode": "DP",
+      "team": null,
+      "teamCode": null,
       "region": "EMEA",
       "baseRegion": "EMEA",
       "countryCode": "tr",
@@ -5938,8 +5938,8 @@
     },
     {
       "handle": "neqa",
-      "team": "Dark Passage",
-      "teamCode": "DP",
+      "team": null,
+      "teamCode": null,
       "region": "EMEA",
       "baseRegion": "EMEA",
       "countryCode": "tr",
@@ -7257,6 +7257,20 @@
         {
           "puuid": "8a70e0f9-a50c-5116-9546-8a3dfd64a510",
           "riotId": "sanoj#bre"
+        }
+      ]
+    },
+    {
+      "handle": "santnas",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "mn",
+      "accounts": [
+        {
+          "puuid": "dd089f32-77f6-5ab0-af69-a7eeb9036f08",
+          "riotId": null
         }
       ]
     },
