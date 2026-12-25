@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T14:40:43.324Z",
+ "generatedAt": "2026-12-25T17:04:06.848Z",
  "accounts": {
   "54536b12-3b06-53a4-8f68-aee0caf00ad1": {
    "tier": 27,
@@ -2736,6 +2736,12 @@
    "name": "Radiant",
    "rr": 1225,
    "act": "V26: ACT IV"
+  },
+  "55ee8a18-50d5-5bcb-a574-f5c7e0cfd4c6": {
+   "tier": 26,
+   "name": "Immortal 3",
+   "rr": 502,
+   "act": "V26: ACT VI"
   },
   "e77bf61e-7649-55e1-9f94-fd9a5ab9563b": {
    "tier": 27,

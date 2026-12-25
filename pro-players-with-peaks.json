@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T14:40:43.324Z",
-  "riotIdsUpdatedAt": "2026-12-25T14:40:05.893Z",
+  "generatedAt": "2026-12-25T17:04:06.848Z",
+  "riotIdsUpdatedAt": "2026-12-25T17:03:49.939Z",
   "players": [
     {
       "handle": "13RD",
@@ -13201,6 +13201,17 @@
             "act": "V26: ACT IV"
           },
           "peakStatus": "ok"
+        },
+        {
+          "puuid": "55ee8a18-50d5-5bcb-a574-f5c7e0cfd4c6",
+          "riotId": "GMX Contine#Boss",
+          "peak": {
+            "tier": 26,
+            "name": "Immortal 3",
+            "rr": 502,
+            "act": "V26: ACT VI"
+          },
+          "peakStatus": "ok"
         }
       ],
       "peak": {
@@ -20828,6 +20839,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-25T14:40:57.256Z",
-  "resolvedAccounts": 772
+  "resolvedAt": "2026-12-25T17:04:17.428Z",
+  "resolvedAccounts": 773
 }
