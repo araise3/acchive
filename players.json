@@ -2042,8 +2042,8 @@
   },
   {
     "handle": "doozy",
-    "team": "Dark Passage",
-    "teamCode": "DP",
+    "team": null,
+    "teamCode": null,
     "region": "EMEA",
     "baseRegion": "EMEA",
     "countryCode": "tr",
@@ -5509,8 +5509,8 @@
   },
   {
     "handle": "neqa",
-    "team": "Dark Passage",
-    "teamCode": "DP",
+    "team": null,
+    "teamCode": null,
     "region": "EMEA",
     "baseRegion": "EMEA",
     "countryCode": "tr",
