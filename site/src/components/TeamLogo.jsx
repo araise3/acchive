@@ -5,10 +5,10 @@ import sizes from "@/lib/logo-sizes.json";
 // Team logo, sized optically (scripts/normalize-logos.py, Sanity's "logo soup" method) so a
 // 4:1 wordmark and a tall crest look equally big, and centered in a slot of fixed width so
 // the team names next to it line up. The size is known before the image loads.
-// size "sm": table cells (base 18px in a 36×24 slot). "lg": team cards (base 30px in 48×40).
+// size "sm": table cells (base 20px in a 36×24 slot). "lg": team cards (base 34px in 48×40).
 const SLOTS = {
-  sm: { base: 18, w: 36, h: 24, className: "h-6 w-9" },
-  lg: { base: 30, w: 48, h: 40, className: "h-10 w-12" },
+  sm: { base: 20, w: 36, h: 24, className: "h-6 w-9" },
+  lg: { base: 34, w: 48, h: 40, className: "h-10 w-12" },
 };
 
 // Teams with a logo in public/images/teams (sized in logo-sizes.json); the others show their name only.
