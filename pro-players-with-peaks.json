@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T02:43:34.036Z",
-  "riotIdsUpdatedAt": "2026-12-25T02:43:15.118Z",
+  "generatedAt": "2026-12-25T03:38:01.324Z",
+  "riotIdsUpdatedAt": "2026-12-25T03:37:26.529Z",
   "players": [
     {
       "handle": "13RD",
@@ -17074,6 +17074,25 @@
       "peakPuuid": "8e799465-6290-5c0a-b67b-15c32ed0083b"
     },
     {
+      "handle": "Suka",
+      "team": "GAM Esports",
+      "teamCode": "GAM",
+      "region": "Pacific",
+      "baseRegion": "Pacific",
+      "countryCode": "VN",
+      "accounts": [
+        {
+          "puuid": "8c50e020-cf08-56de-9fff-04fa6cfca8b2",
+          "riotId": null,
+          "peak": null,
+          "peakStatus": "unresolved"
+        }
+      ],
+      "peak": null,
+      "peakRiotId": null,
+      "peakPuuid": null
+    },
+    {
       "handle": "Sultan",
       "team": null,
       "teamCode": null,
@@ -20799,6 +20818,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-25T02:43:48.056Z",
+  "resolvedAt": "2026-12-25T03:38:09.477Z",
   "resolvedAccounts": 767
 }
