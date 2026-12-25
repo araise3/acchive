@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T17:04:06.848Z",
-  "riotIdsUpdatedAt": "2026-12-25T17:03:49.939Z",
+  "generatedAt": "2026-12-25T23:46:55.060Z",
+  "riotIdsUpdatedAt": "2026-12-25T23:46:35.026Z",
   "players": [
     {
       "handle": "13RD",
@@ -2220,7 +2220,7 @@
           "peak": {
             "tier": 27,
             "name": "Radiant",
-            "rr": 627,
+            "rr": 676,
             "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
@@ -2229,7 +2229,7 @@
       "peak": {
         "tier": 27,
         "name": "Radiant",
-        "rr": 627,
+        "rr": 676,
         "act": "V26: ACT VI"
       },
       "peakRiotId": "BossBoi#1010",
@@ -4453,7 +4453,7 @@
           "peak": {
             "tier": 26,
             "name": "Immortal 3",
-            "rr": 268,
+            "rr": 281,
             "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
@@ -4462,7 +4462,7 @@
       "peak": {
         "tier": 26,
         "name": "Immortal 3",
-        "rr": 268,
+        "rr": 281,
         "act": "V26: ACT VI"
       },
       "peakRiotId": "Dlasqx1#BMTH",
@@ -8172,7 +8172,7 @@
       "accounts": [
         {
           "puuid": "53235d9b-8299-5b02-b51e-5b03fa68f5dc",
-          "riotId": "SEN JonahP#0004",
+          "riotId": "JonahP#0004",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -8188,7 +8188,7 @@
         "rr": 1098,
         "act": "EPISODE 3: ACT II"
       },
-      "peakRiotId": "SEN JonahP#0004",
+      "peakRiotId": "JonahP#0004",
       "peakPuuid": "53235d9b-8299-5b02-b51e-5b03fa68f5dc"
     },
     {
@@ -16833,7 +16833,7 @@
       "accounts": [
         {
           "puuid": "4c7a6312-8720-57ff-8637-b2871563224c",
-          "riotId": "T1 Ruby#0923",
+          "riotId": "reality surf#xxx",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -16849,7 +16849,7 @@
         "rr": 764,
         "act": "V26: ACT IV"
       },
-      "peakRiotId": "T1 Ruby#0923",
+      "peakRiotId": "reality surf#xxx",
       "peakPuuid": "4c7a6312-8720-57ff-8637-b2871563224c"
     },
     {
@@ -20839,6 +20839,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-25T17:04:17.428Z",
-  "resolvedAccounts": 773
+  "resolvedAt": "2026-12-25T23:50:26.010Z",
+  "resolvedAccounts": 775
 }
