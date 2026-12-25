@@ -154,10 +154,13 @@
 
 /* ---- Content that appears ---- */
 
-/* motion-enter: fades in and rises into place; set --rise for another distance or direction.
-   Radix skips it on the tab shown at page load. */
-.motion-enter,
+/* A tab only fades: flags, logos and text round to whole pixels separately, so moving a view full of
+   them makes them jitter against each other. Radix skips it on the tab shown at page load. */
 [data-slot="tabs-content"][data-state="active"] {
+  animation: motion-fade-in 200ms ease-out backwards;
+}
+/* motion-enter: fades in and rises into place; set --rise for another distance or direction. */
+.motion-enter {
   animation: motion-fade-in 200ms var(--ease-out) backwards;
 
   @media (prefers-reduced-motion: no-preference) {

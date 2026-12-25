@@ -280,7 +280,7 @@ export default function App() {
             the real one.
           </p>
           {data || error ? (
-            <dl className="motion-enter mt-6 grid w-full max-w-md grid-cols-3 divide-x rounded-xl border bg-card">
+            <dl className="mt-6 grid w-full max-w-md grid-cols-3 divide-x rounded-xl border bg-card">
               {[
                 [players.length, "Pros"],
                 [stats.accounts, "Accounts"],
