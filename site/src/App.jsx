@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { ArrowUpRightIcon, GlobeIcon, ListIcon, SearchIcon, SearchXIcon, UsersIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader } from "@/components/ui/card";
@@ -14,7 +14,7 @@ import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
 import { CountryPicker } from "@/components/CountryPicker";
 import { Pager } from "@/components/Pager";
-import { PlayersTable, firstSortDir, sortPlayers } from "@/components/PlayersTable";
+import { PlayersTable, firstSortDir, parseSort, sortPlayers } from "@/components/PlayersTable";
 import { SuggestDialog } from "@/components/SuggestDialog";
 import { TeamsView } from "@/components/TeamsView";
 import { RegionLabel } from "@/components/RegionLogo";
@@ -31,6 +31,8 @@ function initialParams() {
     query: p.get("q") || "",
     region: REGIONS.includes(region) ? region : "",
     country: /^[A-Z]{2}$/.test(p.get("country") || "") ? p.get("country") : "",
+    partnersOnly: p.get("partners") === "1",
+    sort: parseSort(p.get("sort")),
     view: p.get("view") === "teams" ? "teams" : "players",
   };
 }
@@ -45,14 +47,14 @@ function SiteHeader() {
           <span aria-hidden="true"><span className="text-[#dcc9a3]">acc</span>hive</span>
         </a>
         <div className="ml-auto flex items-center gap-1">
-          <Button variant="ghost" size="sm" asChild>
-            <a href={REPO}>
+          <Button variant="ghost" size="sm" className="pointer-coarse:h-9" asChild>
+            <a href={REPO} target="_blank" rel="noopener">
               GitHub
               <ArrowUpRightIcon className="text-muted-foreground" />
             </a>
           </Button>
           <SuggestDialog>
-            <Button size="sm">Suggest a pro</Button>
+            <Button size="sm" className="pointer-coarse:h-9">Suggest a pro</Button>
           </SuggestDialog>
         </div>
       </div>
@@ -77,18 +79,48 @@ function LoadingRows() {
   );
 }
 
-function NoResults({ term }) {
+// Nothing to show, and the way out: drop the filters when they hide a match, look in Players when the
+// search only misses on Teams (partner teams only), else suggest the pro.
+function NoResults({ term, teams, filtered, unfilteredCount, playersCount, onClearFilters, onShowPlayers }) {
+  const what = teams ? "partner team" : "pro";
+  const title = term ? `No ${what} matching “${term}”${filtered ? " with these filters" : ""}` : `No ${what}s with these filters`;
+  const inPlayers = teams && playersCount > 0;
+  const hidden = filtered && unfilteredCount > 0;
   return (
     <Empty>
       <EmptyHeader>
         <EmptyMedia variant="icon"><SearchXIcon /></EmptyMedia>
-        <EmptyTitle>{term ? `No pro matching “${term}”` : "No pros in this filter"}</EmptyTitle>
-        <EmptyDescription>They may not be in the list yet. Know their account? Send it to us.</EmptyDescription>
+        <EmptyTitle>{title}</EmptyTitle>
+        <EmptyDescription>
+          {inPlayers
+            ? `Teams shows partner teams only. ${playersCount === 1 ? "1 pro matches" : `${playersCount} pros match`} in Players.`
+            : hidden
+              ? `Without the filters there ${unfilteredCount === 1 ? "is 1 match" : `are ${unfilteredCount} matches`}.`
+              : "They may not be in the list yet. Know their account? Send it to us."}
+        </EmptyDescription>
+      </EmptyHeader>
+      <EmptyContent className="flex-row justify-center">
+        {inPlayers && <Button variant="outline" size="sm" className="pointer-coarse:h-9" onClick={onShowPlayers}>Show in Players</Button>}
+        {filtered && <Button variant="outline" size="sm" className="pointer-coarse:h-9" onClick={onClearFilters}>Clear filters</Button>}
+        {!inPlayers && !hidden && (
+          <SuggestDialog initialHandle={term}>
+            <Button variant="outline" size="sm" className="pointer-coarse:h-9">Suggest a pro</Button>
+          </SuggestDialog>
+        )}
+      </EmptyContent>
+    </Empty>
+  );
+}
+
+function LoadError({ onRetry }) {
+  return (
+    <Empty role="alert">
+      <EmptyHeader>
+        <EmptyTitle>Couldn't load the player list</EmptyTitle>
+        <EmptyDescription>Check your connection, or try again in a minute.</EmptyDescription>
       </EmptyHeader>
       <EmptyContent>
-        <SuggestDialog initialHandle={term}>
-          <Button variant="outline" size="sm">Suggest a pro</Button>
-        </SuggestDialog>
+        <Button variant="outline" size="sm" className="pointer-coarse:h-9" onClick={onRetry}>Try again</Button>
       </EmptyContent>
     </Empty>
   );
@@ -135,28 +167,31 @@ export default function App() {
   const [query, setQuery] = useState(init.query);
   const [region, setRegion] = useState(init.region);
   const [country, setCountry] = useState(init.country);
-  const [partnersOnly, setPartnersOnly] = useState(false);
+  const [partnersOnly, setPartnersOnly] = useState(init.partnersOnly);
   const [page, setPage] = useState(1);
-  const [sort, setSort] = useState(null); // null = best match / partner players first; else { key, dir }
+  const [sort, setSort] = useState(init.sort); // null = best match / partner players first; else { key, dir }
   const search = useRef(null);
   const listTop = useRef(null);
 
-  useEffect(() => {
+  const load = useCallback(() => {
+    setError(false);
     fetch("/api/players")
       .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
       .then((body) => setData({ players: prepare(body.players), version: body.version }))
       .catch(() => setError(true));
   }, []);
+  useEffect(load, [load]);
 
   // Focus the search on load with a mouse and keyboard only: on a phone it would open the keyboard over the page.
   useEffect(() => {
     if (matchMedia("(hover: hover) and (pointer: fine)").matches) search.current?.focus();
   }, []);
 
-  // "/" focuses the search
+  // "/" focuses the search, unless something is open on top of the page (the form, a menu, a dropdown)
   useEffect(() => {
     const onKey = (e) => {
-      if (e.key !== "/" || e.target.closest?.("input, textarea, [contenteditable]")) return;
+      if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || e.target.closest?.("input, textarea, [contenteditable]")) return;
+      if (document.querySelector('[role="dialog"], [role="menu"], [role="listbox"]')) return;
       e.preventDefault();
       search.current?.focus();
       search.current?.select();
@@ -172,6 +207,8 @@ export default function App() {
     set("q", query.trim());
     set("region", region);
     set("country", country);
+    set("partners", partnersOnly ? "1" : "");
+    set("sort", sort ? `${sort.key}-${sort.dir}` : "");
     set("view", view === "teams" ? "teams" : "");
     history.replaceState(null, "", u);
     setPage(1);
@@ -188,7 +225,11 @@ export default function App() {
       return s.dir === first ? { key, dir: first === "asc" ? "desc" : "asc" } : null;
     });
   const teams = useMemo(() => teamsOf(players, filters), [players, query, region, country]); // eslint-disable-line react-hooks/exhaustive-deps
-  const countries = useMemo(() => countriesOf(players), [players]);
+  // only countries that give a result with the other filters, counted the same way (Teams is partner teams only)
+  const countries = useMemo(
+    () => countriesOf(filterPlayers(players, { query: "", region, country: "", partnersOnly: partnersOnly || view === "teams" }), country),
+    [players, region, country, partnersOnly, view],
+  );
   const stats = useMemo(
     () => ({
       accounts: players.reduce((n, p) => n + (p.accounts?.length || 0), 0),
@@ -198,6 +239,22 @@ export default function App() {
   );
 
   const term = query.trim();
+  const isTeams = view === "teams";
+  const filtered = !!(region || country || (partnersOnly && !isTeams));
+  const noResults = () => {
+    const open = { query, region: "", country: "", partnersOnly: false };
+    return (
+      <NoResults
+        term={term}
+        teams={isTeams}
+        filtered={filtered}
+        unfilteredCount={filtered ? (isTeams ? teamsOf(players, open) : filterPlayers(players, open)).length : 0}
+        playersCount={isTeams ? filterPlayers(players, { ...filters, partnersOnly: false }).length : 0}
+        onClearFilters={() => { setRegion(""); setCountry(""); if (!isTeams) setPartnersOnly(false); }}
+        onShowPlayers={() => { setPartnersOnly(false); setView("players"); }}
+      />
+    );
+  };
   const pageCount = Math.max(1, Math.ceil(results.length / PAGE_SIZE));
   const pageRows = results.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
   // New page: jump (no smooth scroll, paging is frequent) back to the top of the list if it's scrolled out of view.
@@ -216,7 +273,7 @@ export default function App() {
             Fans often play under their favorite pro's name. Every account here is matched to the player, so the link takes you to
             the real one.
           </p>
-          {data ? (
+          {data || error ? (
             <dl className="mt-6 grid w-full max-w-md grid-cols-3 divide-x rounded-xl border bg-card">
               {[
                 [players.length, "Pros"],
@@ -225,7 +282,7 @@ export default function App() {
               ].map(([n, label]) => (
                 <div key={label} className="flex flex-col-reverse gap-0.5 px-4 py-3">
                   <dt className="truncate text-xs text-muted-foreground">{label}</dt>
-                  <dd className="font-heading text-2xl font-semibold tracking-tight tabular-nums">{n.toLocaleString("en")}</dd>
+                  <dd className="font-heading text-2xl font-semibold tracking-tight tabular-nums">{data ? n.toLocaleString("en") : "–"}</dd>
                 </div>
               ))}
             </dl>
@@ -253,7 +310,8 @@ export default function App() {
                 autoCorrect="off"
                 enterKeyHint="search"
                 spellCheck={false}
-                className="text-base"
+                // the Clear button does this; the browser's own X next to it was a second one
+                className="text-base [&::-webkit-search-cancel-button]:hidden"
               />
               <InputGroupAddon align="inline-end">
                 {query ? (
@@ -305,22 +363,17 @@ export default function App() {
             <Card className="gap-0 py-0">
               <CardHeader className="flex items-center justify-between border-b py-3 [.border-b]:pb-3">
                 <CardDescription aria-live="polite">
-                  {!data ? "Loading players…" : results.length === 0 ? "No matches" : `${results.length} ${results.length === 1 ? "pro" : "pros"}${term ? ` matching “${term}”` : ""}`}
+                  {error ? "Not loaded" : !data ? "Loading players…" : results.length === 0 ? "No matches" : `${results.length} ${results.length === 1 ? "pro" : "pros"}${term ? ` matching “${term}”` : ""}`}
                 </CardDescription>
                 {pageCount > 1 && <CardDescription className="tabular-nums">Page {page} of {pageCount}</CardDescription>}
               </CardHeader>
               <CardContent className="px-0">
                 {error ? (
-                  <Empty>
-                    <EmptyHeader>
-                      <EmptyTitle>Couldn't load the player list</EmptyTitle>
-                      <EmptyDescription>Reload the page to try again.</EmptyDescription>
-                    </EmptyHeader>
-                  </Empty>
+                  <LoadError onRetry={load} />
                 ) : !data ? (
                   <LoadingRows />
                 ) : results.length === 0 ? (
-                  <NoResults term={term} />
+                  noResults()
                 ) : (
                   <PlayersTable players={pageRows} sort={sort} onSort={onSort} />
                 )}
@@ -334,12 +387,14 @@ export default function App() {
           </TabsContent>
 
           <TabsContent value="teams">
-            {!data ? (
+            {error ? (
+              <Card><LoadError onRetry={load} /></Card>
+            ) : !data ? (
               <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {Array.from({ length: 6 }, (_, i) => <Skeleton key={i} className="h-64 rounded-xl" />)}
               </div>
             ) : teams.length === 0 ? (
-              <Card><NoResults term={term} /></Card>
+              <Card>{noResults()}</Card>
             ) : (
               <TeamsView teams={teams} query={query} />
             )}
@@ -350,7 +405,7 @@ export default function App() {
         <footer className="grid max-w-[65ch] gap-1.5 text-sm text-muted-foreground text-pretty">
           <p>Some profiles are private on tracker.gg until the player makes them public there. Riot IDs change, so links follow each account to its current one, checked every few hours.</p>
           <p>
-            Data: <a className="text-foreground underline" href={REPO}>acchive</a> (CC BY 4.0). Not affiliated with Riot
+            Data: <a className="text-foreground underline" href={REPO} target="_blank" rel="noopener">acchive</a> (CC BY 4.0). Not affiliated with Riot
             Games or Tracker Network.
           </p>
         </footer>

@@ -26,6 +26,12 @@ const COLUMNS = [
 // Numbers read best highest first, so their first click sorts descending.
 export const firstSortDir = (key) => (COLUMNS.find((c) => c.key === key)?.numeric ? "desc" : "asc");
 
+// "peak-desc" from the URL -> { key, dir }; null for anything else
+export function parseSort(value) {
+  const [key, dir] = String(value || "").split("-");
+  return COLUMNS.some((c) => c.key === key) && (dir === "asc" || dir === "desc") ? { key, dir } : null;
+}
+
 const text = (s) => String(s || "");
 const VALUE = {
   player: (p) => p._handle,
@@ -67,7 +73,7 @@ function SortHeader({ column, sort, onSort }) {
       <button
         type="button"
         onClick={() => onSort(column.key)}
-        className="-mx-1.5 inline-flex cursor-pointer items-center gap-1 rounded-md px-1.5 py-1 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground aria-pressed:text-foreground"
+        className="-mx-1.5 inline-flex cursor-pointer items-center gap-1 rounded-md px-1.5 py-1 pointer-coarse:py-3 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground aria-pressed:text-foreground"
         aria-pressed={active}
       >
         {column.label}
@@ -107,7 +113,7 @@ export function PlayersTable({ players, sort, onSort }) {
                       href={playerLinks[p.handle]}
                       target="_blank"
                       rel="noopener"
-                      className="truncate underline-offset-4 hover:underline"
+                      className="truncate underline-offset-4 hover:underline pointer-coarse:py-3"
                       title={`${p.handle} on ${playerLinks[p.handle].includes("liquipedia.net") ? "Liquipedia" : "vlr.gg"}`}
                     >
                       {p.handle}

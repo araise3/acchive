@@ -10,6 +10,7 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import { cn } from "@/lib/utils";
 import { copyPlayerLink, copyPuuid, copyRiotId } from "@/lib/account";
 
 // tracker.gg press-kit logo (2878×512 wordmark; its left 512×512 is the square mark)
@@ -23,15 +24,19 @@ const trackerHref = (acc) =>
   acc.riotId ? `https://tracker.gg/valorant/profile/riot/${encodeURIComponent(acc.riotId)}/overview` : "/go/" + acc.puuid;
 
 // tracker.gg button for the main account, and a menu with alt accounts, Copy Riot ID, Copy PUUID and Copy link.
+// With alts, each account shows its Riot ID, so it's clear which is which before opening or copying.
 // compact: the square logo only (team cards); rows switch to it on phones.
 export function AccountActions({ player, compact = false, onRiotId }) {
   const accounts = player.accounts || [];
   if (!accounts.length) return null;
   const main = accounts[0];
+  const hasAlts = accounts.length > 1;
+  // touch: the buttons keep their size but take taps from the row's full height
+  const tapArea = "pointer-coarse:relative pointer-coarse:after:absolute pointer-coarse:after:-inset-y-2 pointer-coarse:after:inset-x-0";
 
   return (
     <ButtonGroup aria-label={`${player.handle}'s accounts`}>
-      <Button variant="outline" size={compact ? "icon-sm" : "sm"} className={compact ? undefined : "max-sm:w-7 max-sm:px-0"} asChild>
+      <Button variant="outline" size={compact ? "icon-sm" : "sm"} className={cn(tapArea, !compact && "max-sm:w-7 max-sm:px-0")} asChild>
         <a href={trackerHref(main)} target="_blank" rel="noopener" aria-label={`Open ${player.handle} on Tracker.gg`} title="Open on Tracker.gg">
           {compact ? (
             <TrackerLogo compact />
@@ -46,7 +51,7 @@ export function AccountActions({ player, compact = false, onRiotId }) {
       </Button>
       <DropdownMenu>
         <DropdownMenuTrigger asChild>
-          <Button variant="outline" size="icon-sm" aria-label={`More for ${player.handle}`}>
+          <Button variant="outline" size="icon-sm" className={tapArea} aria-label={`More for ${player.handle}`}>
             <ChevronDownIcon />
           </Button>
         </DropdownMenuTrigger>
@@ -57,7 +62,10 @@ export function AccountActions({ player, compact = false, onRiotId }) {
               <DropdownMenuItem key={acc.puuid} asChild>
                 <a href={trackerHref(acc)} target="_blank" rel="noopener">
                   <TrackerLogo compact />
-                  {i === 0 ? "Main account" : `Alt account ${i}`}
+                  <span className="grid min-w-0">
+                    {i === 0 ? "Main account" : `Alt account ${i}`}
+                    {hasAlts && acc.riotId && <span className="truncate text-xs text-muted-foreground">{acc.riotId}</span>}
+                  </span>
                   <ArrowUpRightIcon className="ml-auto" />
                 </a>
               </DropdownMenuItem>
@@ -72,11 +80,11 @@ export function AccountActions({ player, compact = false, onRiotId }) {
               }}
             >
               <CopyIcon />
-              Copy Riot ID
+              {hasAlts ? "Copy main Riot ID" : "Copy Riot ID"}
             </DropdownMenuItem>
             <DropdownMenuItem onSelect={() => copyPuuid(player.handle, main.puuid)}>
               <FingerprintIcon />
-              Copy PUUID
+              {hasAlts ? "Copy main PUUID" : "Copy PUUID"}
             </DropdownMenuItem>
             <DropdownMenuItem onSelect={() => copyPlayerLink(player.handle)}>
               <LinkIcon />

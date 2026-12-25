@@ -18,6 +18,9 @@ const PUUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
 
 const empty = { handle: "", accounts: "", region: "", team: "", country: "", evidence: "", contact: "", website: "" };
 
+// in the order they appear, to put the cursor in the first one that needs fixing
+const REQUIRED = ["handle", "region", "accounts", "evidence"];
+
 function validate(f) {
   const errors = {};
   if (!f.handle.trim()) errors.handle = "Enter the pro's name.";
@@ -41,7 +44,7 @@ function Field({ id, label, optional, hint, error, wide, children }) {
         {optional && <span className="text-xs text-muted-foreground">Optional</span>}
       </div>
       {children}
-      {error ? <p id={`${id}-error`} className="px-[3px] text-xs text-destructive">{error}</p> : hint && <p className="px-[3px] text-xs text-muted-foreground">{hint}</p>}
+      {error ? <p id={`${id}-error`} className="px-[3px] text-xs text-destructive">{error}</p> : hint && <p id={`${id}-hint`} className="px-[3px] text-xs text-muted-foreground">{hint}</p>}
     </div>
   );
 }
@@ -54,13 +57,17 @@ export function SuggestDialog({ children, initialHandle = "" }) {
   const [failure, setFailure] = useState("");
   const [issue, setIssue] = useState(null);
   const openedAt = useRef(0);
+  const prefilled = useRef(""); // the name last filled in from the search
 
   const onOpenChange = (next) => {
     setOpen(next);
     if (next) {
       openedAt.current = Date.now();
-      if (state === "sent" || state === "failed") { setState("idle"); setForm({ ...empty, handle: initialHandle }); setErrors({}); }
-      else if (!form.handle && initialHandle) setForm((f) => ({ ...f, handle: initialHandle }));
+      // a sent form starts over; an unsent one keeps what was typed, also after a failed try
+      if (state === "sent") { setForm({ ...empty, handle: initialHandle }); setErrors({}); }
+      else if (form.handle === prefilled.current) setForm((f) => ({ ...f, handle: initialHandle }));
+      if (state === "sent" || state === "failed") setState("idle");
+      prefilled.current = initialHandle;
     }
   };
   const set = (key) => (e) => {
@@ -73,7 +80,8 @@ export function SuggestDialog({ children, initialHandle = "" }) {
     e.preventDefault();
     const found = validate(form);
     setErrors(found);
-    if (Object.keys(found).length) return;
+    const first = REQUIRED.find((key) => found[key]);
+    if (first) { document.getElementById(`s-${first}`)?.focus(); return; }
     setState("sending");
     try {
       const res = await fetch("/api/suggest", {
@@ -95,6 +103,14 @@ export function SuggestDialog({ children, initialHandle = "" }) {
     }
   }
 
+  // Enter in a field marked "next" (what phone keyboards show on the key) goes on instead of sending a half-filled form
+  const onKeyDown = (e) => {
+    if (e.key !== "Enter" || e.nativeEvent.isComposing || e.target.enterKeyHint !== "next") return;
+    e.preventDefault();
+    document.getElementById({ "s-handle": "s-region", "s-team": "s-country", "s-country": "s-evidence" }[e.target.id])?.focus();
+  };
+  const describe = (key, hint) => (errors[key] ? `s-${key}-error` : hint ? `s-${key}-hint` : undefined);
+
   const sending = state === "sending";
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
@@ -102,7 +118,7 @@ export function SuggestDialog({ children, initialHandle = "" }) {
       <DialogContent
         className="max-h-[calc(100dvh-2rem)] overflow-y-auto sm:max-w-lg sm:p-6"
         // on a phone, focusing the first field would throw the keyboard over the form before it's read
-        onOpenAutoFocus={(e) => { if (matchMedia("(pointer: coarse)").matches) e.preventDefault(); }}
+        onOpenAutoFocus={(e) => { if (matchMedia("(pointer: coarse)").matches) { e.preventDefault(); e.currentTarget.focus(); } }}
       >
         {state === "sent" ? (
           <div className="grid justify-items-center gap-3 py-6 text-center">
@@ -121,7 +137,7 @@ export function SuggestDialog({ children, initialHandle = "" }) {
             </div>
           </div>
         ) : (
-          <form onSubmit={submit} noValidate className="grid gap-6">
+          <form onSubmit={submit} onKeyDown={onKeyDown} noValidate className="grid gap-6">
             <DialogHeader>
               <DialogTitle>Suggest a pro</DialogTitle>
               <DialogDescription className="text-pretty">
@@ -132,11 +148,11 @@ export function SuggestDialog({ children, initialHandle = "" }) {
             {/* one grid, so every row has the same gap and paired fields line up; only full-width rows carry a hint */}
             <div className="grid gap-x-4 gap-y-5 sm:grid-cols-2">
               <Field id="s-handle" label="Pro" error={errors.handle}>
-                <Input id="s-handle" className="h-9" value={form.handle} onChange={set("handle")} placeholder="aspas" autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false} enterKeyHint="next" maxLength={40} aria-invalid={!!errors.handle} />
+                <Input id="s-handle" className="h-9" value={form.handle} onChange={set("handle")} placeholder="aspas" autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false} enterKeyHint="next" maxLength={40} aria-invalid={!!errors.handle} aria-describedby={describe("handle")} />
               </Field>
               <Field id="s-region" label="Region" error={errors.region}>
                 <Select value={form.region} onValueChange={set("region")}>
-                  <SelectTrigger id="s-region" className="w-full data-[size=default]:h-9" aria-invalid={!!errors.region}><SelectValue placeholder="Pick one" /></SelectTrigger>
+                  <SelectTrigger id="s-region" className="w-full data-[size=default]:h-9" aria-invalid={!!errors.region} aria-describedby={describe("region")}><SelectValue placeholder="Pick one" /></SelectTrigger>
                   <SelectContent position="popper" align="start">
                     {[...REGIONS, "Not sure"].map((r) => <SelectItem key={r} value={r}><RegionLabel region={r} /></SelectItem>)}
                   </SelectContent>
@@ -144,7 +160,7 @@ export function SuggestDialog({ children, initialHandle = "" }) {
               </Field>
 
               <Field id="s-accounts" label="Riot ID" wide hint="Several accounts? Put each on its own line." error={errors.accounts}>
-                <Textarea id="s-accounts" value={form.accounts} onChange={set("accounts")} placeholder="Name#TAG" rows={1} className="min-h-9 resize-none py-[5px]" autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false} aria-invalid={!!errors.accounts} />
+                <Textarea id="s-accounts" value={form.accounts} onChange={set("accounts")} placeholder="Name#TAG" rows={1} className="min-h-9 resize-none py-[5px]" autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false} aria-invalid={!!errors.accounts} aria-describedby={describe("accounts", true)} />
               </Field>
 
               <Field id="s-team" label="Team" optional>
@@ -155,11 +171,11 @@ export function SuggestDialog({ children, initialHandle = "" }) {
               </Field>
 
               <Field id="s-evidence" label="How do you know it's theirs?" wide hint="A link helps most: their stream, a post by them or their team, or the account playing with their teammates." error={errors.evidence}>
-                <Textarea id="s-evidence" value={form.evidence} onChange={set("evidence")} placeholder="twitch.tv/… shows this account in the top left" rows={3} maxLength={2000} aria-invalid={!!errors.evidence} />
+                <Textarea id="s-evidence" value={form.evidence} onChange={set("evidence")} placeholder="twitch.tv/… shows this account in the top left" rows={3} maxLength={2000} aria-invalid={!!errors.evidence} aria-describedby={describe("evidence", true)} />
               </Field>
 
               <Field id="s-contact" label="Your Discord or X" optional wide hint="Only so we can ask you a question.">
-                <Input id="s-contact" className="h-9" value={form.contact} onChange={set("contact")} placeholder="@yourname" autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false} enterKeyHint="send" maxLength={60} />
+                <Input id="s-contact" className="h-9" value={form.contact} onChange={set("contact")} placeholder="@yourname" autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false} enterKeyHint="send" maxLength={60} aria-describedby={describe("contact", true)} />
               </Field>
 
               {/* left empty by people; bots that fill every field get dropped */}

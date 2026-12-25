@@ -80,9 +80,10 @@ export function teamsOf(players, { query, region, country }) {
   return teams.sort((a, b) => REGIONS.indexOf(a.region) - REGIONS.indexOf(b.region) || a.name.localeCompare(b.name));
 }
 
-// [{ code, name, count }] for the country picker, most players first
-export function countriesOf(players) {
-  const counts = new Map();
+// [{ code, name, count }] for the country picker, most players first. The selected country stays in
+// the list even at 0, so it can be seen and changed.
+export function countriesOf(players, selected) {
+  const counts = new Map(selected ? [[selected, 0]] : []);
   for (const p of players) if (p.countryCode) counts.set(p.countryCode, (counts.get(p.countryCode) || 0) + 1);
   return [...counts].map(([code, count]) => ({ code, name: countryName(code), count })).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 }

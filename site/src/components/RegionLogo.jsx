@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils";
 
 // The VCT league marks, the same files vlravg uses: Liquipedia's copies of Riot's league icons
-// (VCT 2023 Americas League, VCT 2024 EMEA League dark mode, VCT 2023 Pacific League, VCT China),
+// (VCT 2023 Americas League, VCT 2027 EMEA League dark mode, VCT 2023 Pacific League, VCT China),
 // trimmed and shrunk to 64px. Decorative: the region's name always sits next to it.
 const LOGOS = {
   Americas: "/images/regions/americas.png",
