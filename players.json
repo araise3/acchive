@@ -664,8 +664,8 @@
   },
   {
     "handle": "BadreX",
-    "team": "Eternal Fire",
-    "teamCode": "EF",
+    "team": "PCIFIC Esports",
+    "teamCode": "PCF",
     "region": "EMEA",
     "baseRegion": "EMEA",
     "countryCode": "TR",
@@ -677,8 +677,8 @@
   },
   {
     "handle": "baha",
-    "team": null,
-    "teamCode": null,
+    "team": "Fire Flux Esports",
+    "teamCode": "FFX",
     "region": "EMEA",
     "baseRegion": "EMEA",
     "countryCode": "tr",
@@ -1041,8 +1041,8 @@
   },
   {
     "handle": "brave",
-    "team": "Fire Flux Esports",
-    "teamCode": "FFX",
+    "team": null,
+    "teamCode": null,
     "region": "EMEA",
     "baseRegion": "EMEA",
     "countryCode": "tr",
@@ -2809,8 +2809,8 @@
   },
   {
     "handle": "gin",
-    "team": "HAM TIME",
-    "teamCode": "HAM",
+    "team": "GAM Esports",
+    "teamCode": "GAM",
     "region": "Pacific",
     "baseRegion": "Pacific",
     "countryCode": "VN",
@@ -3095,9 +3095,9 @@
   },
   {
     "handle": "heybay",
-    "team": "Weibo Gaming",
-    "teamCode": "WBG",
-    "region": "China",
+    "team": null,
+    "teamCode": null,
+    "region": "Pacific",
     "baseRegion": "Pacific",
     "countryCode": "HK",
     "accounts": [
@@ -5076,9 +5076,9 @@
     ]
   },
   {
-    "handle": "mihloggg",
-    "team": null,
-    "teamCode": null,
+    "handle": "Mihlog",
+    "team": "GAM Esports",
+    "teamCode": "GAM",
     "region": "Pacific",
     "baseRegion": "Pacific",
     "countryCode": "VN",
@@ -6737,8 +6737,8 @@
   },
   {
     "handle": "santnas",
-    "team": null,
-    "teamCode": null,
+    "team": "Team MIO",
+    "teamCode": "MIO",
     "region": "Pacific",
     "baseRegion": "Pacific",
     "countryCode": "mn",
@@ -8027,8 +8027,8 @@
   },
   {
     "handle": "TITOUNE",
-    "team": "F9 EICAR",
-    "teamCode": "F9",
+    "team": null,
+    "teamCode": null,
     "region": "EMEA",
     "baseRegion": "EMEA",
     "countryCode": "FR",
