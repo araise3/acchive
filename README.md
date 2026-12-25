@@ -36,7 +36,7 @@ account identifier that never changes, even when the player renames.
 
 - **Every account**, not just the main: alts are listed in order, main first.
 - **Team, region and country** for each pro, with VCT partner teams marked, kept current every week from Rostermania and Liquipedia.
-- **Peak rank** for every account, refreshed daily from tracker.gg.
+- **Peak rank** for every account from tracker.gg, checked again every two weeks.
 - **Dated releases** in JSON and CSV, with a change list for each.
 - **Checked on every change**: a CI check validates and formats the list, so the files stay clean.
 
@@ -138,8 +138,9 @@ every 6 hours and stores it with the site's Worker. The site then links tracker.
 
 ## Peaks
 
-Every day, and after every Riot IDs run, the **Peaks** workflow looks up each account's lifetime
-peak rank and RR on tracker.gg (`scripts/resolve-peaks.mjs`), rebuilds the site's Peak column
+Every day, and after every Riot IDs run, the **Peaks** workflow looks up lifetime peak ranks and RR
+on tracker.gg (`scripts/resolve-peaks.mjs`): for accounts without a result yet, and again for those
+whose result is two weeks old, up to 100 of them per run. It then rebuilds the site's Peak column
 (`site/src/lib/peaks.json`) and the status overview, and commits whatever changed. Riot IDs runs
 after every change to `players.json`, so new pros get their peak as soon as their Riot IDs are
 known. It reads the Tracker Network API key from the `TRN_API_KEY` secret.

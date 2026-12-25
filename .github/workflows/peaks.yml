@@ -5,8 +5,8 @@ name: Peaks
 # site/src/lib/peaks.json for the site's Peak column and the README's status overview
 # (.github/assets/status.svg, scripts/build-status.mjs). Commits whatever changed back to main; an
 # unchanged run commits nothing. Runs every day, after every successful Riot IDs run (which follows
-# each change to players.json, so new pros get their peaks once their Riot IDs are known; only
-# accounts without a peak yet are looked up), and by hand.
+# each change to players.json, so new pros get their peaks once their Riot IDs are known; accounts
+# that have a result are looked up again when it is two weeks old), and by hand.
 on:
   schedule:
     - cron: "47 5 * * *"

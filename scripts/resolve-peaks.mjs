@@ -16,7 +16,8 @@
 // Pacing: one request at a time, 2 s apart (the repo's cadence). No fuse; backs off on 429
 // (honours Retry-After), retries 5xx/network with growing pauses, pauses 3 min on a 403 block
 // page and aborts the run if the block persists.
-// Resumable: every resolved account is appended to peak-results.jsonl; re-running skips done ids.
+// Resumable: every resolved account is appended to peak-results.jsonl; re-running skips done ids until
+// their result is two weeks old. Then they are looked up again, so a new peak shows up.
 
 import { readFileSync, writeFileSync, appendFileSync, existsSync } from 'node:fs';
 
@@ -32,10 +33,14 @@ if (!API_KEY) {
 //   node scripts/resolve-peaks.mjs --in players-missing-peaks.json --out players-missing-peaks-with-peaks.json
 const argVal = (flag, def) => { const i = process.argv.indexOf(flag); return i >= 0 && process.argv[i + 1] ? process.argv[i + 1] : def; };
 const IN_FILE = argVal('--in', 'pro-players-riot-ids.json');
-const CACHE_FILE = argVal('--cache', 'peak-results.jsonl'); // shared by default: one account is fetched once, ever
+const CACHE_FILE = argVal('--cache', 'peak-results.jsonl'); // shared by default: one account is fetched once per RECHECK_DAYS
 const OUT_FILE = argVal('--out', 'pro-players-with-peaks.json');
 const GAP_MS = 2000;
 const REQ_TIMEOUT_MS = 15000;
+const RECHECK_DAYS = 14;
+// Per run, oldest first. The workflow commits only at the end, so a run that hits its time limit loses
+// everything; this keeps runs short when many results come due on the same day.
+const MAX_RECHECKS = 100;
 const FINAL_STATUSES = new Set(['ok', 'notFound', 'mismatch', 'noData']);
 // `private` counts as resolved for the output, but stays out of FINAL_STATUSES so private accounts
 // are re-probed on the next run (their peaks appear once the profile goes public).
@@ -167,6 +172,8 @@ async function fetchPeak(riotId) {
   }
 }
 
+const beats = (a, b) => a.tier > b.tier || (a.tier === b.tier && (a.rr ?? -1) > (b.rr ?? -1));
+
 function describe(rec) {
   if (rec.status === 'ok' && rec.peak) return `${rec.peak.name}${rec.peak.rr != null ? ' ' + rec.peak.rr + ' RR' : ''}${rec.peak.act ? ' (' + rec.peak.act + ')' : ''}`;
   return `${rec.status}${rec.why ? ': ' + rec.why : ''}${rec.error ? ': ' + rec.error : ''}`;
@@ -189,6 +196,8 @@ if (existsSync(CACHE_FILE)) {
 
 // Build the unique task list (one request per distinct Riot ID, like the repo's one-per-player rule).
 const tasks = [];
+const due = []; // resolved, but long enough ago to look up again
+const cutoff = Date.now() - RECHECK_DAYS * 86400000;
 const seen = new Set();
 let noId = 0;
 for (const p of input.players) {
@@ -197,15 +206,20 @@ for (const p of input.players) {
     const k = a.riotId.toLowerCase();
     if (seen.has(k)) continue;
     seen.add(k);
-    if (done.has(k)) continue;
-    tasks.push({ puuid: a.puuid ?? null, riotId: a.riotId, handle: p.handle });
+    const prev = done.get(k);
+    if (prev && Date.parse(prev.at) > cutoff) continue;
+    (prev ? due : tasks).push({ puuid: a.puuid ?? null, riotId: a.riotId, handle: p.handle, prev });
   }
 }
 if (noId) console.log(`Warning: ${noId} account(s) without a usable riotId skipped.`);
-const total = tasks.length + done.size;
-console.log(`Resolving ${tasks.length} accounts (${done.size} cached, ~${Math.ceil(tasks.length * (GAP_MS + 400) / 60000)} min at 2 s spacing).`);
+due.sort((a, b) => (Date.parse(a.prev.at) || 0) - (Date.parse(b.prev.at) || 0));
+const rechecks = due.slice(0, MAX_RECHECKS);
+if (due.length) console.log(`${due.length} result(s) older than ${RECHECK_DAYS} days, checking ${rechecks.length} of them again.`);
+tasks.push(...rechecks);
+const total = tasks.length;
+console.log(`Resolving ${total} accounts (${done.size - rechecks.length} cached, ~${Math.ceil(tasks.length * (GAP_MS + 400) / 60000)} min at 2 s spacing).`);
 
-let last = 0, n = done.size, aborted = null;
+let last = 0, n = 0, aborted = null;
 for (const task of tasks) {
   const wait = last + GAP_MS - Date.now();
   if (wait > 0) await sleep(wait);
@@ -222,16 +236,21 @@ for (const task of tasks) {
   }
   const outRec = { puuid: task.puuid, riotId: task.riotId, handle: task.handle, at: new Date().toISOString(), ...rec };
   if (rec.rawPeak) outRec.rawPeak = rec.rawPeak;
-  appendFileSync(CACHE_FILE, JSON.stringify(outRec) + '\n');
+  // A lifetime peak only goes up, so a second look that finds none (private by now, a flaky answer) or
+  // a lower one leaves the stored peak alone. After an error the result stays due for the next run.
+  const { prev } = task;
+  const keep = prev?.peak && prev.puuid === task.puuid && (!rec.peak || beats(prev.peak, rec.peak));
+  if (!prev || rec.status !== 'error') appendFileSync(CACHE_FILE, JSON.stringify(keep ? { ...prev, at: outRec.at } : outRec) + '\n');
   n++;
-  console.log(`[${n}/${total}] ${task.handle} (${task.riotId}) -> ${describe(outRec)}`);
+  console.log(`[${n}/${total}] ${task.handle} (${task.riotId}) -> ${describe(outRec)}${prev ? ` (was ${describe(prev)}${keep ? ', kept' : ''})` : ''}`);
   if (rec.abortRun) { aborted = outRec; console.log(`\nRun aborted: ${rec.error}. Progress saved; re-run later to continue.`); break; }
 }
 
 // Compact the cache: keep one record per Riot ID. `private` accounts are re-probed on every run
 // and each probe appends a line; without this the cache would grow with identical lines. A record
 // that differs from the stored one only in its `at` timestamp keeps the stored line, so an
-// unchanged run leaves the cache byte-identical and the workflow commits nothing.
+// unchanged run leaves the cache byte-identical and the workflow commits nothing. Final results are
+// the exception: their `at` decides when they are looked up again.
 if (existsSync(CACHE_FILE)) {
   const latest = new Map(); // riotId -> { line, rec }
   for (const line of readFileSync(CACHE_FILE, 'utf8').split('\n')) {
@@ -243,7 +262,7 @@ if (existsSync(CACHE_FILE)) {
     if (prev) {
       const a = { ...prev.rec, at: null };
       const b = { ...rec, at: null };
-      if (JSON.stringify(a) === JSON.stringify(b)) continue; // same data, newer probe: keep the old line
+      if (!FINAL_STATUSES.has(rec.status) && JSON.stringify(a) === JSON.stringify(b)) continue; // same data, newer probe: keep the old line
     }
     latest.set(k, { line, rec });
   }
@@ -272,7 +291,7 @@ for (const p of out.players) {
       if (rec.rawPeak) a.rawPeak = rec.rawPeak;
       stats[rec.status === 'ok' ? (rec.peak ? 'ok' : 'noPeak') : rec.status]++;
       const pk = rec.peak;
-      if (pk && (!best || pk.tier > best.peak.tier || (pk.tier === best.peak.tier && (pk.rr ?? -1) > (best.peak.rr ?? -1)))) {
+      if (pk && (!best || beats(pk, best.peak))) {
         best = { peak: pk, riotId: a.riotId, puuid: a.puuid ?? null };
       }
     } else {
