@@ -1,4 +1,5 @@
-import { ArrowDownIcon, ArrowUpIcon, ChevronsUpDownIcon } from "lucide-react";
+import { useLayoutEffect, useRef } from "react";
+import { ArrowUpIcon, ChevronsUpDownIcon } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { AccountActions } from "@/components/AccountActions";
@@ -64,7 +65,6 @@ function PeakCell({ peak }) {
 
 function SortHeader({ column, sort, onSort }) {
   const active = sort?.key === column.key;
-  const Icon = !active ? ChevronsUpDownIcon : sort.dir === "asc" ? ArrowUpIcon : ArrowDownIcon;
   return (
     <TableHead
       aria-sort={active ? (sort.dir === "asc" ? "ascending" : "descending") : undefined}
@@ -73,17 +73,43 @@ function SortHeader({ column, sort, onSort }) {
       <button
         type="button"
         onClick={() => onSort(column.key)}
-        className="-mx-1.5 inline-flex cursor-pointer items-center gap-1 rounded-md px-1.5 py-1 pointer-coarse:py-3 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground aria-pressed:text-foreground"
+        className="motion-press -mx-1.5 inline-flex cursor-pointer items-center gap-1 rounded-md px-1.5 py-1 pointer-coarse:py-3 text-xs font-medium text-muted-foreground hover:text-foreground aria-pressed:text-foreground"
         aria-pressed={active}
       >
         {column.label}
-        <Icon className={"size-3.5" + (active ? "" : " opacity-50")} />
+        {active ? (
+          <ArrowUpIcon className={"motion-sort-icon size-3.5" + (sort.dir === "desc" ? " rotate-180" : "")} />
+        ) : (
+          <ChevronsUpDownIcon className="size-3.5 opacity-50" />
+        )}
       </button>
     </TableHead>
   );
 }
 
-export function PlayersTable({ players, sort, onSort }) {
+// The rows come in from the top down when the list is new: first shown, another page, another order.
+// Not while typing in the search, where rows change with every key. Run from here instead of a CSS
+// class, so the rows aren't rebuilt just to replay it.
+function useRowsEnter(key) {
+  const body = useRef(null);
+  useLayoutEffect(() => {
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const from = still ? { opacity: 0 } : { opacity: 0, translate: "0 -6px" };
+    const running = [...body.current.rows].map((row, i) =>
+      row.animate([from, {}], {
+        duration: still ? 150 : 280,
+        delay: still ? 0 : Math.min(i, 14) * 16,
+        easing: "cubic-bezier(0.23, 1, 0.32, 1)",
+        fill: "backwards",
+      }),
+    );
+    return () => running.forEach((a) => a.cancel());
+  }, [key]);
+  return body;
+}
+
+export function PlayersTable({ players, page, sort, onSort }) {
+  const body = useRowsEnter(`${page} ${sort?.key} ${sort?.dir}`);
   return (
     <Table className="table-fixed [&_tr>*]:px-2 sm:[&_tr>*]:px-3 [&_tr>:first-child]:pl-3 sm:[&_tr>:first-child]:pl-4 [&_tr>:last-child]:pr-3 sm:[&_tr>:last-child]:pr-4">
       <colgroup>
@@ -100,7 +126,7 @@ export function PlayersTable({ players, sort, onSort }) {
           <TableHead><span className="sr-only">Tracker.gg</span></TableHead>
         </TableRow>
       </TableHeader>
-      <TableBody>
+      <TableBody ref={body}>
         {players.map((p) => {
           const alts = (p.accounts || []).length - 1;
           return (

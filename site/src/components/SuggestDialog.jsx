@@ -44,7 +44,7 @@ function Field({ id, label, optional, hint, error, wide, children }) {
         {optional && <span className="text-xs text-muted-foreground">Optional</span>}
       </div>
       {children}
-      {error ? <p id={`${id}-error`} className="px-[3px] text-xs text-destructive">{error}</p> : hint && <p id={`${id}-hint`} className="px-[3px] text-xs text-muted-foreground">{hint}</p>}
+      {error ? <p id={`${id}-error`} className="motion-enter px-[3px] text-xs text-destructive [--rise:-4px]">{error}</p> : hint && <p id={`${id}-hint`} className="px-[3px] text-xs text-muted-foreground">{hint}</p>}
     </div>
   );
 }
@@ -121,8 +121,8 @@ export function SuggestDialog({ children, initialHandle = "" }) {
         onOpenAutoFocus={(e) => { if (matchMedia("(pointer: coarse)").matches) { e.preventDefault(); e.currentTarget.focus(); } }}
       >
         {state === "sent" ? (
-          <div className="grid justify-items-center gap-3 py-6 text-center">
-            <CheckCircle2Icon className="size-10 text-emerald-500" />
+          <div className="motion-enter grid justify-items-center gap-3 py-6 text-center">
+            <CheckCircle2Icon className="motion-pop size-10 text-emerald-500 [animation-delay:80ms]" />
             <DialogHeader className="items-center">
               <DialogTitle>Thanks, we got it</DialogTitle>
               <DialogDescription className="text-pretty">
@@ -186,7 +186,7 @@ export function SuggestDialog({ children, initialHandle = "" }) {
             </div>
 
             {state === "failed" && (
-              <p role="alert" className="rounded-md bg-destructive/10 px-3 py-2 text-sm text-destructive">
+              <p role="alert" className="motion-enter rounded-md bg-destructive/10 px-3 py-2 text-sm text-destructive">
                 {failure} You can also <a className="underline" href={ISSUE_FORM} target="_blank" rel="noopener">suggest it on GitHub</a>.
               </p>
             )}

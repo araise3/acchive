@@ -127,7 +127,8 @@ function LoadError({ onRetry }) {
 }
 
 // The Players/Teams highlight: one pill under the triggers that slides to the active one. It
-// follows the trigger's size too (the labels differ in width), and doesn't slide on first paint.
+// follows the trigger's size too (the labels differ in width), and doesn't slide on first paint. The
+// edge in front moves faster than the one behind, so the pill stretches toward where it's going.
 // It sits inside the list and measures through its own parent (a child's effects run before the
 // parent's ref is attached).
 function TabsHighlight({ value }) {
@@ -138,7 +139,10 @@ function TabsHighlight({ value }) {
     if (!list) return;
     const measure = () => {
       const el = list.querySelector('[role="tab"][data-state="active"]');
-      if (el) setBox((prev) => ({ left: el.offsetLeft, width: el.offsetWidth, animate: prev !== null }));
+      if (!el) return;
+      const left = el.offsetLeft;
+      const right = list.clientWidth - left - el.offsetWidth;
+      setBox((prev) => (prev?.left === left && prev.right === right ? prev : { left, right, from: prev && (left > prev.left ? "left" : "right") }));
     };
     measure();
     const ro = new ResizeObserver(measure);
@@ -150,11 +154,13 @@ function TabsHighlight({ value }) {
       ref={self}
       aria-hidden="true"
       className={cn(
-        "pointer-events-none absolute inset-y-0.5 left-0 rounded-md bg-muted dark:bg-input",
+        "pointer-events-none absolute inset-y-0.5 rounded-md bg-muted dark:bg-input",
         !box && "invisible",
-        box?.animate && "motion-safe:transition-[translate,width] motion-safe:duration-200 motion-safe:ease-(--ease-out)"
+        box?.from && "motion-safe:transition-[left,right] motion-safe:ease-(--ease-out)",
+        box?.from === "left" && "motion-safe:[transition-duration:380ms,220ms]",
+        box?.from === "right" && "motion-safe:[transition-duration:220ms,380ms]"
       )}
-      style={box ? { translate: `${box.left}px 0`, width: box.width } : undefined}
+      style={box ? { left: box.left, right: box.right } : undefined}
     />
   );
 }
@@ -274,7 +280,7 @@ export default function App() {
             the real one.
           </p>
           {data || error ? (
-            <dl className="mt-6 grid w-full max-w-md grid-cols-3 divide-x rounded-xl border bg-card">
+            <dl className="motion-enter mt-6 grid w-full max-w-md grid-cols-3 divide-x rounded-xl border bg-card">
               {[
                 [players.length, "Pros"],
                 [stats.accounts, "Accounts"],
@@ -315,7 +321,7 @@ export default function App() {
               />
               <InputGroupAddon align="inline-end">
                 {query ? (
-                  <InputGroupButton size="xs" onClick={() => { setQuery(""); search.current?.focus(); }}>Clear</InputGroupButton>
+                  <InputGroupButton size="xs" className="motion-enter [--rise:0px]" onClick={() => { setQuery(""); search.current?.focus(); }}>Clear</InputGroupButton>
                 ) : (
                   <Kbd className="max-sm:hidden">/</Kbd>
                 )}
@@ -375,7 +381,7 @@ export default function App() {
                 ) : results.length === 0 ? (
                   noResults()
                 ) : (
-                  <PlayersTable players={pageRows} sort={sort} onSort={onSort} />
+                  <PlayersTable players={pageRows} page={page} sort={sort} onSort={onSort} />
                 )}
               </CardContent>
               {pageCount > 1 && (

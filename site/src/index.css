@@ -1,7 +1,7 @@
 @import "tailwindcss";
-@import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/geist";
+@import "./motion.css";
 
 /* Arial shaped to Geist's metrics (measured in the browser at weight 400), so text keeps its size
    and line positions while Geist loads: before this the heading moved 3px and the filter buttons
@@ -35,11 +35,6 @@
   outline: none !important;
 }
 
-/* Strong ease-out for anything entering or pressed (menus, popovers, press feedback). */
-:root {
-  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-}
-
 /* Phone basics: no grey flash on tap, no 300ms tap delay, no text selection or callout on
    long-press of a control, no font inflation in landscape, content clear of the notch. */
 html {
@@ -69,17 +64,6 @@ body {
   overscroll-behavior: contain;
 }
 
-/* Reduced motion: menus, popovers and dialogs only fade, no zoom or slide. */
-@media (prefers-reduced-motion: reduce) {
-  * {
-    --tw-enter-scale: 1 !important;
-    --tw-exit-scale: 1 !important;
-    --tw-enter-translate-x: 0 !important;
-    --tw-enter-translate-y: 0 !important;
-    --tw-exit-translate-x: 0 !important;
-    --tw-exit-translate-y: 0 !important;
-  }
-}
 /* Text fields are left out: the caret already shows focus, and typing on a phone keyboard counts
    as keyboard input, which painted a grey box inside the search field. */
 [data-input="keyboard"] :is(a, button):not([role="switch"]):focus-visible {

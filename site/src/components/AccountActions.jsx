@@ -51,7 +51,7 @@ export function AccountActions({ player, compact = false, onRiotId }) {
       </Button>
       <DropdownMenu>
         <DropdownMenuTrigger asChild>
-          <Button variant="outline" size="icon-sm" className={tapArea} aria-label={`More for ${player.handle}`}>
+          <Button variant="outline" size="icon-sm" className={cn("motion-press-inside", tapArea)} aria-label={`More for ${player.handle}`}>
             <ChevronDownIcon />
           </Button>
         </DropdownMenuTrigger>

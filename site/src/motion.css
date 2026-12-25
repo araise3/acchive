@@ -1,0 +1,174 @@
+/* All of the site's motion, in one place. The components only carry the hooks: data-slot and
+   data-state (Radix), or one of the motion-* classes below.
+
+   Rules that keep it steady:
+   - Only opacity, translate, rotate, scale and clip-path move, so nothing reflows.
+   - A dropdown's trigger never changes size. The menu is placed and sized from the trigger's box, so
+     scaling the trigger made the open menu shift with it; its contents press in instead.
+   - A dropdown never changes width while it opens: it unrolls from the trigger at its final size.
+   - Reduced motion keeps the fades and drops everything that moves. */
+
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in: cubic-bezier(0.5, 0, 0.75, 0.4);
+  --press-in: 40ms; /* short, so a quick tap still shows the press */
+  --press-out: 320ms;
+  --menu-in: 280ms;
+  --menu-out: 140ms;
+}
+
+@keyframes motion-fade-in { from { opacity: 0; } }
+@keyframes motion-fade-out { to { opacity: 0; } }
+@keyframes motion-rise { from { opacity: 0; translate: 0 var(--rise, 8px); } }
+
+/* The -24px insets leave room for the menu's shadow; only the edge away from the trigger moves. */
+@keyframes motion-unroll-down {
+  from { opacity: 0; clip-path: inset(-24px -24px 100% -24px); }
+  40% { opacity: 1; }
+  to { clip-path: inset(-24px); }
+}
+@keyframes motion-unroll-up {
+  from { opacity: 0; clip-path: inset(100% -24px -24px -24px); }
+  40% { opacity: 1; }
+  to { clip-path: inset(-24px); }
+}
+@keyframes motion-roll-up {
+  from { clip-path: inset(-24px); }
+  to { opacity: 0; clip-path: inset(-24px -24px 60% -24px); }
+}
+@keyframes motion-roll-down {
+  from { clip-path: inset(-24px); }
+  to { opacity: 0; clip-path: inset(60% -24px -24px -24px); }
+}
+@keyframes motion-dialog-in { from { opacity: 0; translate: -50% calc(-50% + 16px); scale: 0.96; } }
+@keyframes motion-dialog-out { to { opacity: 0; translate: -50% calc(-50% + 8px); scale: 0.98; } }
+@keyframes motion-pop { from { opacity: 0; scale: 0.5; } }
+
+/* ---- Buttons ---- */
+
+/* Down fast, back up slowly: the press answers at once and the release is what you see. */
+.motion-press,
+.motion-press-inside {
+  transition:
+    color 150ms var(--ease-out),
+    background-color 150ms var(--ease-out),
+    border-color 150ms var(--ease-out),
+    box-shadow 150ms var(--ease-out),
+    scale var(--press-out) var(--ease-out);
+}
+.motion-press-inside > *,
+.motion-press svg {
+  transition:
+    translate var(--press-out) var(--ease-out),
+    rotate var(--press-out) var(--ease-out),
+    scale var(--press-out) var(--ease-out);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .motion-press:not(.motion-press-inside):not([data-slot="button-group"] *):active {
+    scale: 0.95;
+    transition-duration: var(--press-in);
+  }
+  /* dropdown triggers, and buttons joined in a group (scaling one would open a gap next to it) */
+  .motion-press-inside:active > *,
+  [data-slot="button-group"] .motion-press:active :is(img, svg) {
+    scale: 0.94;
+    transition-duration: var(--press-in);
+  }
+  .motion-press-inside:active > .lucide-chevron-down { scale: 0.75; }
+  [data-slot="button-group"] .motion-press img {
+    transition: scale var(--press-out) var(--ease-out);
+  }
+
+  /* a dropdown's chevron turns over while it is open */
+  .motion-press-inside[data-state="open"] > .lucide-chevron-down {
+    rotate: 180deg;
+  }
+
+  /* icons lean the way they lead */
+  @media (hover: hover) and (pointer: fine) {
+    .motion-press:hover .lucide-arrow-up-right { translate: 2px -2px; }
+    .motion-press:hover .lucide-chevron-left { translate: -2px 0; }
+    .motion-press:hover .lucide-chevron-right { translate: 2px 0; }
+    .motion-press:hover .lucide-x { rotate: 90deg; }
+  }
+
+  /* the sort arrow turns over between ascending and descending */
+  .motion-sort-icon { transition: rotate var(--press-out) var(--ease-out); }
+}
+
+/* ---- Dropdowns: account menu, region select, country picker ---- */
+
+:is([data-slot="dropdown-menu-content"], [data-slot="select-content"], [data-slot="popover-content"]) {
+  &[data-state="open"] { animation: motion-fade-in 150ms var(--ease-out); }
+  &[data-state="closed"] { animation: motion-fade-out var(--menu-out) var(--ease-in) forwards; pointer-events: none; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    &[data-state="open"] { animation: motion-unroll-down var(--menu-in) var(--ease-out); }
+    &[data-state="closed"] { animation: motion-roll-up var(--menu-out) var(--ease-in) forwards; }
+    &[data-side="top"][data-state="open"] { animation-name: motion-unroll-up; }
+    &[data-side="top"][data-state="closed"] { animation-name: motion-roll-down; }
+  }
+}
+
+/* The options follow the edge down, one after the other. The country list moves as one block: its
+   options come and go while you type, and would replay this each time. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-state="open"] :is([data-slot="dropdown-menu-label"], [data-slot="dropdown-menu-item"], [data-slot="select-item"], [data-slot="command-input-wrapper"], [data-slot="command-list"]) {
+    --rise: -8px;
+    animation: motion-rise var(--menu-in) var(--ease-out) backwards;
+    animation-delay: calc(var(--i, 0) * 22ms);
+  }
+  /* Opening upwards, the shift and the order would run away from the trigger: all fade in at once. */
+  [data-side="top"][data-state="open"] :is([data-slot="dropdown-menu-label"], [data-slot="dropdown-menu-item"], [data-slot="select-item"], [data-slot="command-input-wrapper"], [data-slot="command-list"]) {
+    --rise: 0px;
+    animation-delay: 0ms;
+  }
+  [data-slot="select-item"]:nth-child(2), [data-slot="command-list"] { --i: 1; }
+  [data-slot="select-item"]:nth-child(3) { --i: 2; }
+  [data-slot="select-item"]:nth-child(4) { --i: 3; }
+  [data-slot="select-item"]:nth-child(5) { --i: 4; }
+  [data-slot="select-item"]:nth-child(n + 6) { --i: 5; }
+  /* the account menu: name, accounts, then the copy actions under the line */
+  [data-slot="dropdown-menu-label"] + [data-slot="dropdown-menu-group"] { --i: 1; }
+  [data-slot="dropdown-menu-separator"] + [data-slot="dropdown-menu-group"] > * { --i: 2; }
+  [data-slot="dropdown-menu-separator"] + [data-slot="dropdown-menu-group"] > :nth-child(2) { --i: 3; }
+  [data-slot="dropdown-menu-separator"] + [data-slot="dropdown-menu-group"] > :nth-child(n + 3) { --i: 4; }
+}
+
+/* ---- Dialog ---- */
+
+[data-slot="dialog-overlay"] {
+  &[data-state="open"] { animation: motion-fade-in 220ms var(--ease-out); }
+  &[data-state="closed"] { animation: motion-fade-out 160ms var(--ease-in) forwards; }
+}
+[data-slot="dialog-content"] {
+  &[data-state="open"] { animation: motion-fade-in 220ms var(--ease-out); }
+  &[data-state="closed"] { animation: motion-fade-out 160ms var(--ease-in) forwards; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    &[data-state="open"] { animation: motion-dialog-in 320ms var(--ease-out); }
+    &[data-state="closed"] { animation: motion-dialog-out 160ms var(--ease-in) forwards; }
+  }
+}
+
+/* ---- Content that appears ---- */
+
+/* motion-enter: fades in and rises into place; set --rise for another distance or direction.
+   Radix skips it on the tab shown at page load. */
+.motion-enter,
+[data-slot="tabs-content"][data-state="active"] {
+  animation: motion-fade-in 200ms var(--ease-out) backwards;
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: motion-rise 320ms var(--ease-out) backwards;
+  }
+}
+.motion-pop {
+  animation: motion-fade-in 200ms var(--ease-out) backwards;
+
+  @media (prefers-reduced-motion: no-preference) {
+    /* a small overshoot, for the one moment worth it: the suggestion went through */
+    animation: motion-pop 420ms cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+  }
+}
