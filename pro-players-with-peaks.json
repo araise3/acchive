@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T12:40:31.891Z",
-  "riotIdsUpdatedAt": "2026-12-25T06:51:40.428Z",
+  "generatedAt": "2026-12-25T14:40:43.324Z",
+  "riotIdsUpdatedAt": "2026-12-25T14:40:05.893Z",
   "players": [
     {
       "handle": "13RD",
@@ -11326,7 +11326,7 @@
       "accounts": [
         {
           "puuid": "a6a2aa38-8f15-5a60-b2e8-51d42c54f44a",
-          "riotId": "mihloggg#syyyy",
+          "riotId": "GAM mihloggg#syyyy",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -11342,7 +11342,7 @@
         "rr": 1015,
         "act": "V26: ACT VI"
       },
-      "peakRiotId": "mihloggg#syyyy",
+      "peakRiotId": "GAM mihloggg#syyyy",
       "peakPuuid": "a6a2aa38-8f15-5a60-b2e8-51d42c54f44a"
     },
     {
@@ -13378,7 +13378,7 @@
       "accounts": [
         {
           "puuid": "a89a9322-7cbf-5980-99b6-7f2a05f7d3ae",
-          "riotId": "pAura#KEK",
+          "riotId": "TVN pAura#KEK",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -13394,7 +13394,7 @@
         "rr": 1046,
         "act": "EPISODE 5: ACT I"
       },
-      "peakRiotId": "pAura#KEK",
+      "peakRiotId": "TVN pAura#KEK",
       "peakPuuid": "a89a9322-7cbf-5980-99b6-7f2a05f7d3ae"
     },
     {
@@ -17605,7 +17605,7 @@
       "accounts": [
         {
           "puuid": "d19da49f-0ea4-5a23-b2b9-a84eafa4d7c4",
-          "riotId": "TenTen#0813",
+          "riotId": "QTD TenTen#0813",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -17621,7 +17621,7 @@
         "rr": 1004,
         "act": "EPISODE 9: ACT III"
       },
-      "peakRiotId": "TenTen#0813",
+      "peakRiotId": "QTD TenTen#0813",
       "peakPuuid": "d19da49f-0ea4-5a23-b2b9-a84eafa4d7c4"
     },
     {
@@ -20828,6 +20828,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-25T06:52:10.304Z",
-  "resolvedAccounts": 769
+  "resolvedAt": "2026-12-25T14:40:57.256Z",
+  "resolvedAccounts": 772
 }
