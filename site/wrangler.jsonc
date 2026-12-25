@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "valorant-pro-trackers",
+  "name": "acchive",
   "main": "worker/index.js",
   "compatibility_date": "2025-10-01",
   // dist/ is the built page (npm run build); Workers Builds runs the build before deploying

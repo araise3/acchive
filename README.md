@@ -13,14 +13,14 @@ Every known account of every listed pro, matched to the player by PUUID, so you 
 [![Check](https://img.shields.io/github/actions/workflow/status/araise3/prodex/check.yml?branch=main&label=check&style=flat-square&labelColor=1b1b1f)](https://github.com/araise3/prodex/actions/workflows/check.yml)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-3f3f46?style=flat-square&labelColor=1b1b1f)](LICENSE)
 
-[**Open the site**](https://valorant-pro-trackers.araise197.workers.dev) &nbsp;·&nbsp;
+[**Open the site**](https://acchive.araise197.workers.dev) &nbsp;·&nbsp;
 [Download JSON](https://github.com/araise3/prodex/releases/latest/download/pro-players.json) &nbsp;·&nbsp;
 [Download CSV](https://github.com/araise3/prodex/releases/latest/download/pro-players.csv) &nbsp;·&nbsp;
 [Suggest a pro](https://github.com/araise3/prodex/issues/new?template=add-player.yml)
 
 <br>
 
-<a href="https://valorant-pro-trackers.araise197.workers.dev">
+<a href="https://acchive.araise197.workers.dev">
   <img src=".github/assets/site.png" width="860" alt="The acchive site: a searchable table of VALORANT pros with country, team, region, peak RR and a tracker.gg button for each">
 </a>
 
@@ -125,7 +125,7 @@ is never enough. The list started as the pro search index of
 
 ## The site
 
-[The acchive site](https://valorant-pro-trackers.araise197.workers.dev) is built on this list:
+[The acchive site](https://acchive.araise197.workers.dev) is built on this list:
 search any pro, filter by region, country or partner teams, sort by peak RR, and open the real
 tracker.gg profile in one click. Each name links to the pro's Liquipedia page, or to vlr.gg when
 they have none. Anyone can suggest a missing pro right on the site, no GitHub

@@ -7,7 +7,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 
 const args = process.argv.slice(2);
-const API = args.includes('--api') ? args[args.indexOf('--api') + 1] : 'https://valorant-pro-trackers.araise197.workers.dev/api/players';
+const API = args.includes('--api') ? args[args.indexOf('--api') + 1] : 'https://acchive.araise197.workers.dev/api/players';
 const OUT = new URL('../pro-players-riot-ids.json', import.meta.url);
 
 const players = JSON.parse(readFileSync(new URL('../players.json', import.meta.url), 'utf8'));
