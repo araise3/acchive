@@ -6,22 +6,20 @@ import { Switch as SwitchPrimitive } from "radix-ui"
 
 function Switch({
   className,
-  size = "default",
   ...props
 }) {
   return (
     <SwitchPrimitive.Root
       data-slot="switch"
-      data-size={size}
       className={cn(
-        "peer group/switch relative inline-flex shrink-0 items-center rounded-full border border-transparent transition-colors duration-200 ease-(--ease-out) outline-none after:absolute after:-inset-x-3 after:-inset-y-2 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 data-[size=default]:h-[18.4px] data-[size=default]:w-[32px] data-[size=sm]:h-[14px] data-[size=sm]:w-[24px] dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 data-checked:bg-primary data-unchecked:bg-input dark:data-unchecked:bg-input/80 data-disabled:cursor-not-allowed data-disabled:opacity-50",
+        "peer group/switch relative inline-flex h-6 w-10 shrink-0 items-center rounded-full p-0.5 transition-colors duration-200 ease-(--ease-out) data-checked:bg-primary data-unchecked:bg-[color-mix(in_srgb,var(--muted-foreground)_78%,transparent)] data-disabled:cursor-not-allowed data-disabled:opacity-50 contrast-more:border contrast-more:border-foreground pointer-coarse:h-7 pointer-coarse:w-12",
         className
       )}
       {...props}
     >
       <SwitchPrimitive.Thumb
         data-slot="switch-thumb"
-        className="pointer-events-none block rounded-full bg-background ring-0 transition-[translate,width,background-color] duration-200 ease-(--ease-out) group-data-[size=default]/switch:size-4 group-data-[size=sm]/switch:size-3 group-data-[size=default]/switch:data-checked:translate-x-[14px] motion-safe:group-data-[size=default]/switch:group-active/switch:w-5 motion-safe:group-data-[size=default]/switch:[label:active_&]:w-5 motion-safe:group-data-[size=default]/switch:group-active/switch:data-checked:translate-x-[10px] motion-safe:group-data-[size=default]/switch:[label:active_&]:data-checked:translate-x-[10px] group-data-[size=sm]/switch:data-checked:translate-x-[calc(100%-2px)] dark:data-checked:bg-primary-foreground group-data-[size=default]/switch:data-unchecked:translate-x-0 group-data-[size=sm]/switch:data-unchecked:translate-x-0 dark:data-unchecked:bg-foreground"
+        className="pointer-events-none block size-5 rounded-full bg-white shadow-sm transition-[translate,width] duration-200 ease-(--ease-out) data-checked:translate-x-4 motion-safe:group-active/switch:w-6 motion-safe:group-active/switch:data-checked:translate-x-3 motion-safe:[label:active_&]:w-6 motion-safe:[label:active_&]:data-checked:translate-x-3 pointer-coarse:size-6 pointer-coarse:data-checked:translate-x-5 motion-safe:pointer-coarse:group-active/switch:w-7 motion-safe:pointer-coarse:group-active/switch:data-checked:translate-x-4 motion-safe:pointer-coarse:[label:active_&]:w-7 motion-safe:pointer-coarse:[label:active_&]:data-checked:translate-x-4 dark:data-checked:bg-primary-foreground"
       />
     </SwitchPrimitive.Root>
   )

@@ -12,27 +12,28 @@ export function TeamsView({ teams, query }) {
   return (
     <div className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {teams.map((t) => (
-        <Card key={t.code} size="sm" className="gap-3">
-          <CardHeader className="flex items-center gap-3">
+        <Card key={t.code} className="@container gap-2 pb-2">
+          <CardHeader className="flex flex-wrap items-center gap-3">
             <TeamLogo code={t.code} size="lg" />
-            <div className="grid min-w-0 flex-1 gap-0.5">
+            <div className="grid min-w-0 flex-[1_1_6rem] gap-0.5">
               <CardTitle className="truncate" title={t.name}>{t.name}</CardTitle>
               <CardDescription><RegionLabel region={t.region} className="gap-1.5 [&_img]:size-3.5" /></CardDescription>
             </div>
-            <Badge variant="secondary" className="tabular-nums" title={`${t.players.length} ${t.players.length === 1 ? "player" : "players"} listed`}>{t.players.length}</Badge>
+            <Badge variant="secondary" className="mr-1 tabular-nums @max-[14rem]:hidden" title={`${t.players.length} ${t.players.length === 1 ? "player" : "players"} listed`}>{t.players.length}</Badge>
           </CardHeader>
-          <CardContent className="px-2">
-            <ul className="flex flex-col">
+          <CardContent className="pr-2">
+            {/* with very large text the buttons wrap under the name instead of squeezing it out */}
+            <ul className="flex flex-col divide-y">
               {t.players.map((p) => (
                 <li
                   key={p.handle}
                   className={
-                    "flex items-center gap-2.5 rounded-md px-2 py-1.5" +
-                    (term && p._handle.includes(term) ? " bg-muted/60" : "")
+                    "flex min-h-11 flex-wrap items-center justify-end gap-x-2.5 pr-1 pointer-coarse:pr-0" +
+                    (term && p._handle.includes(term) ? " font-semibold text-primary" : "")
                   }
                 >
                   <Flag code={p.countryCode} />
-                  <span className="min-w-0 flex-1 truncate text-sm font-medium" title={p.handle}>{p.handle}</span>
+                  <span className="min-w-0 flex-[1_1_5rem] truncate text-sm" title={p.handle}>{p.handle}</span>
                   <AccountActions player={p} compact />
                 </li>
               ))}

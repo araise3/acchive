@@ -20,7 +20,7 @@ export function Flag({ code, className }) {
       role="img"
       aria-label={name}
       title={name}
-      className={cn(`fi fi-${code.toLowerCase()} h-3.5! w-5! shrink-0 rounded-[3px] bg-cover! shadow-[0_0_0_1px_rgb(255_255_255/0.08)]`, className)}
+      className={cn(`fi fi-${code.toLowerCase()} h-3.5! w-5! shrink-0 rounded-[3px] bg-cover! shadow-[0_0_0_1px_color-mix(in_srgb,var(--foreground)_10%,transparent)]`, className)}
     />
   );
 }

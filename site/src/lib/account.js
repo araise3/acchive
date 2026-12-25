@@ -31,7 +31,7 @@ export async function copyRiotId(handle, puuid, known) {
     else toast(`${handle} is ${id}`, { id: pending });
     return id;
   } catch {
-    toast.error("Couldn't look up the Riot ID", { id: pending, description: "Try again in a minute." });
+    toast.error("Unable to Look Up Riot ID", { id: pending, description: "Try again in a minute." });
     return null;
   }
 }

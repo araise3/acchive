@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { ArrowUpRightIcon, GlobeIcon, ListIcon, SearchIcon, SearchXIcon, UsersIcon } from "lucide-react";
+import { ArrowUpRightIcon, CircleXIcon, GlobeIcon, SearchIcon, SearchXIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader } from "@/components/ui/card";
 import { Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@/components/ui/empty";
@@ -35,23 +35,29 @@ function initialParams() {
   };
 }
 
+// The @max-[…] classes are container queries. Unlike breakpoints, their rem follows the text size set on
+// iPhone, so the layout also gives way when the text is large and not only when the screen is narrow.
 function SiteHeader() {
   return (
-    <header className="sticky top-0 z-40 border-b bg-background/80 pt-[env(safe-area-inset-top)] backdrop-blur supports-backdrop-filter:bg-background/60">
-      <div className="mx-auto flex h-14 max-w-5xl items-center gap-3 px-3 sm:px-6">
-        <a href="/" className="flex items-center gap-2 font-heading font-semibold">
+    <header className="@container scroll-edge sticky top-0 z-40 pt-[env(safe-area-inset-top)]">
+      <div className="mx-auto flex h-14 max-w-5xl items-center gap-3 px-4 sm:px-6">
+        <a href="/" className="flex items-center gap-2 rounded-lg font-heading text-base font-semibold pointer-coarse:min-h-11">
           <img src="/favicon.svg" alt="" className="size-6" />
-          prodex
+          <span className="@max-[17rem]:sr-only">prodex</span>
         </a>
         <div className="ml-auto flex items-center gap-1">
-          <Button variant="ghost" size="sm" asChild>
+          {/* the footer links there too */}
+          <Button variant="ghost" size="sm" className="@max-[24rem]:hidden" asChild>
             <a href={REPO}>
               GitHub
               <ArrowUpRightIcon className="text-muted-foreground" />
             </a>
           </Button>
           <SuggestDialog>
-            <Button size="sm">Suggest a pro</Button>
+            <Button size="sm">
+              <span className="@max-[14rem]:hidden">Suggest a Pro…</span>
+              <span className="hidden @max-[14rem]:inline">Suggest…</span>
+            </Button>
           </SuggestDialog>
         </div>
       </div>
@@ -59,20 +65,32 @@ function SiteHeader() {
   );
 }
 
-// Same height as the table: a 40px header row, then 48px rows.
+// Same height as the table: a 40px header row, then 48px rows (44 and 56 on touch screens).
 function LoadingRows() {
   return (
     <div>
-      <div className="h-10 border-b" />
+      <div className="h-10 border-b pointer-coarse:h-11" />
       {Array.from({ length: 10 }, (_, i) => (
-        <div key={i} className="flex h-12 items-center gap-4 border-b px-3 last:border-b-0 sm:px-4">
+        <div key={i} className="flex h-12 items-center gap-4 border-b px-4 last:border-b-0 pointer-coarse:h-14">
           <Skeleton className="h-4 w-28" />
           <Skeleton className="h-4 w-32 max-sm:hidden" />
           <Skeleton className="h-4 w-36" />
-          <Skeleton className="ml-auto h-7 w-14 sm:w-32" />
+          <Skeleton className="ml-auto h-8 w-14 rounded-full sm:w-32" />
         </div>
       ))}
     </div>
+  );
+}
+
+function LoadError({ onRetry }) {
+  return (
+    <Empty>
+      <EmptyHeader>
+        <EmptyTitle>Unable to Load Players</EmptyTitle>
+        <EmptyDescription>Check your internet connection, then try again.</EmptyDescription>
+      </EmptyHeader>
+      <EmptyContent><Button variant="secondary" onClick={onRetry}>Try Again</Button></EmptyContent>
+    </Empty>
   );
 }
 
@@ -81,12 +99,12 @@ function NoResults({ term }) {
     <Empty>
       <EmptyHeader>
         <EmptyMedia variant="icon"><SearchXIcon /></EmptyMedia>
-        <EmptyTitle>{term ? `No pro matching “${term}”` : "No pros in this filter"}</EmptyTitle>
-        <EmptyDescription>They may not be in the list yet. Know their account? Send it to us.</EmptyDescription>
+        <EmptyTitle>{term ? `No Results for “${term}”` : "No Pros Match These Filters"}</EmptyTitle>
+        <EmptyDescription>Check the spelling or change the filters. If a pro is missing from the list, suggest them.</EmptyDescription>
       </EmptyHeader>
       <EmptyContent>
         <SuggestDialog initialHandle={term}>
-          <Button variant="outline" size="sm">Suggest a pro</Button>
+          <Button variant="secondary">Suggest a Pro…</Button>
         </SuggestDialog>
       </EmptyContent>
     </Empty>
@@ -117,7 +135,7 @@ function TabsHighlight({ value }) {
       ref={self}
       aria-hidden="true"
       className={cn(
-        "pointer-events-none absolute inset-y-0.5 left-0 rounded-md bg-muted dark:bg-input",
+        "pointer-events-none absolute inset-y-0.5 left-0 rounded-full bg-segment shadow-sm contrast-more:border",
         !box && "invisible",
         box?.animate && "motion-safe:transition-[translate,width] motion-safe:duration-200 motion-safe:ease-(--ease-out)"
       )}
@@ -140,12 +158,14 @@ export default function App() {
   const search = useRef(null);
   const listTop = useRef(null);
 
-  useEffect(() => {
+  const load = () => {
+    setError(false);
     fetch("/api/players")
       .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
       .then((body) => setData({ players: prepare(body.players), version: body.version }))
       .catch(() => setError(true));
-  }, []);
+  };
+  useEffect(load, []);
 
   // Focus the search on load with a mouse and keyboard only: on a phone it would open the keyboard over the page.
   useEffect(() => {
@@ -208,33 +228,33 @@ export default function App() {
   return (
     <>
       <SiteHeader />
-      <main className="mx-auto max-w-5xl px-3 pt-10 pb-[calc(4rem+env(safe-area-inset-bottom))] sm:px-6 sm:pt-14">
-        <section className="mb-8">
-          <h1 className="font-heading text-3xl font-semibold tracking-tight text-balance sm:text-4xl">Find any pro's real tracker.gg</h1>
-          <p className="mt-3 max-w-[60ch] text-muted-foreground text-pretty">
+      <main className="mx-auto max-w-5xl px-4 pt-6 pb-[calc(4rem+env(safe-area-inset-bottom))] sm:px-6 sm:pt-12">
+        <section className="@container mb-8">
+          <h1 className="font-heading text-[min(2.125rem,16vw)] leading-[1.2] font-bold tracking-tight text-balance sm:text-4xl">Find any pro's real tracker.gg</h1>
+          <p className="mt-3 max-w-[60ch] text-base text-muted-foreground text-pretty">
             Fans often play under their favorite pro's name. Every account here is matched to the player, so the link takes you to
             the real one.
           </p>
           {data ? (
-            <dl className="mt-6 grid w-full max-w-md grid-cols-3 divide-x rounded-xl border bg-card">
+            <dl className="mt-6 grid w-full max-w-md grid-cols-3 divide-x rounded-2xl bg-card py-3 contrast-more:border @max-[16rem]:grid-cols-1 @max-[16rem]:gap-3 @max-[16rem]:divide-x-0">
               {[
                 [players.length, "Pros"],
                 [stats.accounts, "Accounts"],
-                [stats.teams, "Partner teams"],
+                [stats.teams, "Partner Teams"],
               ].map(([n, label]) => (
-                <div key={label} className="flex flex-col-reverse gap-0.5 px-4 py-3">
-                  <dt className="truncate text-xs text-muted-foreground">{label}</dt>
+                <div key={label} className="flex flex-col-reverse justify-end gap-0.5 px-4">
+                  <dt className="text-xs text-muted-foreground">{label}</dt>
                   <dd className="font-heading text-2xl font-semibold tracking-tight tabular-nums">{n.toLocaleString("en")}</dd>
                 </div>
               ))}
             </dl>
           ) : (
-            <Skeleton className="mt-6 h-[74px] w-full max-w-md rounded-xl" />
+            <Skeleton className="mt-6 h-[74px] w-full max-w-md rounded-2xl" />
           )}
         </section>
 
         <Tabs value={view} onValueChange={setView} className="gap-4">
-          <div ref={listTop} className="flex scroll-mt-20 flex-col gap-3">
+          <div ref={listTop} className="@container flex scroll-mt-20 flex-col gap-3">
             <InputGroup className="h-11 bg-card">
               <InputGroupAddon>
                 <SearchIcon />
@@ -245,18 +265,18 @@ export default function App() {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 onKeyDown={(e) => { if (e.key === "Escape") setQuery(""); }}
-                placeholder={view === "teams" ? "Search a team or pro" : "Search a pro or team"}
+                placeholder={view === "teams" ? "Search Teams or Pros" : "Search Pros or Teams"}
                 aria-label="Search pros or teams"
                 autoComplete="off"
                 autoCapitalize="none"
                 autoCorrect="off"
                 enterKeyHint="search"
                 spellCheck={false}
-                className="text-base"
+                className="text-ellipsis text-base md:pointer-fine:text-base [&::-webkit-search-cancel-button]:hidden"
               />
               <InputGroupAddon align="inline-end">
                 {query ? (
-                  <InputGroupButton size="xs" onClick={() => { setQuery(""); search.current?.focus(); }}>Clear</InputGroupButton>
+                  <InputGroupButton size="icon-xs" aria-label="Clear search" title="Clear" className="-mr-1.5 text-muted-foreground" onClick={() => { setQuery(""); search.current?.focus(); }}><CircleXIcon /></InputGroupButton>
                 ) : (
                   <Kbd className="max-sm:hidden">/</Kbd>
                 )}
@@ -264,37 +284,30 @@ export default function App() {
             </InputGroup>
 
             <div className="flex flex-wrap items-center gap-2">
-              <TabsList className="relative border border-input bg-transparent p-0.5 group-data-horizontal/tabs:h-9 dark:bg-input/30">
+              <TabsList className="relative grid grid-cols-2 bg-muted max-sm:w-full">
                 <TabsHighlight value={view} />
-                {[["players", ListIcon, "Players"], ["teams", UsersIcon, "Teams"]].map(([value, Icon, label]) => (
-                  <TabsTrigger
-                    key={value}
-                    value={value}
-                    className="relative h-full rounded-md px-2.5 font-normal data-active:bg-transparent data-active:shadow-none dark:data-active:border-transparent dark:data-active:bg-transparent"
-                  >
-                    <Icon />{label}
-                  </TabsTrigger>
+                {[["players", "Players"], ["teams", "Teams"]].map(([value, label]) => (
+                  <TabsTrigger key={value} value={value}>{label}</TabsTrigger>
                 ))}
               </TabsList>
-              <Separator orientation="vertical" className="mx-1 h-5! max-sm:hidden" />
               <Select value={region || "all"} onValueChange={(v) => setRegion(v === "all" ? "" : v)}>
-                <SelectTrigger className="w-[calc(50%-0.25rem)] text-left data-[size=default]:h-9 sm:w-40 *:data-[slot=select-value]:flex-1" aria-label="Region">
+                <SelectTrigger className="w-[calc(50%-0.25rem)] text-left sm:w-42 @max-xs:w-full *:data-[slot=select-value]:flex-1" aria-label="Region">
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent position="popper" align="start">
                   <SelectGroup>
-                    <SelectItem value="all"><span className="inline-flex items-center gap-2"><GlobeIcon className="text-muted-foreground" />All regions</span></SelectItem>
+                    <SelectItem value="all"><span className="inline-flex items-center gap-2"><GlobeIcon className="text-muted-foreground" />All Regions</span></SelectItem>
                     {REGIONS.map((r) => <SelectItem key={r} value={r}><RegionLabel region={r} /></SelectItem>)}
                   </SelectGroup>
                 </SelectContent>
               </Select>
-              <div className="w-[calc(50%-0.25rem)] sm:w-auto">
+              <div className="w-[calc(50%-0.25rem)] sm:w-auto @max-xs:w-full">
                 <CountryPicker countries={countries} value={country} onChange={setCountry} />
               </div>
               {view === "players" && (
-                <Label className="h-9 cursor-pointer gap-2.5 rounded-md border border-input px-3 font-normal text-muted-foreground shadow-xs transition-colors hover:bg-muted/50 has-data-checked:text-foreground has-focus-visible:border-ring has-focus-visible:ring-3 has-focus-visible:ring-ring/50 dark:bg-input/30 dark:hover:bg-input/50 max-sm:w-full sm:ml-auto">
+                <Label className="cursor-pointer gap-2.5 font-normal max-sm:h-11 max-sm:w-full max-sm:justify-between max-sm:rounded-full max-sm:bg-card max-sm:pr-2.5 max-sm:pl-3.5 contrast-more:max-sm:border sm:ml-auto sm:h-9">
+                  Partners Only
                   <Switch checked={partnersOnly} onCheckedChange={setPartnersOnly} />
-                  Partners only
                 </Label>
               )}
             </div>
@@ -302,20 +315,15 @@ export default function App() {
 
           <TabsContent value="players">
             <Card className="gap-0 py-0">
-              <CardHeader className="flex items-center justify-between border-b py-3 [.border-b]:pb-3">
+              <CardHeader className="flex flex-wrap items-center justify-between gap-x-4 border-b py-3 [.border-b]:pb-3">
                 <CardDescription aria-live="polite">
-                  {!data ? "Loading players…" : results.length === 0 ? "No matches" : `${results.length} ${results.length === 1 ? "pro" : "pros"}${term ? ` matching “${term}”` : ""}`}
+                  {!data ? error ? "Player list unavailable" : "Loading players…" : results.length === 0 ? "No matches" : `${results.length} ${results.length === 1 ? "pro" : "pros"}${term ? ` matching “${term}”` : ""}`}
                 </CardDescription>
                 {pageCount > 1 && <CardDescription className="tabular-nums">Page {page} of {pageCount}</CardDescription>}
               </CardHeader>
               <CardContent className="px-0">
                 {error ? (
-                  <Empty>
-                    <EmptyHeader>
-                      <EmptyTitle>Couldn't load the player list</EmptyTitle>
-                      <EmptyDescription>Reload the page to try again.</EmptyDescription>
-                    </EmptyHeader>
-                  </Empty>
+                  <LoadError onRetry={load} />
                 ) : !data ? (
                   <LoadingRows />
                 ) : results.length === 0 ? (
@@ -333,9 +341,11 @@ export default function App() {
           </TabsContent>
 
           <TabsContent value="teams">
-            {!data ? (
+            {error ? (
+              <Card><LoadError onRetry={load} /></Card>
+            ) : !data ? (
               <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {Array.from({ length: 6 }, (_, i) => <Skeleton key={i} className="h-64 rounded-xl" />)}
+                {Array.from({ length: 6 }, (_, i) => <Skeleton key={i} className="h-64 rounded-2xl" />)}
               </div>
             ) : teams.length === 0 ? (
               <Card><NoResults term={term} /></Card>
@@ -349,12 +359,12 @@ export default function App() {
         <footer className="grid max-w-[65ch] gap-1.5 text-sm text-muted-foreground text-pretty">
           <p>Some profiles are private on tracker.gg until the player makes them public there. Riot IDs change, so links follow each account to its current one, checked every few hours.</p>
           <p>
-            Data: <a className="text-foreground underline" href={REPO}>prodex</a> (CC BY 4.0). Not affiliated with Riot
+            Data: <a className="text-primary underline underline-offset-2" href={REPO}>prodex</a> (CC BY 4.0). Not affiliated with Riot
             Games or Tracker Network.
           </p>
         </footer>
       </main>
-      <Toaster theme="dark" position="bottom-center" mobileOffset={{ bottom: "calc(16px + env(safe-area-inset-bottom, 0px))" }} />
+      <Toaster theme="system" position="bottom-center" mobileOffset={{ bottom: "calc(16px + env(safe-area-inset-bottom, 0px))" }} />
     </>
   );
 }

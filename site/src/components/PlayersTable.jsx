@@ -12,7 +12,7 @@ import playerLinks from "@/lib/player-links.json"; // handle -> Liquipedia page,
 // button in a last column without a header. Narrow screens drop Country, then Region (the flag
 // moves next to the handle) instead of squeezing every column.
 // Widths: each fixed column fits its longest value (measured from the list: "Dominican Republic",
-// "Rex Regum Qeon", "1,271 RR") plus the same 24px gap, so the space between columns is even and
+// "Rex Regum Qeon", "Peak RR") plus the same 24px gap, so the space between columns is even and
 // whatever is left goes to Player. From lg the table is always 961px wide (max-w-5xl), so its spare
 // room is split evenly across the gaps instead of all landing after the handles.
 const COLUMNS = [
@@ -20,7 +20,7 @@ const COLUMNS = [
   { key: "country", label: "Country", className: "max-lg:hidden" },
   { key: "team", label: "Team" },
   { key: "region", label: "Region", className: "max-md:hidden" },
-  { key: "peak", label: "Peak", numeric: true },
+  { key: "peak", label: "Peak RR", numeric: true },
 ];
 
 // Numbers read best highest first, so their first click sorts descending.
@@ -52,8 +52,9 @@ export function sortPlayers(players, sort) {
 }
 
 function PeakCell({ peak }) {
-  if (peak?.rr == null) return <span className="text-muted-foreground/60" title={peak ? "No RR on record" : "No public peak on record"}>—</span>;
-  return <span className="tabular-nums">{peak.rr.toLocaleString("en")} RR</span>;
+  const why = peak ? "No RR on record" : "No public peak on record";
+  if (peak?.rr == null) return <span className="text-muted-foreground" title={why}><span aria-hidden="true">—</span><span className="sr-only">{why}</span></span>;
+  return <span className="tabular-nums">{peak.rr.toLocaleString("en")}</span>;
 }
 
 function SortHeader({ column, sort, onSort }) {
@@ -67,11 +68,11 @@ function SortHeader({ column, sort, onSort }) {
       <button
         type="button"
         onClick={() => onSort(column.key)}
-        className="-mx-1.5 inline-flex cursor-pointer items-center gap-1 rounded-md px-1.5 py-1 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground aria-pressed:text-foreground"
+        className="-mx-1.5 inline-flex min-h-7 cursor-pointer items-center gap-1 rounded-md px-1.5 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground active:opacity-60 aria-pressed:font-semibold aria-pressed:text-foreground pointer-coarse:min-h-11"
         aria-pressed={active}
       >
         {column.label}
-        <Icon className={"size-3.5" + (active ? "" : " opacity-50")} />
+        <Icon className={"size-3.5" + (active ? "" : " max-sm:hidden")} />
       </button>
     </TableHead>
   );
@@ -79,14 +80,14 @@ function SortHeader({ column, sort, onSort }) {
 
 export function PlayersTable({ players, sort, onSort }) {
   return (
-    <Table className="table-fixed [&_tr>*]:px-2 sm:[&_tr>*]:px-3 [&_tr>:first-child]:pl-3 sm:[&_tr>:first-child]:pl-4 [&_tr>:last-child]:pr-3 sm:[&_tr>:last-child]:pr-4">
+    <Table className="table-fixed [&_tr>*]:px-1.5 sm:[&_tr>*]:px-3 [&_tr>:first-child]:pl-4 max-sm:min-w-80 max-sm:[&_tr>:last-child]:px-1 sm:[&_tr>:last-child]:pr-3">
       <colgroup>
         <col />
         <col className="w-49 max-lg:hidden" />
-        <col className="w-16 sm:w-44 lg:w-47" />
+        <col className="w-12 sm:w-44 lg:w-47" />
         <col className="w-27 max-md:hidden lg:w-30" />
-        <col className="w-20 sm:w-21 lg:w-24" />
-        <col className="w-17 sm:w-41 lg:w-44" />
+        <col className="w-17 sm:w-24 lg:w-26" />
+        <col className="w-22 sm:w-46" />
       </colgroup>
       <TableHeader>
         <TableRow className="hover:bg-transparent">
@@ -98,9 +99,9 @@ export function PlayersTable({ players, sort, onSort }) {
         {players.map((p) => {
           const alts = (p.accounts || []).length - 1;
           return (
-            <TableRow key={p.handle} className="h-12">
+            <TableRow key={p.handle} className="h-12 pointer-coarse:h-14">
               <TableHead scope="row" className="h-auto font-medium">
-                <span className="flex min-w-0 items-center gap-2.5">
+                <span className="flex min-w-0 items-center gap-2 sm:gap-2.5">
                   <Flag code={p.countryCode} className="lg:hidden!" />
                   {playerLinks[p.handle] ? (
                     <a
@@ -133,7 +134,7 @@ export function PlayersTable({ players, sort, onSort }) {
               <TableCell>
                 {p.teamCode && hasTeamLogo(p.teamCode) && (
                   <span className="flex min-w-0 items-center gap-2" title={p.team}>
-                    <TeamLogo code={p.teamCode} className="-ml-2 sm:-ml-1.5" />
+                    <TeamLogo code={p.teamCode} className="-ml-1.5" />
                     {/* phones show the logo alone; the name stays for screen readers */}
                     <span className="truncate max-sm:sr-only">{p.team}</span>
                   </span>

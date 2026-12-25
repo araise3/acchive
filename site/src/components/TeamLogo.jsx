@@ -14,6 +14,12 @@ const SLOTS = {
 // Teams with a logo in public/images/teams (sized in logo-sizes.json); the others show their name only.
 export const hasTeamLogo = (code) => !!code && code.toLowerCase() in sizes;
 
+// White (or mostly white) logos: invisible on a light background, so there they are inverted, with
+// the hue turned back to keep any color in them. Add a new logo's code here if it needs it.
+const WHITE = new Set(
+  "100t aqg cal cgn dk drx f9 fut gx jl m8 mibr mio mir mrg nbg nv ons prx pxl r8 rc sol ts wip zeta".split(" "),
+);
+
 export function TeamLogo({ code, size = "sm", className }) {
   const [failed, setFailed] = useState(false);
   if (!code) return null;
@@ -29,7 +35,7 @@ export function TeamLogo({ code, size = "sm", className }) {
   return (
     <span aria-hidden="true" className={cn("inline-flex shrink-0 items-center justify-center", slot.className, className)}>
       {!failed && (
-        <img src={`/images/teams/${key}.png`} alt="" width={w} height={h} onError={() => setFailed(true)} style={{ width: w, height: h }} />
+        <img src={`/images/teams/${key}.png`} alt="" width={w} height={h} className={WHITE.has(key) ? "not-dark:invert not-dark:hue-rotate-180" : undefined} onError={() => setFailed(true)} style={{ width: w, height: h }} />
       )}
     </span>
   );

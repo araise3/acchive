@@ -1,20 +1,24 @@
-import { ArrowUpRightIcon, ChevronDownIcon, CopyIcon, FingerprintIcon, LinkIcon } from "lucide-react";
+import { ArrowUpRightIcon, CopyIcon, EllipsisIcon, FingerprintIcon, LinkIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { ButtonGroup } from "@/components/ui/button-group";
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuGroup,
   DropdownMenuItem,
-  DropdownMenuLabel,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { copyPlayerLink, copyPuuid, copyRiotId } from "@/lib/account";
 
 // tracker.gg press-kit logo (2878×512 wordmark; its left 512×512 is the square mark)
+// The wordmark's letters are white, so light backgrounds get a copy with dark ones.
 export function TrackerLogo({ compact }) {
-  return <img src="/tracker-gg.svg" alt="" className={compact ? "size-3.5 object-cover object-left" : "h-3.5 w-auto"} />;
+  return (
+    <picture className="contents">
+      {!compact && <source srcSet="/tracker-gg-light.svg" media="(prefers-color-scheme: light)" />}
+      <img src="/tracker-gg.svg" alt="" className={compact ? "size-4 object-cover object-left" : "h-3.5 w-auto"} />
+    </picture>
+  );
 }
 
 // Straight to tracker.gg when the Worker sent the account's current Riot ID; otherwise /go/<puuid>,
@@ -30,8 +34,8 @@ export function AccountActions({ player, compact = false, onRiotId }) {
   const main = accounts[0];
 
   return (
-    <ButtonGroup aria-label={`${player.handle}'s accounts`}>
-      <Button variant="outline" size={compact ? "icon-sm" : "sm"} className={compact ? undefined : "max-sm:w-7 max-sm:px-0"} asChild>
+    <div role="group" aria-label={`${player.handle}'s accounts`} className="flex shrink-0 items-center sm:gap-1">
+      <Button variant={compact ? "ghost" : "secondary"} size={compact ? "icon-sm" : "sm"} className={compact ? undefined : "max-sm:w-11 max-sm:bg-transparent max-sm:px-0 pointer-coarse:max-sm:px-0"} asChild>
         <a href={trackerHref(main)} target="_blank" rel="noopener" aria-label={`Open ${player.handle} on Tracker.gg`} title="Open on Tracker.gg">
           {compact ? (
             <TrackerLogo compact />
@@ -46,19 +50,18 @@ export function AccountActions({ player, compact = false, onRiotId }) {
       </Button>
       <DropdownMenu>
         <DropdownMenuTrigger asChild>
-          <Button variant="outline" size="icon-sm" aria-label={`More for ${player.handle}`}>
-            <ChevronDownIcon />
+          <Button variant="ghost" size="icon-sm" className="max-sm:w-9 pointer-coarse:max-sm:w-9" aria-label={`More for ${player.handle}`} title="More">
+            <EllipsisIcon />
           </Button>
         </DropdownMenuTrigger>
         <DropdownMenuContent align="end" className="w-52">
-          <DropdownMenuLabel>{player.handle}</DropdownMenuLabel>
           <DropdownMenuGroup>
             {accounts.map((acc, i) => (
               <DropdownMenuItem key={acc.puuid} asChild>
                 <a href={trackerHref(acc)} target="_blank" rel="noopener">
                   <TrackerLogo compact />
-                  {i === 0 ? "Main account" : `Alt account ${i}`}
-                  <ArrowUpRightIcon className="ml-auto" />
+                  {i === 0 ? "Main Account" : `Alt Account ${i}`}
+                  <ArrowUpRightIcon className="ml-auto text-muted-foreground" />
                 </a>
               </DropdownMenuItem>
             ))}
@@ -80,11 +83,11 @@ export function AccountActions({ player, compact = false, onRiotId }) {
             </DropdownMenuItem>
             <DropdownMenuItem onSelect={() => copyPlayerLink(player.handle)}>
               <LinkIcon />
-              Copy link to {player.handle}
+              Copy Link
             </DropdownMenuItem>
           </DropdownMenuGroup>
         </DropdownMenuContent>
       </DropdownMenu>
-    </ButtonGroup>
+    </div>
   );
 }
