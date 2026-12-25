@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T03:38:01.324Z",
+ "generatedAt": "2026-12-25T04:26:49.868Z",
  "accounts": {
   "54536b12-3b06-53a4-8f68-aee0caf00ad1": {
    "tier": 27,
@@ -3546,6 +3546,12 @@
    "name": "Radiant",
    "rr": 999,
    "act": "V26: ACT VI"
+  },
+  "8c50e020-cf08-56de-9fff-04fa6cfca8b2": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 1029,
+   "act": "EPISODE 5: ACT I"
   },
   "bd477b16-6a5c-580d-a0a2-8ede0e0aabe8": {
    "tier": 27,

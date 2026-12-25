@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T03:38:01.324Z",
-  "riotIdsUpdatedAt": "2026-12-25T03:37:26.529Z",
+  "generatedAt": "2026-12-25T04:26:49.868Z",
+  "riotIdsUpdatedAt": "2026-12-25T04:26:27.142Z",
   "players": [
     {
       "handle": "13RD",
@@ -17083,14 +17083,24 @@
       "accounts": [
         {
           "puuid": "8c50e020-cf08-56de-9fff-04fa6cfca8b2",
-          "riotId": null,
-          "peak": null,
-          "peakStatus": "unresolved"
+          "riotId": "LFT Suka#Nana",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1029,
+            "act": "EPISODE 5: ACT I"
+          },
+          "peakStatus": "ok"
         }
       ],
-      "peak": null,
-      "peakRiotId": null,
-      "peakPuuid": null
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1029,
+        "act": "EPISODE 5: ACT I"
+      },
+      "peakRiotId": "LFT Suka#Nana",
+      "peakPuuid": "8c50e020-cf08-56de-9fff-04fa6cfca8b2"
     },
     {
       "handle": "Sultan",
@@ -20818,6 +20828,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-25T03:38:09.477Z",
-  "resolvedAccounts": 767
+  "resolvedAt": "2026-12-25T04:27:00.454Z",
+  "resolvedAccounts": 768
 }
