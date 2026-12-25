@@ -12,7 +12,7 @@ import { REGIONS } from "@/lib/players";
 
 // "Suggest a pro" without leaving the site: the Worker files it as a GitHub issue for the
 // maintainers (POST /api/suggest), so nobody needs a GitHub account to help.
-const ISSUE_FORM = "https://github.com/araise3/prodex/issues/new?template=add-player.yml";
+const ISSUE_FORM = "https://github.com/araise3/acchive/issues/new?template=add-player.yml";
 export const RIOT_ID_RE = /^[^#\n]{3,16}#[^#\s]{3,5}$/;
 const PUUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 

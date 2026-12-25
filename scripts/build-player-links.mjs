@@ -35,7 +35,7 @@ async function api(params) {
   if (wait > 0) await new Promise(r => setTimeout(r, wait));
   lastCall = Date.now();
   const res = await fetch(`${API}?${new URLSearchParams({ format: 'json', ...params })}`, {
-    headers: { 'User-Agent': 'acchive-rosters/1.0 (https://github.com/araise3/prodex)', 'Accept-Encoding': 'gzip' },
+    headers: { 'User-Agent': 'acchive-rosters/1.0 (https://github.com/araise3/acchive)', 'Accept-Encoding': 'gzip' },
   });
   if (!res.ok) throw new Error(`Liquipedia ${res.status}`);
   return res.json();

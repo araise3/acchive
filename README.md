@@ -7,16 +7,16 @@
 **The open index of VALORANT pro accounts.**<br>
 Every known account of every listed pro, matched to the player by PUUID, so you always find the real one.
 
-[![Pros](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Faraise3%2Fprodex%2Freleases%2Flatest%2Fdownload%2Fpro-players.json&query=%24.playerCount&label=pros&style=flat-square&labelColor=1b1b1f&color=dcc9a3)](https://github.com/araise3/prodex/releases/latest)
-[![Accounts](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Faraise3%2Fprodex%2Freleases%2Flatest%2Fdownload%2Fpro-players.json&query=%24.accountCount&label=accounts&style=flat-square&labelColor=1b1b1f&color=dcc9a3)](https://github.com/araise3/prodex/releases/latest)
-[![Latest release](https://img.shields.io/github/v/release/araise3/prodex?label=release&style=flat-square&labelColor=1b1b1f&color=3f3f46)](https://github.com/araise3/prodex/releases)
-[![Check](https://img.shields.io/github/actions/workflow/status/araise3/prodex/check.yml?branch=main&label=check&style=flat-square&labelColor=1b1b1f)](https://github.com/araise3/prodex/actions/workflows/check.yml)
+[![Pros](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Faraise3%2Facchive%2Freleases%2Flatest%2Fdownload%2Fpro-players.json&query=%24.playerCount&label=pros&style=flat-square&labelColor=1b1b1f&color=dcc9a3)](https://github.com/araise3/acchive/releases/latest)
+[![Accounts](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Faraise3%2Facchive%2Freleases%2Flatest%2Fdownload%2Fpro-players.json&query=%24.accountCount&label=accounts&style=flat-square&labelColor=1b1b1f&color=dcc9a3)](https://github.com/araise3/acchive/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/araise3/acchive?label=release&style=flat-square&labelColor=1b1b1f&color=3f3f46)](https://github.com/araise3/acchive/releases)
+[![Check](https://img.shields.io/github/actions/workflow/status/araise3/acchive/check.yml?branch=main&label=check&style=flat-square&labelColor=1b1b1f)](https://github.com/araise3/acchive/actions/workflows/check.yml)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-3f3f46?style=flat-square&labelColor=1b1b1f)](LICENSE)
 
 [**Open the site**](https://acchive.araise197.workers.dev) &nbsp;·&nbsp;
-[Download JSON](https://github.com/araise3/prodex/releases/latest/download/pro-players.json) &nbsp;·&nbsp;
-[Download CSV](https://github.com/araise3/prodex/releases/latest/download/pro-players.csv) &nbsp;·&nbsp;
-[Suggest a pro](https://github.com/araise3/prodex/issues/new?template=add-player.yml)
+[Download JSON](https://github.com/araise3/acchive/releases/latest/download/pro-players.json) &nbsp;·&nbsp;
+[Download CSV](https://github.com/araise3/acchive/releases/latest/download/pro-players.csv) &nbsp;·&nbsp;
+[Suggest a pro](https://github.com/araise3/acchive/issues/new?template=add-player.yml)
 
 <br>
 
@@ -55,18 +55,18 @@ pages ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), collect
 `data/vct-players.json` by `node scripts/build-vct-players.mjs`. That takes about an hour at
 Liquipedia's rate limits, so it's run by hand now and then, not by a workflow.
 
-Missing a pro? [Suggest them](https://github.com/araise3/prodex/issues/new?template=add-player.yml), with the account and how you know it's theirs.
+Missing a pro? [Suggest them](https://github.com/araise3/acchive/issues/new?template=add-player.yml), with the account and how you know it's theirs.
 
 ## Quick start
 
 The latest release always lives at the same URL.
 
 ```sh
-curl -L https://github.com/araise3/prodex/releases/latest/download/pro-players.json -o pro-players.json
+curl -L https://github.com/araise3/acchive/releases/latest/download/pro-players.json -o pro-players.json
 ```
 
 ```js
-const res = await fetch("https://github.com/araise3/prodex/releases/latest/download/pro-players.json");
+const res = await fetch("https://github.com/araise3/acchive/releases/latest/download/pro-players.json");
 const { version, players } = await res.json();
 
 const aspas = players.find((p) => p.handle === "aspas");
@@ -80,12 +80,12 @@ accounts, for example the [HenrikDev API](https://docs.henrikdev.xyz).
 
 | File | What's in it |
 | :--- | :--- |
-| [`pro-players.json`](https://github.com/araise3/prodex/releases/latest/download/pro-players.json) | The full list, wrapped with `version`, `playerCount`, `accountCount` and `partnerPlayerCount`. Each player also has `partner`: `true` when their team is a VCT partner team. |
-| [`pro-players.csv`](https://github.com/araise3/prodex/releases/latest/download/pro-players.csv) | One row per account. `account_index` 0 is the player's main; `partner` as in the JSON. |
+| [`pro-players.json`](https://github.com/araise3/acchive/releases/latest/download/pro-players.json) | The full list, wrapped with `version`, `playerCount`, `accountCount` and `partnerPlayerCount`. Each player also has `partner`: `true` when their team is a VCT partner team. |
+| [`pro-players.csv`](https://github.com/araise3/acchive/releases/latest/download/pro-players.csv) | One row per account. `account_index` 0 is the player's main; `partner` as in the JSON. |
 
 Every change to the list publishes a release named after its date (`v2026.12.05`, then
 `v2026.12.05.2` for a second one that day). Older versions and their change lists are on the
-[releases page](https://github.com/araise3/prodex/releases).
+[releases page](https://github.com/araise3/acchive/releases).
 
 ## Format
 
@@ -179,9 +179,9 @@ site/               the acchive site and its Worker
 
 Corrections and new accounts are welcome. Either way works:
 
-- **Open an issue** with a form: [add a player or account](https://github.com/araise3/prodex/issues/new?template=add-player.yml),
-  [fix a player](https://github.com/araise3/prodex/issues/new?template=fix-player.yml) or
-  [remove an account](https://github.com/araise3/prodex/issues/new?template=remove-account.yml). No Git needed.
+- **Open an issue** with a form: [add a player or account](https://github.com/araise3/acchive/issues/new?template=add-player.yml),
+  [fix a player](https://github.com/araise3/acchive/issues/new?template=fix-player.yml) or
+  [remove an account](https://github.com/araise3/acchive/issues/new?template=remove-account.yml). No Git needed.
 - **Open a pull request** that edits `players.json`, then run `npm run fix` and `npm test`.
 
 Say how you know an account belongs to the player. [CONTRIBUTING.md](CONTRIBUTING.md) has the

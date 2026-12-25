@@ -26,7 +26,7 @@ import { fold, canonicalize, serialize, validate, PARTNER_TEAMS, LIQUIPEDIA_PAGE
 
 const API = 'https://liquipedia.net/valorant/api.php';
 // Liquipedia's API rules: identify the project and a way to reach it.
-const UA = 'acchive-rosters/1.0 (https://github.com/araise3/prodex)';
+const UA = 'acchive-rosters/1.0 (https://github.com/araise3/acchive)';
 const GAP_MS = 2_500;
 // Partner team names used here that differ from Liquipedia's.
 const OUR_NAME = { 'Gen.G Esports': 'Gen.G', 'JD Gaming': 'JDG Esports', 'XLG Esports': 'Xi Lai Gaming' };
@@ -400,7 +400,7 @@ if (pinMisses.length) {
   for (const m of pinMisses) lines.push(`- ${m.handle}: ${m.pages.map(x => lp(x)).join(', ')} (check \`LIQUIPEDIA_PAGES\`; the page may have moved)`);
 }
 if (unlisted.length) {
-  lines.push('', `### On a partner roster on Rostermania but not on the list (${unlisted.length})`, '', 'Their accounts need adding first ([add a player](https://github.com/araise3/prodex/issues/new?template=add-player.yml)); the next run gives them their team.', '');
+  lines.push('', `### On a partner roster on Rostermania but not on the list (${unlisted.length})`, '', 'Their accounts need adding first ([add a player](https://github.com/araise3/acchive/issues/new?template=add-player.yml)); the next run gives them their team.', '');
   for (const u of unlisted.sort((a, b) => a.team.localeCompare(b.team, 'en') || a.name.localeCompare(b.name, 'en'))) {
     const notes = [u.entry.role, u.entry.confirmed !== 'confirmed' ? `${u.entry.confirmed} ${u.entry.status}` : ''].filter(Boolean).join(', ');
     lines.push(`- ${u.name} (${u.team}${notes ? `, ${notes}` : ''})`);

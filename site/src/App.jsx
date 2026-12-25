@@ -22,7 +22,7 @@ import { cn } from "@/lib/utils";
 import { REGIONS, countriesOf, filterPlayers, prepare, teamsOf } from "@/lib/players";
 
 const PAGE_SIZE = 50;
-const REPO = "https://github.com/araise3/prodex";
+const REPO = "https://github.com/araise3/acchive";
 
 function initialParams() {
   const p = new URLSearchParams(location.search);

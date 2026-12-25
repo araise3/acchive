@@ -14,7 +14,7 @@
 import bundled from "../../players.json";
 import { isPartner } from "../../scripts/lib.mjs";
 
-const RELEASE_URL = "https://github.com/araise3/prodex/releases/latest/download/pro-players.json";
+const RELEASE_URL = "https://github.com/araise3/acchive/releases/latest/download/pro-players.json";
 const ACCOUNT_API = "https://vlravg.com/api/account-by-puuid/";
 const CACHE_SECONDS = 600;
 const PUUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
@@ -95,10 +95,10 @@ async function lookup(puuid) {
 // ---- suggestions ----
 // POST /api/suggest files a visitor's suggestion as a GitHub issue in the same shape as the repo's
 // "Add a player or account" form, so maintainers triage both in one place. Needs the GITHUB_TOKEN
-// secret: a fine-grained token for araise3/prodex with Issues read and write, nothing else.
+// secret: a fine-grained token for araise3/acchive with Issues read and write, nothing else.
 // Spam: a honeypot field, a minimum time to fill the form, the SUGGEST_LIMIT rate limiter per
 // visitor and a daily cap per visitor in KV (keyed by a hash of the IP, never the IP itself).
-const ISSUES_API = "https://api.github.com/repos/araise3/prodex/issues";
+const ISSUES_API = "https://api.github.com/repos/araise3/acchive/issues";
 const DAILY_CAP = 8;
 const RIOT_ID = /^[^#\n]{3,16}#[^#\s]{3,5}$/;
 const SUGGEST_REGIONS = ["Americas", "EMEA", "Pacific", "China", "Not sure"];
