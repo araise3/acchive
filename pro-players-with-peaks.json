@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T04:26:49.868Z",
-  "riotIdsUpdatedAt": "2026-12-25T04:26:27.142Z",
+  "generatedAt": "2026-12-25T06:51:59.888Z",
+  "riotIdsUpdatedAt": "2026-12-25T06:51:40.428Z",
   "players": [
     {
       "handle": "13RD",
@@ -12439,7 +12439,7 @@
       "accounts": [
         {
           "puuid": "ae4a0904-567a-519a-af40-c1cbe4046a05",
-          "riotId": "neyes#ebony",
+          "riotId": "Dominik#neyes",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -12455,7 +12455,7 @@
         "rr": 762,
         "act": "V26: ACT IV"
       },
-      "peakRiotId": "neyes#ebony",
+      "peakRiotId": "Dominik#neyes",
       "peakPuuid": "ae4a0904-567a-519a-af40-c1cbe4046a05"
     },
     {
@@ -20828,6 +20828,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-25T04:27:00.454Z",
-  "resolvedAccounts": 768
+  "resolvedAt": "2026-12-25T06:52:10.304Z",
+  "resolvedAccounts": 769
 }
