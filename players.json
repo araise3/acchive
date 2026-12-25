@@ -7649,6 +7649,19 @@
     ]
   },
   {
+    "handle": "Suka",
+    "team": "GAM Esports",
+    "teamCode": "GAM",
+    "region": "Pacific",
+    "baseRegion": "Pacific",
+    "countryCode": "VN",
+    "accounts": [
+      {
+        "puuid": "8c50e020-cf08-56de-9fff-04fa6cfca8b2"
+      }
+    ]
+  },
+  {
     "handle": "Sultan",
     "team": null,
     "teamCode": null,
