@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T01:54:28.445Z",
-  "riotIdsUpdatedAt": "2026-12-24T23:48:32.069Z",
+  "generatedAt": "2026-12-25T02:43:34.036Z",
+  "riotIdsUpdatedAt": "2026-12-25T02:43:15.118Z",
   "players": [
     {
       "handle": "13RD",
@@ -1483,8 +1483,8 @@
     },
     {
       "handle": "BadreX",
-      "team": "Eternal Fire",
-      "teamCode": "EF",
+      "team": "PCIFIC Esports",
+      "teamCode": "PCF",
       "region": "EMEA",
       "baseRegion": "EMEA",
       "countryCode": "TR",
@@ -1512,8 +1512,8 @@
     },
     {
       "handle": "baha",
-      "team": null,
-      "teamCode": null,
+      "team": "Fire Flux Esports",
+      "teamCode": "FFX",
       "region": "EMEA",
       "baseRegion": "EMEA",
       "countryCode": "tr",
@@ -2324,8 +2324,8 @@
     },
     {
       "handle": "brave",
-      "team": "Fire Flux Esports",
-      "teamCode": "FFX",
+      "team": null,
+      "teamCode": null,
       "region": "EMEA",
       "baseRegion": "EMEA",
       "countryCode": "tr",
@@ -3028,7 +3028,7 @@
       "accounts": [
         {
           "puuid": "c3937c89-3c03-55c3-9a4e-59b282fef85f",
-          "riotId": "FNC COLLECTOR#001",
+          "riotId": "FNC Cloud#001",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -3044,7 +3044,7 @@
         "rr": 1041,
         "act": "EPISODE 8: ACT II"
       },
-      "peakRiotId": "FNC COLLECTOR#001",
+      "peakRiotId": "FNC Cloud#001",
       "peakPuuid": "c3937c89-3c03-55c3-9a4e-59b282fef85f"
     },
     {
@@ -6268,8 +6268,8 @@
     },
     {
       "handle": "gin",
-      "team": "HAM TIME",
-      "teamCode": "HAM",
+      "team": "GAM Esports",
+      "teamCode": "GAM",
       "region": "Pacific",
       "baseRegion": "Pacific",
       "countryCode": "VN",
@@ -6906,9 +6906,9 @@
     },
     {
       "handle": "heybay",
-      "team": "Weibo Gaming",
-      "teamCode": "WBG",
-      "region": "China",
+      "team": null,
+      "teamCode": null,
+      "region": "Pacific",
       "baseRegion": "Pacific",
       "countryCode": "HK",
       "accounts": [
@@ -8027,7 +8027,7 @@
       "accounts": [
         {
           "puuid": "64ce4130-55b7-579a-9228-d6870506de14",
-          "riotId": "jinwoo#bruno",
+          "riotId": "jinwoo#kayla",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -8043,7 +8043,7 @@
         "rr": 783,
         "act": "V25: ACT III"
       },
-      "peakRiotId": "jinwoo#bruno",
+      "peakRiotId": "jinwoo#kayla",
       "peakPuuid": "64ce4130-55b7-579a-9228-d6870506de14"
     },
     {
@@ -11317,9 +11317,9 @@
       "peakPuuid": "fb10ee58-ab56-56cb-952e-73ef132260a7"
     },
     {
-      "handle": "mihloggg",
-      "team": null,
-      "teamCode": null,
+      "handle": "Mihlog",
+      "team": "GAM Esports",
+      "teamCode": "GAM",
       "region": "Pacific",
       "baseRegion": "Pacific",
       "countryCode": "VN",
@@ -15034,22 +15034,32 @@
     },
     {
       "handle": "santnas",
-      "team": null,
-      "teamCode": null,
+      "team": "Team MIO",
+      "teamCode": "MIO",
       "region": "Pacific",
       "baseRegion": "Pacific",
       "countryCode": "mn",
       "accounts": [
         {
           "puuid": "dd089f32-77f6-5ab0-af69-a7eeb9036f08",
-          "riotId": null,
-          "peak": null,
-          "peakStatus": "unresolved"
+          "riotId": "сакред#1025",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1179,
+            "act": "V26: ACT V"
+          },
+          "peakStatus": "ok"
         }
       ],
-      "peak": null,
-      "peakRiotId": null,
-      "peakPuuid": null
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1179,
+        "act": "V26: ACT V"
+      },
+      "peakRiotId": "сакред#1025",
+      "peakPuuid": "dd089f32-77f6-5ab0-af69-a7eeb9036f08"
     },
     {
       "handle": "Satellite",
@@ -17906,8 +17916,8 @@
     },
     {
       "handle": "TITOUNE",
-      "team": "F9 EICAR",
-      "teamCode": "F9",
+      "team": null,
+      "teamCode": null,
       "region": "EMEA",
       "baseRegion": "EMEA",
       "countryCode": "FR",
@@ -20789,6 +20799,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-25T01:54:36.555Z",
-  "resolvedAccounts": 764
+  "resolvedAt": "2026-12-25T02:43:48.056Z",
+  "resolvedAccounts": 767
 }

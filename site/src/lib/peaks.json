@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T01:54:28.445Z",
+ "generatedAt": "2026-12-25T02:43:34.036Z",
  "accounts": {
   "54536b12-3b06-53a4-8f68-aee0caf00ad1": {
    "tier": 27,
@@ -3120,6 +3120,12 @@
    "name": "Radiant",
    "rr": 818,
    "act": "V25: ACT II"
+  },
+  "dd089f32-77f6-5ab0-af69-a7eeb9036f08": {
+   "tier": 27,
+   "name": "Radiant",
+   "rr": 1179,
+   "act": "V26: ACT V"
   },
   "57f8b149-4877-576e-8083-6092af830df2": {
    "tier": 27,
