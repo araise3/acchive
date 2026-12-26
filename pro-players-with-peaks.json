@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:58:19.593Z",
+  "generatedAt": "2026-12-26T13:56:12.466Z",
   "riotIdsUpdatedAt": "2026-12-26T06:41:38.831Z",
   "players": [
     {
@@ -14158,7 +14158,7 @@
           "peak": {
             "tier": 27,
             "name": "Radiant",
-            "rr": 1061,
+            "rr": 1091,
             "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
@@ -14167,7 +14167,7 @@
       "peak": {
         "tier": 27,
         "name": "Radiant",
-        "rr": 1061,
+        "rr": 1091,
         "act": "V26: ACT VI"
       },
       "peakRiotId": "GEN Ray#Ray",
@@ -14245,8 +14245,8 @@
           "peak": {
             "tier": 27,
             "name": "Radiant",
-            "rr": 951,
-            "act": "V26: ACT IV"
+            "rr": 1014,
+            "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
         }
@@ -14254,8 +14254,8 @@
       "peak": {
         "tier": 27,
         "name": "Radiant",
-        "rr": 951,
-        "act": "V26: ACT IV"
+        "rr": 1014,
+        "act": "V26: ACT VI"
       },
       "peakRiotId": "MIR reblyik#55x55",
       "peakPuuid": "f1379b05-60e7-544a-94f7-98091c1ddfe2"
@@ -16953,7 +16953,7 @@
           "peak": {
             "tier": 27,
             "name": "Radiant",
-            "rr": 557,
+            "rr": 629,
             "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
@@ -16962,7 +16962,7 @@
       "peak": {
         "tier": 27,
         "name": "Radiant",
-        "rr": 557,
+        "rr": 629,
         "act": "V26: ACT VI"
       },
       "peakRiotId": "FS stress#VIFE",
@@ -20839,6 +20839,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-26T12:01:45.998Z",
+  "resolvedAt": "2026-12-26T13:59:38.860Z",
   "resolvedAccounts": 777
 }
