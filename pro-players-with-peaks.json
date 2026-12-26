@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T23:46:55.060Z",
-  "riotIdsUpdatedAt": "2026-12-25T23:46:35.026Z",
+  "generatedAt": "2026-12-26T06:41:55.369Z",
+  "riotIdsUpdatedAt": "2026-12-26T06:41:38.831Z",
   "players": [
     {
       "handle": "13RD",
@@ -7179,7 +7179,7 @@
           "peak": {
             "tier": 27,
             "name": "Radiant",
-            "rr": 811,
+            "rr": 876,
             "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
@@ -7188,7 +7188,7 @@
       "peak": {
         "tier": 27,
         "name": "Radiant",
-        "rr": 811,
+        "rr": 876,
         "act": "V26: ACT VI"
       },
       "peakRiotId": "big brain#rikii",
@@ -17094,7 +17094,7 @@
       "accounts": [
         {
           "puuid": "8c50e020-cf08-56de-9fff-04fa6cfca8b2",
-          "riotId": "LFT Suka#Nana",
+          "riotId": "GAM Sukaa#Sukaa",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -17110,7 +17110,7 @@
         "rr": 1029,
         "act": "EPISODE 5: ACT I"
       },
-      "peakRiotId": "LFT Suka#Nana",
+      "peakRiotId": "GAM Sukaa#Sukaa",
       "peakPuuid": "8c50e020-cf08-56de-9fff-04fa6cfca8b2"
     },
     {
@@ -20761,7 +20761,7 @@
       "accounts": [
         {
           "puuid": "975d7a59-6350-5c39-9664-f4df02aa80be",
-          "riotId": "ztmonarch#momo",
+          "riotId": "krampus#dih16",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -20777,7 +20777,7 @@
         "rr": 802,
         "act": "V26: ACT IV"
       },
-      "peakRiotId": "ztmonarch#momo",
+      "peakRiotId": "krampus#dih16",
       "peakPuuid": "975d7a59-6350-5c39-9664-f4df02aa80be"
     },
     {
@@ -20839,6 +20839,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-25T23:50:26.010Z",
-  "resolvedAccounts": 775
+  "resolvedAt": "2026-12-26T06:45:26.427Z",
+  "resolvedAccounts": 777
 }
