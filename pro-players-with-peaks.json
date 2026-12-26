@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:41:55.369Z",
+  "generatedAt": "2026-12-26T11:58:19.593Z",
   "riotIdsUpdatedAt": "2026-12-26T06:41:38.831Z",
   "players": [
     {
@@ -9336,8 +9336,8 @@
           "peak": {
             "tier": 27,
             "name": "Radiant",
-            "rr": 942,
-            "act": "V26: ACT V"
+            "rr": 1014,
+            "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
         }
@@ -9345,8 +9345,8 @@
       "peak": {
         "tier": 27,
         "name": "Radiant",
-        "rr": 942,
-        "act": "V26: ACT V"
+        "rr": 1014,
+        "act": "V26: ACT VI"
       },
       "peakRiotId": "MIR kospa1n#arya",
       "peakPuuid": "627ae38f-4b65-520c-a03d-28de280a1050"
@@ -11069,7 +11069,7 @@
           "peak": {
             "tier": 27,
             "name": "Radiant",
-            "rr": 1154,
+            "rr": 1155,
             "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
@@ -11078,7 +11078,7 @@
       "peak": {
         "tier": 27,
         "name": "Radiant",
-        "rr": 1154,
+        "rr": 1155,
         "act": "V26: ACT VI"
       },
       "peakRiotId": "CR Meiy#STAR",
@@ -20839,6 +20839,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-26T06:45:26.427Z",
+  "resolvedAt": "2026-12-26T12:01:45.998Z",
   "resolvedAccounts": 777
 }
