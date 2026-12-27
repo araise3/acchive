@@ -190,8 +190,8 @@
           "peak": {
             "tier": 27,
             "name": "Radiant",
-            "rr": 875,
-            "act": "V26: ACT V"
+            "rr": 907,
+            "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
         }
@@ -199,8 +199,8 @@
       "peak": {
         "tier": 27,
         "name": "Radiant",
-        "rr": 875,
-        "act": "V26: ACT V"
+        "rr": 907,
+        "act": "V26: ACT VI"
       },
       "peakRiotId": "plplpnm#이재빈",
       "peakPuuid": "0bd9783d-7a23-518d-8f9e-e58e42565d2b"
@@ -219,7 +219,7 @@
           "peak": {
             "tier": 27,
             "name": "Radiant",
-            "rr": 859,
+            "rr": 870,
             "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
@@ -228,7 +228,7 @@
       "peak": {
         "tier": 27,
         "name": "Radiant",
-        "rr": 859,
+        "rr": 870,
         "act": "V26: ACT VI"
       },
       "peakRiotId": "街仔头的王#511",
@@ -491,7 +491,7 @@
           "peak": {
             "tier": 27,
             "name": "Radiant",
-            "rr": 1080,
+            "rr": 1096,
             "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
@@ -500,7 +500,7 @@
       "peak": {
         "tier": 27,
         "name": "Radiant",
-        "rr": 1080,
+        "rr": 1096,
         "act": "V26: ACT VI"
       },
       "peakRiotId": "P A I N 1997#LOV3",
@@ -894,6 +894,6 @@
       "peakPuuid": "075cb43c-e68a-5d34-9a3b-d567dc2ef3bf"
     }
   ],
-  "resolvedAt": "2026-12-18T06:14:26.917Z",
-  "resolvedAccounts": 777
+  "resolvedAt": "2026-12-27T02:00:31.112Z",
+  "resolvedAccounts": 778
 }

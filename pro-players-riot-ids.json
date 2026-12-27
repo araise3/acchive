@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T22:16:28.758Z",
-  "riotIdsUpdatedAt": "2026-12-26T22:16:06.099Z",
+  "generatedAt": "2026-12-27T01:59:04.627Z",
+  "riotIdsUpdatedAt": "2026-12-27T01:58:43.339Z",
   "players": [
     {
       "handle": "13RD",
@@ -9887,6 +9887,10 @@
         {
           "puuid": "452b1f8c-3913-5fa3-85a0-7ab0744b082f",
           "riotId": "NJ SUPERSOLDIER#5193"
+        },
+        {
+          "puuid": "f89da4ca-6668-5ecb-b77b-6e4efebbe5ce",
+          "riotId": "wAFF#csgo"
         }
       ]
     },
