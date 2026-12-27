@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T19:43:07.735Z",
-  "riotIdsUpdatedAt": "2026-12-27T19:42:45.983Z",
+  "generatedAt": "2026-12-27T22:43:28.508Z",
+  "riotIdsUpdatedAt": "2026-12-27T22:43:10.252Z",
   "players": [
     {
       "handle": "13RD",
@@ -17560,18 +17560,18 @@
           "puuid": "a85a3d2e-63bd-5301-8689-d20cf9c11d88",
           "riotId": "TDAWGG on TWITCH#XITER",
           "peak": {
-            "tier": 25,
-            "name": "Immortal 2",
-            "rr": 190,
+            "tier": 26,
+            "name": "Immortal 3",
+            "rr": 238,
             "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
         }
       ],
       "peak": {
-        "tier": 25,
-        "name": "Immortal 2",
-        "rr": 190,
+        "tier": 26,
+        "name": "Immortal 3",
+        "rr": 238,
         "act": "V26: ACT VI"
       },
       "peakRiotId": "TDAWGG on TWITCH#XITER",
@@ -20647,7 +20647,7 @@
           "peak": {
             "tier": 27,
             "name": "Radiant",
-            "rr": 975,
+            "rr": 1010,
             "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
@@ -20656,7 +20656,7 @@
       "peak": {
         "tier": 27,
         "name": "Radiant",
-        "rr": 975,
+        "rr": 1010,
         "act": "V26: ACT VI"
       },
       "peakRiotId": "zexy kłlled you#FATE",
@@ -20866,6 +20866,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-27T19:46:36.672Z",
+  "resolvedAt": "2026-12-27T22:46:10.323Z",
   "resolvedAccounts": 784
 }

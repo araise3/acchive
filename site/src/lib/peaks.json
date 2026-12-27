@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T19:43:07.735Z",
+ "generatedAt": "2026-12-27T22:43:28.508Z",
  "accounts": {
   "54536b12-3b06-53a4-8f68-aee0caf00ad1": {
    "tier": 27,
@@ -3650,9 +3650,9 @@
    "act": "V26: ACT I"
   },
   "a85a3d2e-63bd-5301-8689-d20cf9c11d88": {
-   "tier": 25,
-   "name": "Immortal 2",
-   "rr": 190,
+   "tier": 26,
+   "name": "Immortal 3",
+   "rr": 238,
    "act": "V26: ACT VI"
   },
   "5fddd19c-4c3d-53d8-8833-cb568cf0bea9": {
@@ -4300,7 +4300,7 @@
   "adfcbbfb-1d9e-5e27-b282-b3a9840cae29": {
    "tier": 27,
    "name": "Radiant",
-   "rr": 975,
+   "rr": 1010,
    "act": "V26: ACT VI"
   },
   "0aa5a247-5bc9-53ac-9593-e824b7f113ea": {
