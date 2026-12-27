@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T14:07:44.324Z",
-  "riotIdsUpdatedAt": "2026-12-27T14:07:28.206Z",
+  "generatedAt": "2026-12-27T19:43:07.735Z",
+  "riotIdsUpdatedAt": "2026-12-27T19:42:45.983Z",
   "players": [
     {
       "handle": "13RD",
@@ -9040,6 +9040,10 @@
       "baseRegion": "Americas",
       "countryCode": "CA",
       "accounts": [
+        {
+          "puuid": "baf0f366-788d-5cac-800f-12e092825a69",
+          "riotId": "100T vora#tayy"
+        },
         {
           "puuid": "e8cddaf0-2328-5c06-bd22-1abddd4587dc",
           "riotId": "kadeem alford 1#1111"
