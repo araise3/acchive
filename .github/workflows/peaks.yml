@@ -1,22 +1,20 @@
 name: Peaks
 
-# Resolves every listed account's lifetime peak rank + RR from tracker.gg
-# (scripts/resolve-peaks.mjs, 2 s cadence, resumable via peak-results.jsonl) and regenerates
-# site/src/lib/peaks.json for the site's Peak column and the README's status overview
-# (.github/assets/status.svg, scripts/build-status.mjs). Commits whatever changed back to main; an
-# unchanged run commits nothing. Runs every day, after every successful Riot IDs run (which follows
-# each change to players.json, so new pros get their peaks once their Riot IDs are known; accounts
-# that have a result are looked up again when it is two weeks old), and by hand.
+# Branch-only version of the Peaks workflow for a list that shouldn't be public. The Riot IDs come in
+# as a dispatch input, the log shows counts only, and the results leave as an artifact encrypted for
+# the certificate that came with the request. Commits nothing.
 on:
-  schedule:
-    - cron: "47 5 * * *"
-  workflow_run:
-    workflows: [Riot IDs]
-    types: [completed]
   workflow_dispatch:
+    inputs:
+      accounts:
+        description: JSON array of Riot IDs
+        required: true
+      certificate:
+        description: PEM certificate to encrypt the results for
+        required: true
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: peaks
@@ -24,51 +22,24 @@ concurrency:
 
 jobs:
   peaks:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      # The status overview's roster panel reads Rostermania's private repository (see rosters.yml).
-      - uses: actions/checkout@v4
-        with:
-          repository: araise3/rostermania
-          token: ${{ secrets.ROSTERMANIA_TOKEN }}
-          path: rostermania
-          sparse-checkout: data/rostermania.json
-          sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4
         with:
           node-version: 24
 
-      # Every account in players.json with its current Riot ID, from the site's /api/players.
-      - name: List every account with its Riot ID
-        run: node scripts/peak-accounts.mjs
-
-      - name: Resolve peaks for the pro list
-        run: node scripts/resolve-peaks.mjs
+      # Reads the inputs from the event file: anything passed through `env` or `run` would be logged.
+      - name: Resolve peaks
         env:
           TRN_API_KEY: ${{ secrets.TRN_API_KEY }}
+        run: bash scripts/private-peaks.sh
 
-      - name: Resolve peaks for players-missing-peaks.json
-        run: node scripts/resolve-peaks.mjs --in players-missing-peaks.json --out players-missing-peaks-with-peaks.json
-        env:
-          TRN_API_KEY: ${{ secrets.TRN_API_KEY }}
-
-      - name: Rebuild the site's peaks.json
-        run: node site/scripts/peaks.mjs
-
-      - name: Redraw the status overview
-        run: node scripts/build-status.mjs --rostermania rostermania/data/rostermania.json
-
-      - name: Commit changed files
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add peak-results.jsonl pro-players-riot-ids.json pro-players-with-peaks.json players-missing-peaks-with-peaks.json site/src/lib/peaks.json .github/assets/status.svg
-          if git diff --cached --quiet; then
-            echo "No peak changes; nothing to commit."
-          else
-            git commit -m "Peak data refresh ($(date -u +%Y-%m-%d))"
-            git push
-          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: peaks
+          path: ${{ runner.temp }}/peaks/peaks.cms
+          retention-days: 1
+          if-no-files-found: error
