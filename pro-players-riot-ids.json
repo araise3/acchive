@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T07:55:09.611Z",
-  "riotIdsUpdatedAt": "2026-12-29T07:54:51.863Z",
+  "generatedAt": "2026-12-29T12:45:31.341Z",
+  "riotIdsUpdatedAt": "2026-12-29T12:45:10.683Z",
   "players": [
     {
       "handle": "13RD",
@@ -6073,6 +6073,10 @@
         {
           "puuid": "3fac8da3-1ca7-5abe-be63-10eb0e985a3b",
           "riotId": "kittenlord713#vamp"
+        },
+        {
+          "puuid": "42bf2ae3-05c8-5208-a0c2-8154816e2a86",
+          "riotId": "star#nva"
         }
       ]
     },
@@ -9452,7 +9456,7 @@
       "accounts": [
         {
           "puuid": "8d421507-3511-5901-aa1e-af38b06bb0ba",
-          "riotId": "ONG Xiesta#0324"
+          "riotId": "GEN Xiesta#00324"
         }
       ]
     },

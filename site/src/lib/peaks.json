@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:55:09.611Z",
+ "generatedAt": "2026-12-29T12:45:31.341Z",
  "accounts": {
   "54536b12-3b06-53a4-8f68-aee0caf00ad1": {
    "tier": 27,
@@ -2605,6 +2605,12 @@
    "rr": 1173,
    "act": "EPISODE 9: ACT II"
   },
+  "42bf2ae3-05c8-5208-a0c2-8154816e2a86": {
+   "tier": 26,
+   "name": "Immortal 3",
+   "rr": 211,
+   "act": "V26: ACT VI"
+  },
   "c7bf2fbd-9342-56c9-a59b-9fe442df7e77": {
    "tier": 27,
    "name": "Radiant",
@@ -4174,8 +4180,8 @@
   "53a21897-2c16-5f57-b6a1-ca5c8166e04b": {
    "tier": 27,
    "name": "Radiant",
-   "rr": 837,
-   "act": "V26: ACT IV"
+   "rr": 860,
+   "act": "V26: ACT VI"
   },
   "075cb43c-e68a-5d34-9a3b-d567dc2ef3bf": {
    "tier": 27,

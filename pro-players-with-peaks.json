@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T07:55:09.611Z",
-  "riotIdsUpdatedAt": "2026-12-29T07:54:51.863Z",
+  "generatedAt": "2026-12-29T12:45:31.341Z",
+  "riotIdsUpdatedAt": "2026-12-29T12:45:10.683Z",
   "players": [
     {
       "handle": "13RD",
@@ -12563,6 +12563,17 @@
             "act": "EPISODE 9: ACT II"
           },
           "peakStatus": "ok"
+        },
+        {
+          "puuid": "42bf2ae3-05c8-5208-a0c2-8154816e2a86",
+          "riotId": "star#nva",
+          "peak": {
+            "tier": 26,
+            "name": "Immortal 3",
+            "rr": 211,
+            "act": "V26: ACT VI"
+          },
+          "peakStatus": "ok"
         }
       ],
       "peak": {
@@ -19566,7 +19577,7 @@
       "accounts": [
         {
           "puuid": "8d421507-3511-5901-aa1e-af38b06bb0ba",
-          "riotId": "ONG Xiesta#0324",
+          "riotId": "GEN Xiesta#00324",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -19582,7 +19593,7 @@
         "rr": 1170,
         "act": "V26: ACT VI"
       },
-      "peakRiotId": "ONG Xiesta#0324",
+      "peakRiotId": "GEN Xiesta#00324",
       "peakPuuid": "8d421507-3511-5901-aa1e-af38b06bb0ba"
     },
     {
@@ -20092,8 +20103,8 @@
           "peak": {
             "tier": 27,
             "name": "Radiant",
-            "rr": 837,
-            "act": "V26: ACT IV"
+            "rr": 860,
+            "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
         }
@@ -20101,8 +20112,8 @@
       "peak": {
         "tier": 27,
         "name": "Radiant",
-        "rr": 837,
-        "act": "V26: ACT IV"
+        "rr": 860,
+        "act": "V26: ACT VI"
       },
       "peakRiotId": "yota#CTYPE",
       "peakPuuid": "53a21897-2c16-5f57-b6a1-ca5c8166e04b"
@@ -20866,6 +20877,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-29T07:55:26.015Z",
-  "resolvedAccounts": 789
+  "resolvedAt": "2026-12-29T12:45:56.280Z",
+  "resolvedAccounts": 791
 }
