@@ -478,7 +478,7 @@
 {"puuid":"494c3fbd-8087-5980-8d75-ba3a890d0233","riotId":"autumn#prada","handle":"autumn","at":"2026-12-26T22:18:11.999Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1191,"act":"EPISODE 7: ACT I"}}
 {"puuid":"a5cecee8-316c-54b0-9a71-fba36554b029","riotId":"DRX BeYN#V S","handle":"beyn","at":"2026-12-26T22:18:14.102Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":986,"act":"EPISODE 8: ACT III"}}
 {"puuid":"5359f395-c7e8-523d-9e93-0d8528c21371","riotId":"Chronicle#1337","handle":"Chronicle","at":"2026-12-26T22:18:15.972Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":950,"act":"EPISODE 5: ACT III"}}
-{"puuid":"75230306-a6e5-5f32-8068-b1b9ec777433","riotId":"hype#8124","handle":"hype","at":"2026-12-12T00:08:53.946Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1045,"act":"EPISODE 7: ACT II"}}
+{"puuid":"75230306-a6e5-5f32-8068-b1b9ec777433","riotId":"hype#8124","handle":"hype","at":"2026-12-29T07:55:26.002Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1045,"act":"EPISODE 7: ACT II"}}
 {"puuid":"38ee87b4-4313-5e70-bc8c-1f5a7d3d161c","riotId":"G2 HYUNMIN#Nanee","handle":"HYUNMIN","at":"2026-12-26T22:18:17.932Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":925,"act":"EPISODE 6: ACT III"}}
 {"puuid":"44bcbccf-80f3-5fa4-bd47-4dee3fa70f7e","riotId":"RRQ Jemkin#1351","handle":"Jemkin","at":"2026-12-26T22:18:19.814Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1171,"act":"EPISODE 7: ACT II"}}
 {"puuid":"53235d9b-8299-5b02-b51e-5b03fa68f5dc","riotId":"SEN JonahP#0004","handle":"jonahp","at":"2026-12-12T00:08:59.941Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1098,"act":"EPISODE 3: ACT II"}}
@@ -783,3 +783,7 @@
 {"puuid":"46dfb6ec-d0f5-52e3-8f54-ff8b0c146d16","riotId":"VdekJeNN#zzz","handle":"VdekJeNN","at":"2026-12-27T14:07:58.466Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":888,"act":"V25: ACT VI"}}
 {"puuid":"baf0f366-788d-5cac-800f-12e092825a69","riotId":"100T vora#tayy","handle":"vora","at":"2026-12-27T19:43:13.902Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1073,"act":"EPISODE 9: ACT III"}}
 {"puuid":"43c9ac3f-1e8f-5a48-89cc-c4a8f4b2280d","riotId":"SEN johnqt#333","handle":"johnqt","at":"2026-12-28T07:23:11.375Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1244,"act":"EPISODE 3: ACT III"}}
+{"puuid":"183a65a9-56cb-563d-9761-95a41a7e8d0b","riotId":"DMS chokeonacaii#KitcH","handle":"Kitsch","at":"2026-12-29T07:55:10.295Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1081,"act":"V26: ACT IV"}}
+{"puuid":"458a6ad9-5a2e-5523-af91-598050036298","riotId":"ZX Mojer#0614","handle":"Mojer","at":"2026-12-29T07:55:17.970Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1151,"act":"V26: ACT IV"}}
+{"puuid":"b517b2de-4b0a-586f-89fe-df86dab2fb83","riotId":"Weegle#blob","handle":"Weegle","at":"2026-12-29T07:55:21.943Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":855,"act":"V25: ACT VI"}}
+{"puuid":"adfcbbfb-1d9e-5e27-b282-b3a9840cae29","riotId":"CELINE#HEDI","handle":"Zexy","at":"2026-12-29T07:55:24.489Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1010,"act":"V26: ACT VI"}}
