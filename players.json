@@ -6352,6 +6352,19 @@
     ]
   },
   {
+    "handle": "Razziss",
+    "team": "Weibo Gaming",
+    "teamCode": "WBG",
+    "region": "China",
+    "baseRegion": "EMEA",
+    "countryCode": "RU",
+    "accounts": [
+      {
+        "puuid": "ca611128-b4d6-59f3-ad43-6e141448b305"
+      }
+    ]
+  },
+  {
     "handle": "Rb",
     "team": "Nongshim RedForce",
     "teamCode": "NS",
@@ -9019,6 +9032,19 @@
     "accounts": [
       {
         "puuid": "075cb43c-e68a-5d34-9a3b-d567dc2ef3bf"
+      }
+    ]
+  },
+  {
+    "handle": "Yoyo",
+    "team": "Weibo Gaming",
+    "teamCode": "WBG",
+    "region": "China",
+    "baseRegion": "China",
+    "countryCode": "TW",
+    "accounts": [
+      {
+        "puuid": "0623372b-c1b2-503e-9ef2-40696bab16ff"
       }
     ]
   },
