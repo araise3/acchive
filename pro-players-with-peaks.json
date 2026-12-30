@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T05:33:17.951Z",
-  "riotIdsUpdatedAt": "2026-12-30T05:32:57.434Z",
+  "generatedAt": "2026-12-30T07:17:27.723Z",
+  "riotIdsUpdatedAt": "2026-12-30T07:17:08.506Z",
   "players": [
     {
       "handle": "13RD",
@@ -5348,7 +5348,7 @@
       "accounts": [
         {
           "puuid": "1c4c7dea-9a1b-5de5-91e9-4698ed33a721",
-          "riotId": "AG f4ngeer#kem",
+          "riotId": "Prncss of  Wales#F4NGE",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -5364,7 +5364,7 @@
         "rr": 996,
         "act": "EPISODE 7: ACT I"
       },
-      "peakRiotId": "AG f4ngeer#kem",
+      "peakRiotId": "Prncss of  Wales#F4NGE",
       "peakPuuid": "1c4c7dea-9a1b-5de5-91e9-4698ed33a721"
     },
     {
@@ -8542,7 +8542,7 @@
       "accounts": [
         {
           "puuid": "ee204c5d-591e-5ba6-82d2-a841f825e26e",
-          "riotId": "街仔头的王#511",
+          "riotId": "TE Kai#567",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -8558,7 +8558,7 @@
         "rr": 870,
         "act": "V26: ACT VI"
       },
-      "peakRiotId": "街仔头的王#511",
+      "peakRiotId": "TE Kai#567",
       "peakPuuid": "ee204c5d-591e-5ba6-82d2-a841f825e26e"
     },
     {
@@ -20957,6 +20957,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-30T05:33:30.083Z",
-  "resolvedAccounts": 796
+  "resolvedAt": "2026-12-30T07:17:43.258Z",
+  "resolvedAccounts": 798
 }
