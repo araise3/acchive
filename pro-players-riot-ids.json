@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T04:36:49.606Z",
-  "riotIdsUpdatedAt": "2026-12-30T04:36:30.615Z",
+  "generatedAt": "2026-12-30T05:33:17.951Z",
+  "riotIdsUpdatedAt": "2026-12-30T05:32:57.434Z",
   "players": [
     {
       "handle": "13RD",
@@ -2816,11 +2816,11 @@
         },
         {
           "puuid": "f7525640-1fed-5335-8997-9eaffca5bbaf",
-          "riotId": null
+          "riotId": "senjougahara#0911"
         },
         {
           "puuid": "53120f76-23ea-5c8e-834b-a465caad8d36",
-          "riotId": null
+          "riotId": "chandelure#0911"
         }
       ]
     },
