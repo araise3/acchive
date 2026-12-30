@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T20:52:32.524Z",
-  "riotIdsUpdatedAt": "2026-12-29T20:52:11.676Z",
+  "generatedAt": "2026-12-30T04:36:49.606Z",
+  "riotIdsUpdatedAt": "2026-12-30T04:36:30.615Z",
   "players": [
     {
       "handle": "13RD",
@@ -1916,7 +1916,7 @@
       "accounts": [
         {
           "puuid": "2073a9da-10f9-570c-b677-7f2e6aac72b2",
-          "riotId": "LOUD Darker#NIU"
+          "riotId": "KRÜ Darker#NIU"
         }
       ]
     },
@@ -2813,6 +2813,14 @@
         {
           "puuid": "3127905e-a0e4-52c7-a8f1-09a12f66037c",
           "riotId": "florescent444#angel"
+        },
+        {
+          "puuid": "f7525640-1fed-5335-8997-9eaffca5bbaf",
+          "riotId": null
+        },
+        {
+          "puuid": "53120f76-23ea-5c8e-834b-a465caad8d36",
+          "riotId": null
         }
       ]
     },
@@ -6849,6 +6857,20 @@
       ]
     },
     {
+      "handle": "Razziss",
+      "team": "Weibo Gaming",
+      "teamCode": "WBG",
+      "region": "China",
+      "baseRegion": "EMEA",
+      "countryCode": "RU",
+      "accounts": [
+        {
+          "puuid": "ca611128-b4d6-59f3-ad43-6e141448b305",
+          "riotId": "WBG Razziss#starr"
+        }
+      ]
+    },
+    {
       "handle": "Rb",
       "team": "Nongshim RedForce",
       "teamCode": "NS",
@@ -9723,6 +9745,20 @@
         {
           "puuid": "075cb43c-e68a-5d34-9a3b-d567dc2ef3bf",
           "riotId": "겨울 YoungX#너무추워요"
+        }
+      ]
+    },
+    {
+      "handle": "Yoyo",
+      "team": "Weibo Gaming",
+      "teamCode": "WBG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "TW",
+      "accounts": [
+        {
+          "puuid": "0623372b-c1b2-503e-9ef2-40696bab16ff",
+          "riotId": "青井苇人#Yoyo"
         }
       ]
     },

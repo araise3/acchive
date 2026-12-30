@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T20:52:32.524Z",
-  "riotIdsUpdatedAt": "2026-12-29T20:52:11.676Z",
+  "generatedAt": "2026-12-30T04:36:49.606Z",
+  "riotIdsUpdatedAt": "2026-12-30T04:36:30.615Z",
   "players": [
     {
       "handle": "13RD",
@@ -3956,7 +3956,7 @@
       "accounts": [
         {
           "puuid": "2073a9da-10f9-570c-b677-7f2e6aac72b2",
-          "riotId": "LOUD Darker#NIU",
+          "riotId": "KRÜ Darker#NIU",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -3972,7 +3972,7 @@
         "rr": 977,
         "act": "EPISODE 7: ACT III"
       },
-      "peakRiotId": "LOUD Darker#NIU",
+      "peakRiotId": "KRÜ Darker#NIU",
       "peakPuuid": "2073a9da-10f9-570c-b677-7f2e6aac72b2"
     },
     {
@@ -5820,6 +5820,18 @@
             "act": "EPISODE 5: ACT III"
           },
           "peakStatus": "ok"
+        },
+        {
+          "puuid": "f7525640-1fed-5335-8997-9eaffca5bbaf",
+          "riotId": null,
+          "peak": null,
+          "peakStatus": "unresolved"
+        },
+        {
+          "puuid": "53120f76-23ea-5c8e-834b-a465caad8d36",
+          "riotId": null,
+          "peak": null,
+          "peakStatus": "unresolved"
         }
       ],
       "peak": {
@@ -14185,6 +14197,35 @@
       "peakPuuid": "bebf7b4f-cdc5-52b7-986f-bcf957abb7a7"
     },
     {
+      "handle": "Razziss",
+      "team": "Weibo Gaming",
+      "teamCode": "WBG",
+      "region": "China",
+      "baseRegion": "EMEA",
+      "countryCode": "RU",
+      "accounts": [
+        {
+          "puuid": "ca611128-b4d6-59f3-ad43-6e141448b305",
+          "riotId": "WBG Razziss#starr",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1027,
+            "act": "EPISODE 9: ACT I"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 1027,
+        "act": "EPISODE 9: ACT I"
+      },
+      "peakRiotId": "WBG Razziss#starr",
+      "peakPuuid": "ca611128-b4d6-59f3-ad43-6e141448b305"
+    },
+    {
       "handle": "Rb",
       "team": "Nongshim RedForce",
       "teamCode": "NS",
@@ -20148,6 +20189,35 @@
       "peakPuuid": "075cb43c-e68a-5d34-9a3b-d567dc2ef3bf"
     },
     {
+      "handle": "Yoyo",
+      "team": "Weibo Gaming",
+      "teamCode": "WBG",
+      "region": "China",
+      "baseRegion": "China",
+      "countryCode": "TW",
+      "accounts": [
+        {
+          "puuid": "0623372b-c1b2-503e-9ef2-40696bab16ff",
+          "riotId": "青井苇人#Yoyo",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 883,
+            "act": "EPISODE 9: ACT II"
+          },
+          "peakStatus": "ok"
+        }
+      ],
+      "peak": {
+        "tier": 27,
+        "name": "Radiant",
+        "rr": 883,
+        "act": "EPISODE 9: ACT II"
+      },
+      "peakRiotId": "青井苇人#Yoyo",
+      "peakPuuid": "0623372b-c1b2-503e-9ef2-40696bab16ff"
+    },
+    {
       "handle": "Yue1uo",
       "team": null,
       "teamCode": null,
@@ -20877,6 +20947,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-29T12:45:56.280Z",
-  "resolvedAccounts": 791
+  "resolvedAt": "2026-12-30T04:37:02.627Z",
+  "resolvedAccounts": 794
 }
