@@ -797,4 +797,5 @@
 {"puuid":"1c4c7dea-9a1b-5de5-91e9-4698ed33a721","riotId":"Prncss of  Wales#F4NGE","handle":"f4ngeer","at":"2026-12-30T07:17:28.959Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":996,"act":"EPISODE 7: ACT I"}}
 {"puuid":"ee204c5d-591e-5ba6-82d2-a841f825e26e","riotId":"TE Kai#567","handle":"Kai","at":"2026-12-30T07:17:30.922Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":870,"act":"V26: ACT VI"}}
 {"puuid":"c4d5243c-e5c7-5b0b-80bd-b56268189df8","riotId":"Beggsterr#NJLTC","handle":"eggsterr","at":"2026-12-31T03:55:45.245Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":628,"act":"V26: ACT IV"}}
-{"puuid":"e8cddaf0-2328-5c06-bd22-1abddd4587dc","riotId":"100 thief guy#1113","handle":"vora","at":"2026-12-31T03:55:55.017Z","status":"private","peak":null,"why":"no peak-rating segment; website source: private (HTTP 451, CollectorResultStatus::Private)"}
+{"puuid":"e8cddaf0-2328-5c06-bd22-1abddd4587dc","riotId":"100 thief guy#1113","handle":"vora","at":"2026-12-31T07:10:27.985Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":446,"act":"V26: ACT IV"}}
+{"puuid":"980525eb-5f8b-55d2-ae50-ccfd87a7dc1c","riotId":"gin#1712","handle":"gin","at":"2026-12-31T07:10:21.020Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1153,"act":"EPISODE 8: ACT III"}}

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T03:55:44.641Z",
-  "riotIdsUpdatedAt": "2026-12-31T03:55:27.843Z",
+  "generatedAt": "2026-12-31T07:10:19.949Z",
+  "riotIdsUpdatedAt": "2026-12-31T07:10:02.024Z",
   "players": [
     {
       "handle": "13RD",
@@ -6309,7 +6309,7 @@
       "accounts": [
         {
           "puuid": "980525eb-5f8b-55d2-ae50-ccfd87a7dc1c",
-          "riotId": "gin#0523",
+          "riotId": "gin#1712",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -6325,7 +6325,7 @@
         "rr": 1153,
         "act": "EPISODE 8: ACT III"
       },
-      "peakRiotId": "gin#0523",
+      "peakRiotId": "gin#1712",
       "peakPuuid": "980525eb-5f8b-55d2-ae50-ccfd87a7dc1c"
     },
     {
@@ -18803,9 +18803,13 @@
         {
           "puuid": "e8cddaf0-2328-5c06-bd22-1abddd4587dc",
           "riotId": "100 thief guy#1113",
-          "peak": null,
-          "peakStatus": "private",
-          "peakWhy": "no peak-rating segment; website source: private (HTTP 451, CollectorResultStatus::Private)"
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 446,
+            "act": "V26: ACT IV"
+          },
+          "peakStatus": "ok"
         }
       ],
       "peak": {
@@ -20968,6 +20972,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-31T03:55:55.832Z",
-  "resolvedAccounts": 800
+  "resolvedAt": "2026-12-31T07:10:27.997Z",
+  "resolvedAccounts": 801
 }
