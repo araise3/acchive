@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T20:24:36.749Z",
-  "riotIdsUpdatedAt": "2026-12-30T20:24:01.123Z",
+  "generatedAt": "2026-12-31T03:55:44.641Z",
+  "riotIdsUpdatedAt": "2026-12-31T03:55:27.843Z",
   "players": [
     {
       "handle": "13RD",
@@ -2379,6 +2379,10 @@
         {
           "puuid": "baf09be5-92bd-5ad0-9985-66d635e65f1a",
           "riotId": "ENVY Eggsterr#NJLTC"
+        },
+        {
+          "puuid": "c4d5243c-e5c7-5b0b-80bd-b56268189df8",
+          "riotId": "Beggsterr#NJLTC"
         }
       ]
     },
@@ -3930,7 +3934,7 @@
       "accounts": [
         {
           "puuid": "43c9ac3f-1e8f-5a48-89cc-c4a8f4b2280d",
-          "riotId": "SEN johnqt#333"
+          "riotId": "SEN johnqt#21MA"
         }
       ]
     },
@@ -9072,7 +9076,7 @@
         },
         {
           "puuid": "e8cddaf0-2328-5c06-bd22-1abddd4587dc",
-          "riotId": "kadeem alford 1#1111"
+          "riotId": "100 thief guy#1113"
         }
       ]
     },
