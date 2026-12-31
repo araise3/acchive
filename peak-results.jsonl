@@ -489,8 +489,8 @@
 {"puuid":"b561b932-303b-546c-b2bb-bb71f945bcfe","riotId":"C9 Kimi#ANT","handle":"sikkaN","at":"2026-12-12T00:09:13.852Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":562,"act":"V25: ACT III"}}
 {"puuid":"7e08810a-210c-521e-a39c-3d05b5152d0f","riotId":"snowman483920428#sf9w8","handle":"sScary","at":"2026-12-12T00:09:15.782Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":791,"act":"EPISODE 2: ACT I"}}
 {"puuid":"41457026-d60b-5f8f-9a96-d0d39782cdd2","riotId":"Secret Sylvan#1004","handle":"sylvan","at":"2026-12-26T22:18:28.074Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1019,"act":"EPISODE 9: ACT II"}}
-{"puuid":"980e8089-534b-578d-839e-06065067ebe1","riotId":"Vigil#Pray","handle":"Kushy","at":"2026-12-16T16:20:34.173Z","status":"private","peak":null,"why":"no peak-rating segment; website source: private (HTTP 451, CollectorResultStatus::Private)"}
-{"puuid":"071bf090-cbc0-5496-850b-1b5ae7a79f25","riotId":"Leo#janne","handle":"leo","at":"2026-12-13T01:08:17.771Z","status":"private","peak":null,"why":"no peak-rating segment; website source: privacy=premier"}
+{"puuid":"980e8089-534b-578d-839e-06065067ebe1","riotId":"Vigil#Pray","handle":"Kushy","at":"2026-12-31T20:41:36.983Z","status":"ok","peak":null,"why":"no peak-rating segment"}
+{"puuid":"071bf090-cbc0-5496-850b-1b5ae7a79f25","riotId":"Leo#janne","handle":"leo","at":"2026-12-31T20:41:45.040Z","status":"notFound","peak":null}
 {"puuid":"9793a4e2-c3ab-5479-a4a3-6f323bde3671","riotId":"supamen#612","handle":"supamen","at":"2026-12-18T06:14:24.715Z","status":"notFound","peak":null}
 {"puuid":"e8cddaf0-2328-5c06-bd22-1abddd4587dc","riotId":"kadeem alford 1#1111","handle":"vora","at":"2026-12-31T03:56:08.600Z","status":"notFound","peak":null}
 {"puuid":"ac166e98-39ef-5033-bda4-81a4781e2d95","riotId":"cuba#1200","handle":"AAK","at":"2026-12-27T01:59:15.716Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":866,"act":"EPISODE 7: ACT III"}}

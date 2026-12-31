@@ -275,8 +275,8 @@
           "puuid": "980e8089-534b-578d-839e-06065067ebe1",
           "riotId": "Vigil#Pray",
           "peak": null,
-          "peakStatus": "private",
-          "peakWhy": "no peak-rating segment; website source: private (HTTP 451, CollectorResultStatus::Private)"
+          "peakStatus": "ok",
+          "peakWhy": "no peak-rating segment"
         }
       ],
       "peak": null,
@@ -295,8 +295,7 @@
           "puuid": "071bf090-cbc0-5496-850b-1b5ae7a79f25",
           "riotId": "Leo#janne",
           "peak": null,
-          "peakStatus": "private",
-          "peakWhy": "no peak-rating segment; website source: privacy=premier"
+          "peakStatus": "notFound"
         }
       ],
       "peak": null,
@@ -893,6 +892,6 @@
       "peakPuuid": "075cb43c-e68a-5d34-9a3b-d567dc2ef3bf"
     }
   ],
-  "resolvedAt": "2026-12-31T03:56:08.607Z",
+  "resolvedAt": "2026-12-31T20:41:45.126Z",
   "resolvedAccounts": 802
 }

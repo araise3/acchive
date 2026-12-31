@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T17:48:44.753Z",
-  "riotIdsUpdatedAt": "2026-12-31T17:48:27.503Z",
+  "generatedAt": "2026-12-31T20:41:30.137Z",
+  "riotIdsUpdatedAt": "2026-12-31T20:41:14.112Z",
   "players": [
     {
       "handle": "13RD",
@@ -9726,8 +9726,8 @@
           "puuid": "980e8089-534b-578d-839e-06065067ebe1",
           "riotId": "Vigil#Pray",
           "peak": null,
-          "peakStatus": "private",
-          "peakWhy": "no peak-rating segment; website source: private (HTTP 451, CollectorResultStatus::Private)"
+          "peakStatus": "ok",
+          "peakWhy": "no peak-rating segment"
         }
       ],
       "peak": null,
@@ -9978,8 +9978,7 @@
           "puuid": "071bf090-cbc0-5496-850b-1b5ae7a79f25",
           "riotId": "Leo#janne",
           "peak": null,
-          "peakStatus": "private",
-          "peakWhy": "no peak-rating segment; website source: privacy=premier"
+          "peakStatus": "notFound"
         }
       ],
       "peak": null,
@@ -20983,6 +20982,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-31T17:48:52.911Z",
+  "resolvedAt": "2026-12-31T20:41:45.056Z",
   "resolvedAccounts": 802
 }
