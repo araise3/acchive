@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T13:30:38.267Z",
-  "riotIdsUpdatedAt": "2026-12-31T07:10:02.024Z",
+  "generatedAt": "2026-12-31T17:48:44.753Z",
+  "riotIdsUpdatedAt": "2026-12-31T17:48:27.503Z",
   "players": [
     {
       "handle": "13RD",
@@ -3237,6 +3237,17 @@
             "name": "Radiant",
             "rr": 1235,
             "act": "V26: ACT V"
+          },
+          "peakStatus": "ok"
+        },
+        {
+          "puuid": "572f529b-b42d-553c-add0-8f2efe1e747e",
+          "riotId": "Amor Fatii#1010",
+          "peak": {
+            "tier": 27,
+            "name": "Radiant",
+            "rr": 1010,
+            "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
         }
@@ -20972,6 +20983,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-31T07:10:27.997Z",
-  "resolvedAccounts": 801
+  "resolvedAt": "2026-12-31T17:48:52.911Z",
+  "resolvedAccounts": 802
 }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T13:30:38.267Z",
-  "riotIdsUpdatedAt": "2026-12-31T07:10:02.024Z",
+  "generatedAt": "2026-12-31T17:48:44.753Z",
+  "riotIdsUpdatedAt": "2026-12-31T17:48:27.503Z",
   "players": [
     {
       "handle": "13RD",
@@ -1567,6 +1567,10 @@
         {
           "puuid": "3ffabd3e-e63c-5ec2-a6ab-2faa00038669",
           "riotId": "BBL ComeBack1#Aegon"
+        },
+        {
+          "puuid": "572f529b-b42d-553c-add0-8f2efe1e747e",
+          "riotId": "Amor Fatii#1010"
         }
       ]
     },
