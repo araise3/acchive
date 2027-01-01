@@ -491,7 +491,7 @@
 {"puuid":"41457026-d60b-5f8f-9a96-d0d39782cdd2","riotId":"Secret Sylvan#1004","handle":"sylvan","at":"2026-12-26T22:18:28.074Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1019,"act":"EPISODE 9: ACT II"}}
 {"puuid":"980e8089-534b-578d-839e-06065067ebe1","riotId":"Vigil#Pray","handle":"Kushy","at":"2026-12-31T20:41:36.983Z","status":"ok","peak":null,"why":"no peak-rating segment"}
 {"puuid":"071bf090-cbc0-5496-850b-1b5ae7a79f25","riotId":"Leo#janne","handle":"leo","at":"2026-12-31T20:41:45.040Z","status":"notFound","peak":null}
-{"puuid":"9793a4e2-c3ab-5479-a4a3-6f323bde3671","riotId":"supamen#612","handle":"supamen","at":"2026-12-18T06:14:24.715Z","status":"notFound","peak":null}
+{"puuid":"9793a4e2-c3ab-5479-a4a3-6f323bde3671","riotId":"supamen#612","handle":"supamen","at":"2027-01-01T07:49:57.654Z","status":"notFound","peak":null}
 {"puuid":"e8cddaf0-2328-5c06-bd22-1abddd4587dc","riotId":"kadeem alford 1#1111","handle":"vora","at":"2026-12-31T03:56:08.600Z","status":"notFound","peak":null}
 {"puuid":"ac166e98-39ef-5033-bda4-81a4781e2d95","riotId":"cuba#1200","handle":"AAK","at":"2026-12-27T01:59:15.716Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":866,"act":"EPISODE 7: ACT III"}}
 {"puuid":"22d23163-21f8-5999-afb4-8b82523f3368","riotId":"NOVA гопник#人中龙凤","handle":"cb","at":"2026-12-27T01:59:17.833Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1040,"act":"EPISODE 9: ACT I"}}
@@ -734,12 +734,12 @@
 {"puuid":"644bd383-520b-517b-8d36-83366792c7f9","riotId":"TL redpanda#kchow","handle":"Kachoww","at":"2026-12-30T20:24:45.920Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1057,"act":"V26: ACT IV"}}
 {"puuid":"60645f1a-5c7c-5efe-aff0-f437faeebbe9","riotId":"Liquid Kicks#BONK","handle":"kicks","at":"2026-12-31T03:55:55.821Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1137,"act":"EPISODE 7: ACT I"}}
 {"puuid":"309605f5-d47c-5514-82f8-bdf0a0aa1aab","riotId":"FF bahalas#zin","handle":"baha","at":"2026-12-31T17:48:52.898Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":919,"act":"V26: ACT IV"}}
-{"puuid":"9c7c4e0f-7144-5acc-8573-2e8b455fe2ea","riotId":"TH chloric#Captn","handle":"chloric","at":"2026-12-17T23:00:05.460Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1068,"act":"EPISODE 7: ACT II"}}
-{"puuid":"77f08768-b9dd-5c88-99d7-e36a60af0fcb","riotId":"dedink#SEYA7","handle":"deadink","at":"2026-12-17T23:00:07.437Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1047,"act":"EPISODE 3: ACT II"}}
-{"puuid":"fa9c52b9-ebe6-5ea8-93c0-efbdee85c6b7","riotId":"TH hiro#luna","handle":"hiro","at":"2026-12-17T23:00:09.301Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1148,"act":"EPISODE 7: ACT I"}}
-{"puuid":"ef505d70-cd68-5dd5-9adb-6aa6068397ad","riotId":"TH Jamelinho#FDB","handle":"Jamelinho213","at":"2026-12-17T23:00:11.155Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1225,"act":"V26: ACT IV"}}
-{"puuid":"f294f75b-3ae8-50f1-ab19-f65e49fc0aad","riotId":"XoNs#pume","handle":"XoNs","at":"2026-12-17T23:00:25.095Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1177,"act":"V26: ACT V"}}
-{"puuid":"9793a4e2-c3ab-5479-a4a3-6f323bde3671","riotId":"世界の破壊者#333","handle":"supamen","at":"2026-12-18T06:14:08.198Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":955,"act":"EPISODE 9: ACT III"}}
+{"puuid":"9c7c4e0f-7144-5acc-8573-2e8b455fe2ea","riotId":"TH chloric#Captn","handle":"chloric","at":"2027-01-01T07:49:24.890Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1068,"act":"EPISODE 7: ACT II"}}
+{"puuid":"77f08768-b9dd-5c88-99d7-e36a60af0fcb","riotId":"dedink#SEYA7","handle":"deadink","at":"2027-01-01T07:49:29.943Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1047,"act":"EPISODE 3: ACT II"}}
+{"puuid":"fa9c52b9-ebe6-5ea8-93c0-efbdee85c6b7","riotId":"TH hiro#luna","handle":"hiro","at":"2027-01-01T07:49:34.440Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1148,"act":"EPISODE 7: ACT I"}}
+{"puuid":"ef505d70-cd68-5dd5-9adb-6aa6068397ad","riotId":"TH Jamelinho#FDB","handle":"Jamelinho213","at":"2027-01-01T07:49:39.734Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1225,"act":"V26: ACT IV"}}
+{"puuid":"f294f75b-3ae8-50f1-ab19-f65e49fc0aad","riotId":"XoNs#pume","handle":"XoNs","at":"2027-01-01T07:49:44.326Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1177,"act":"V26: ACT V"}}
+{"puuid":"9793a4e2-c3ab-5479-a4a3-6f323bde3671","riotId":"世界の破壊者#333","handle":"supamen","at":"2027-01-01T07:49:49.038Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":955,"act":"EPISODE 9: ACT III"}}
 {"puuid":"3d4bebfa-82ec-57f3-90f3-97fdd699b42e","riotId":"sentryY#Moa","handle":"Sabortzz","at":"2026-12-18T13:36:46.434Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":693,"act":"V25: ACT I"}}
 {"puuid":"8de333ab-fb7f-52f1-b90d-484139743198","riotId":"god emperor doom#neqa","handle":"neqa","at":"2026-12-18T22:51:10.042Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1078,"act":"V26: ACT IV"}}
 {"puuid":"cfd60b33-b0eb-5a78-a091-ba47b98c2eed","riotId":"twitch zanks#16yr","handle":"Zanks","at":"2026-12-19T12:57:16.376Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1030,"act":"V26: ACT V"}}
@@ -800,3 +800,5 @@
 {"puuid":"e8cddaf0-2328-5c06-bd22-1abddd4587dc","riotId":"100 thief guy#1113","handle":"vora","at":"2026-12-31T07:10:27.985Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":446,"act":"V26: ACT IV"}}
 {"puuid":"980525eb-5f8b-55d2-ae50-ccfd87a7dc1c","riotId":"gin#1712","handle":"gin","at":"2026-12-31T07:10:21.020Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1153,"act":"EPISODE 8: ACT III"}}
 {"puuid":"572f529b-b42d-553c-add0-8f2efe1e747e","riotId":"Amor Fatii#1010","handle":"ComeBack","at":"2026-12-31T17:48:45.277Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1010,"act":"V26: ACT VI"}}
+{"puuid":"98bf5c00-f8aa-5e11-83c1-aab14929c08d","riotId":"CR CLZ#qhi","handle":"CLZ","at":"2027-01-01T07:49:12.047Z","status":"ok","peak":{"tier":27,"name":"Radiant","rr":1117,"act":"EPISODE 4: ACT II"}}
+{"puuid":"ec7185b3-1e4b-5c61-ad68-139a0445e757","riotId":"God Emperor Goon#Faker","handle":"OXY","at":"2027-01-01T07:49:20.176Z","status":"notFound","peak":null}

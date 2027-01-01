@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T20:41:30.137Z",
-  "riotIdsUpdatedAt": "2026-12-31T20:41:14.112Z",
+  "generatedAt": "2027-01-01T07:49:06.710Z",
+  "riotIdsUpdatedAt": "2027-01-01T07:48:50.692Z",
   "players": [
     {
       "handle": "13RD",
@@ -3144,7 +3144,7 @@
       "accounts": [
         {
           "puuid": "98bf5c00-f8aa-5e11-83c1-aab14929c08d",
-          "riotId": "qhi#clz",
+          "riotId": "CR CLZ#qhi",
           "peak": {
             "tier": 27,
             "name": "Radiant",
@@ -3160,7 +3160,7 @@
         "rr": 1117,
         "act": "EPISODE 4: ACT II"
       },
-      "peakRiotId": "qhi#clz",
+      "peakRiotId": "CR CLZ#qhi",
       "peakPuuid": "98bf5c00-f8aa-5e11-83c1-aab14929c08d"
     },
     {
@@ -13131,24 +13131,14 @@
       "accounts": [
         {
           "puuid": "ec7185b3-1e4b-5c61-ad68-139a0445e757",
-          "riotId": "ABG Lover#Faker",
-          "peak": {
-            "tier": 27,
-            "name": "Radiant",
-            "rr": 1294,
-            "act": "EPISODE 7: ACT III"
-          },
-          "peakStatus": "ok"
+          "riotId": "God Emperor Goon#Faker",
+          "peak": null,
+          "peakStatus": "notFound"
         }
       ],
-      "peak": {
-        "tier": 27,
-        "name": "Radiant",
-        "rr": 1294,
-        "act": "EPISODE 7: ACT III"
-      },
-      "peakRiotId": "ABG Lover#Faker",
-      "peakPuuid": "ec7185b3-1e4b-5c61-ad68-139a0445e757"
+      "peak": null,
+      "peakRiotId": null,
+      "peakPuuid": null
     },
     {
       "handle": "p0ppin",
@@ -20982,6 +20972,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-31T20:41:45.056Z",
-  "resolvedAccounts": 802
+  "resolvedAt": "2027-01-01T07:49:49.049Z",
+  "resolvedAccounts": 804
 }
