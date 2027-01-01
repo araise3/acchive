@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T20:48:50.092Z",
-  "riotIdsUpdatedAt": "2027-01-01T20:48:33.814Z",
+  "generatedAt": "2027-01-01T21:43:24.985Z",
+  "riotIdsUpdatedAt": "2027-01-01T21:43:09.777Z",
   "players": [
     {
       "handle": "13RD",
@@ -603,9 +603,9 @@
         },
         {
           "puuid": "75e9db09-150a-523b-bdd3-f2c8b5c17806",
-          "riotId": null,
+          "riotId": "maru#beni",
           "peak": null,
-          "peakStatus": "unresolved"
+          "peakStatus": "notFound"
         }
       ],
       "peak": {
@@ -2386,24 +2386,14 @@
       "accounts": [
         {
           "puuid": "4de763f3-13ae-577c-80ea-8e592b6751a0",
-          "riotId": "csak egy pancser#bravo",
-          "peak": {
-            "tier": 27,
-            "name": "Radiant",
-            "rr": 940,
-            "act": "V25: ACT IV"
-          },
-          "peakStatus": "ok"
+          "riotId": "bravo#shini",
+          "peak": null,
+          "peakStatus": "notFound"
         }
       ],
-      "peak": {
-        "tier": 27,
-        "name": "Radiant",
-        "rr": 940,
-        "act": "V25: ACT IV"
-      },
-      "peakRiotId": "csak egy pancser#bravo",
-      "peakPuuid": "4de763f3-13ae-577c-80ea-8e592b6751a0"
+      "peak": null,
+      "peakRiotId": null,
+      "peakPuuid": null
     },
     {
       "handle": "brawk",
@@ -20958,6 +20948,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2027-01-01T20:49:06.578Z",
-  "resolvedAccounts": 806
+  "resolvedAt": "2027-01-01T21:43:41.590Z",
+  "resolvedAccounts": 808
 }
