@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T13:58:50.230Z",
+ "generatedAt": "2027-01-01T20:48:50.092Z",
  "accounts": {
   "54536b12-3b06-53a4-8f68-aee0caf00ad1": {
    "tier": 27,
@@ -300,12 +300,6 @@
    "name": "Radiant",
    "rr": 1033,
    "act": "EPISODE 6: ACT III"
-  },
-  "b2e1dd05-9c92-5027-9f61-fc1a5c324eb3": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 1158,
-   "act": "EPISODE 7: ACT I"
   },
   "088d6d26-e52e-5649-b462-42ca736d5cf3": {
    "tier": 27,
@@ -3522,12 +3516,6 @@
    "name": "Radiant",
    "rr": 910,
    "act": "EPISODE 7: ACT III"
-  },
-  "6261993a-3a82-5ded-a1da-e377065431c2": {
-   "tier": 27,
-   "name": "Radiant",
-   "rr": 1156,
-   "act": "EPISODE 6: ACT III"
   },
   "4c7a6312-8720-57ff-8637-b2871563224c": {
    "tier": 27,

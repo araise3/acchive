@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T13:58:50.230Z",
-  "riotIdsUpdatedAt": "2027-01-01T07:48:50.692Z",
+  "generatedAt": "2027-01-01T20:48:50.092Z",
+  "riotIdsUpdatedAt": "2027-01-01T20:48:33.814Z",
   "players": [
     {
       "handle": "13RD",
@@ -293,6 +293,10 @@
         {
           "puuid": "b64be6a4-2c10-56c2-943f-8eddb57f8702",
           "riotId": "alym#0706"
+        },
+        {
+          "puuid": "75e9db09-150a-523b-bdd3-f2c8b5c17806",
+          "riotId": null
         }
       ]
     },
@@ -712,7 +716,7 @@
       "accounts": [
         {
           "puuid": "b2e1dd05-9c92-5027-9f61-fc1a5c324eb3",
-          "riotId": "G2 BABYBAY#SMEAG"
+          "riotId": "WBG BABYBAY#SMEAG"
         }
       ]
     },
@@ -8152,7 +8156,7 @@
       "accounts": [
         {
           "puuid": "6261993a-3a82-5ded-a1da-e377065431c2",
-          "riotId": "STAY HUMBLE#4747"
+          "riotId": "MDR RECON#4747"
         }
       ]
     },
