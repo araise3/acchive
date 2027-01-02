@@ -3,9 +3,9 @@
 // listed accounts have a peak rank yet. One square per player or account, green when it's
 // covered, grey when it's still missing.
 //
-//   node scripts/build-status.mjs [--rostermania <file>]
+//   node scripts/build-status.mjs [--rosters <file>]
 //
-// Rosters come from Rostermania's data file (default ../rostermania/data/rostermania.json), read the
+// Rosters come from the roster log (default data/rosters.json, see docs/roster-moves.md), read the
 // same way scripts/roster-changes.mjs reads it; without one the roster panel is left out. Peaks come
 // from site/src/lib/peaks.json. Tier 1 and 2 players come from data/vct-players.json
 // (scripts/build-vct-players.mjs); a player counts as listed when a pro's Liquipedia page
@@ -15,7 +15,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { fold, PARTNER_TEAMS } from './lib.mjs';
 
 const args = process.argv.slice(2);
-const rmPath = args.includes('--rostermania') ? args[args.indexOf('--rostermania') + 1] : new URL('../../rostermania/data/rostermania.json', import.meta.url);
+const rmPath = args.includes('--rosters') ? args[args.indexOf('--rosters') + 1] : new URL('../data/rosters.json', import.meta.url);
 const players = JSON.parse(readFileSync(new URL('../players.json', import.meta.url), 'utf8'));
 const peaks = JSON.parse(readFileSync(new URL('../site/src/lib/peaks.json', import.meta.url), 'utf8')).accounts;
 const links = JSON.parse(readFileSync(new URL('../site/src/lib/player-links.json', import.meta.url), 'utf8'));
@@ -118,9 +118,9 @@ function row(ty, groups, cell, gap) {
   }
 }
 
-// ---- Partner rosters, from Rostermania ----
+// ---- Partner rosters, from the roster log ----
 // A player is on a team while their newest entry there is not a leave (rumours count, as on the
-// list); they are covered when a listed pro has their handle. Rostermania logs moves, so a team
+// list); they are covered when a listed pro has their handle. The log records moves, so a team
 // whose lineup it never logged also counts the listed pros on that team.
 const listed = new Set(players.map(p => fold(p.handle)));
 if (existsSync(rmPath)) {
@@ -170,7 +170,7 @@ if (existsSync(rmPath)) {
     y += rowH + 16;
   }
   y += 8;
-} else console.warn(`No Rostermania data at ${rmPath}: leaving out the roster panel.`);
+} else console.warn(`No roster log at ${rmPath}: leaving out the roster panel.`);
 
 // ---- Tier 1 and tier 2 players since 2023, from Liquipedia ----
 if (existsSync(vctFile)) {

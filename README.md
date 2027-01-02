@@ -35,7 +35,7 @@ on the real account. acchive keeps the accounts that actually belong to each pro
 account identifier that never changes, even when the player renames.
 
 - **Every account**, not just the main: alts are listed in order, main first.
-- **Team, region and country** for each pro, with VCT partner teams marked, kept current every week from Rostermania and Liquipedia.
+- **Team, region and country** for each pro, with VCT partner teams marked, kept current every week from the roster log and Liquipedia.
 - **Peak rank** for every account from tracker.gg, checked again every two weeks.
 - **Dated releases** in JSON and CSV, with a change list for each.
 - **Checked on every change**: a CI check validates and formats the list, so the files stay clean.
@@ -150,10 +150,11 @@ known. It reads the Tracker Network API key from the `TRN_API_KEY` secret.
 Every Monday the **Rosters** workflow brings each pro's team up to date and opens one pull request,
 "Roster changes", with every move and its source. A person looks it over and merges it.
 
-- [Rostermania](https://vctrostermania.com) decides for every team it tracks (the partner teams and
-  more), rumours included, as the list does.
+- The roster log, `data/rosters.json`, decides for every team it tracks (the partner teams and
+  more), rumours included, as the list does. It is kept by hand, each move with its source:
+  [docs/roster-moves.md](docs/roster-moves.md).
 - [Liquipedia](https://liquipedia.net/valorant/)'s transfers fill in everyone else, and never put a
-  pro on, or take one off, a team Rostermania tracks. Its data is under
+  pro on, or take one off, a team the log tracks. Its data is under
   [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 - Pros on a partner roster who aren't on the list yet are named in the pull request, so their
   accounts can be added.
@@ -161,15 +162,15 @@ Every Monday the **Rosters** workflow brings each pro's team up to date and open
   `LIQUIPEDIA_PAGES` in `scripts/lib.mjs` pins the right page. The site's name links use the same
   pins (`scripts/build-player-links.mjs`).
 
-The workflow reads Rostermania's private repository with the `ROSTERMANIA_TOKEN` secret.
-
 ## Repository
 
 ```
 players.json        the list, the single source of truth
-data/               tier 1 and 2 players since 2023, for the status overview
+data/               the roster log, and tier 1 and 2 players since 2023 for the status overview
 scripts/            check, format and build the release files, resolve Riot IDs and peaks, compare rosters,
-                    build player links and the status overview (Node 20+, no dependencies)
+                    build player links and the status overview (Node 20+, no dependencies);
+                    roster-moves/ maintains the roster log
+docs/               how roster moves are logged
 tests/              tests for the scripts
 site/               the acchive site and its Worker
 .github/            issue forms, the status overview, and the Check, Release, Riot IDs, Rosters and Peaks workflows

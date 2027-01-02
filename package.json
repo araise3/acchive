@@ -8,6 +8,7 @@
     "check": "node scripts/check.mjs",
     "fix": "node scripts/check.mjs --fix",
     "build": "node scripts/build.mjs",
+    "rosters": "node scripts/roster-moves/update.mjs",
     "test": "node --test \"tests/*.test.mjs\""
   }
 }

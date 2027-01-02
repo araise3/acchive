@@ -1,12 +1,12 @@
-// Brings every listed pro's team up to date from Rostermania and Liquipedia, and proposes the
+// Brings every listed pro's team up to date from the roster log and Liquipedia, and proposes the
 // changes. Run weekly by the "Rosters" workflow, which opens a PR.
 //   node scripts/roster-changes.mjs                  print the changes
 //   node scripts/roster-changes.mjs --write          also apply them to players.json
 //   node scripts/roster-changes.mjs --report pr.md   also write a Markdown report (the PR body)
-//   --rostermania <file>                              Rostermania's data file (default ../rostermania/data/rostermania.json)
+//   --rosters <file>                                  the roster log (default data/rosters.json)
 //
-// Rostermania (araise3/rostermania) decides for every team it tracks, rumours included, as the list
-// does; Liquipedia fills in the rest and never overrides a Rostermania team.
+// The roster log (data/rosters.json, kept by hand: docs/roster-moves.md) decides for every team it
+// tracks, rumours included, as the list does; Liquipedia fills in the rest and never overrides it.
 //
 // Liquipedia records every move as a {{Transfer Row}} on monthly pages ("Player Transfers/2026/
 // November"); its team lineups are built from the same rows. A pro's current team is the team their
@@ -40,9 +40,8 @@ const isStaff = role => !!role && !PLAYING.test(role.trim());
 const args = process.argv.slice(2);
 const write = args.includes('--write');
 const reportPath = args.includes('--report') ? args[args.indexOf('--report') + 1] : null;
-// Rostermania's data file (araise3/rostermania, data/rostermania.json): the workflow checks it out;
-// locally it defaults to a rostermania checkout next to this repository.
-const rostermaniaPath = args.includes('--rostermania') ? args[args.indexOf('--rostermania') + 1] : new URL('../../rostermania/data/rostermania.json', import.meta.url);
+// The roster log: every VCT team and its roster moves.
+const rostersPath = args.includes('--rosters') ? args[args.indexOf('--rosters') + 1] : new URL('../data/rosters.json', import.meta.url);
 const path = new URL('../players.json', import.meta.url);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -181,9 +180,9 @@ const canonical = new Map(); // person -> page title
   }
 }
 
-// ---- Rostermania: VCT rosters kept by hand, which win over Liquipedia for every team they track ----
-const rm = JSON.parse(readFileSync(rostermaniaPath, 'utf8'));
-if (!Array.isArray(rm.teams) || !Array.isArray(rm.entries) || !rm.entries.length) throw new Error(`${rostermaniaPath} has no Rostermania teams or entries`);
+// ---- The roster log: VCT rosters kept by hand, which win over Liquipedia for every team they track ----
+const rm = JSON.parse(readFileSync(rostersPath, 'utf8'));
+if (!Array.isArray(rm.teams) || !Array.isArray(rm.entries) || !rm.entries.length) throw new Error(`${rostersPath} has no teams or entries`);
 const RM_REGION = { AMER: 'Americas', EMEA: 'EMEA', APAC: 'Pacific', CN: 'China' };
 const rmTeam = new Map(rm.teams.map(t => [t.code, t]));
 const trackedName = new Set(rm.teams.map(t => fold(t.name)));
@@ -198,7 +197,7 @@ for (const e of rm.entries) if (e.name && rmTeam.has(e.team)) {
 // on the list: a rumoured join puts them on the team, a rumoured leave takes them off. Several
 // teams: the newest entry wins.
 const onTeam = e => e.status !== 'leave';
-function rostermaniaState(entries) {
+function logState(entries) {
   const lastPerTeam = new Map();
   for (const e of [...entries].sort(newest)) if (!lastPerTeam.has(e.team)) lastPerTeam.set(e.team, e);
   const on = [...lastPerTeam.values()].filter(onTeam).sort(newest)[0];
@@ -213,7 +212,7 @@ const rmOf = p => {
     const same = list.filter(e => e.country === p.countryCode);
     if (same.length) list = same;
   }
-  return rostermaniaState(list);
+  return logState(list);
 };
 
 // ---- Liquipedia: each pro's transfer rows ----
@@ -295,9 +294,9 @@ function newCode(name, short) {
 }
 
 // ---- each pro's current team ----
-// Rostermania decides for anyone it has: their team, or none once they left (then a later
-// Liquipedia move to a team Rostermania does not track can give them one). Liquipedia decides for
-// the rest, except that it never puts a pro on, or takes one off, a team Rostermania tracks.
+// The roster log decides for anyone it has: their team, or none once they left (then a later
+// Liquipedia move to a team the log does not track can give them one). Liquipedia decides for
+// the rest, except that it never puts a pro on, or takes one off, a team the log tracks.
 const current = new Map(); // player -> { team: our name|null, lpKey?, source }
 for (const p of players) {
   const r = rmOf(p);
@@ -310,7 +309,7 @@ for (const p of players) {
     continue;
   }
   if (!m) continue;
-  if (p.team && trackedName.has(fold(p.team))) continue; // Rostermania's team, though it has no entry for them
+  if (p.team && trackedName.has(fold(p.team))) continue; // the log's team, though it has no entry for them
   if (lpTeam && isTracked(lpTeam)) continue;
   current.set(p, { team: lpTeam ? resolveName(lpTeam) : null, lpKey: lpTeam, source: { lp: m } });
 }
@@ -347,16 +346,16 @@ const next = players.map(p => {
   return { ...p, team: c.team, teamCode: code, region };
 });
 
-// Players on a Rostermania partner roster who are not on the list.
+// Players on a partner roster in the log who are not on the list.
 const listed = new Set(players.map(p => fold(p.handle)));
 const unlisted = [];
 for (const [k, entries] of rmByName) {
   if (listed.has(k)) continue;
-  const r = rostermaniaState(entries);
+  const r = logState(entries);
   if (r.code && rmTeam.get(r.code).partner) unlisted.push({ name: r.entry.name, team: rmTeam.get(r.code).name, entry: r.entry });
 }
 const rmPartners = new Set(rm.teams.filter(t => t.partner).map(t => t.code));
-const partnerDiff = [...[...rmPartners].filter(c => !PARTNER_TEAMS.has(c)).map(c => `${c} is a partner on Rostermania`), ...[...PARTNER_TEAMS].filter(c => !rmPartners.has(c)).map(c => `${c} is not a partner on Rostermania`)];
+const partnerDiff = [...[...rmPartners].filter(c => !PARTNER_TEAMS.has(c)).map(c => `${c} is a partner in the roster log`), ...[...PARTNER_TEAMS].filter(c => !rmPartners.has(c)).map(c => `${c} is not a partner in the roster log`)];
 
 const problems = validate(next);
 if (problems.length) throw new Error(`The changes would make players.json invalid:\n${problems.slice(0, 20).join('\n')}`);
@@ -369,12 +368,12 @@ for (const [k, m] of shownOf) shownOf.set(k, m.shown);
 const lp = (page, label = page) => `[${label}](https://liquipedia.net/valorant/${encodeURIComponent(page.replace(/ /g, '_')).replace(/%2F/g, '/')})`;
 const teamText = name => name ?? '*no team*';
 const rmCount = players.filter(p => rmOf(p)).length;
-const lines = [`Checked ${players.length} pros: ${rmCount} against [Rostermania](https://vctrostermania.com) (${rm.teams.length} teams), the rest against ${rows.toLocaleString('en')} transfers on Liquipedia. Rostermania wins for every team it tracks.`, ''];
+const lines = [`Checked ${players.length} pros: ${rmCount} against the [roster log](https://github.com/araise3/acchive/blob/main/data/rosters.json) (${rm.teams.length} teams), the rest against ${rows.toLocaleString('en')} transfers on Liquipedia. The roster log wins for every team it tracks.`, ''];
 const sourceOf = s => {
   if (s.rm) {
     const e = s.rm;
     const what = [e.confirmed !== 'confirmed' ? e.confirmed : '', e.status].filter(Boolean).join(' ');
-    return { date: e.date || '', role: e.kind === 'coach' ? (e.role || 'coach') : e.role, link: e.source && /^https?:\/\//.test(e.source) ? `[Rostermania, ${what}](${e.source})` : `Rostermania, ${what}` };
+    return { date: e.date || '', role: e.kind === 'coach' ? (e.role || 'coach') : e.role, link: e.source && /^https?:\/\//.test(e.source) ? `[roster log, ${what}](${e.source})` : `roster log, ${what}` };
   }
   const m = s.lp;
   return { date: m.date.replace(/-00/g, ''), role: m.role, link: lp(m.page, m.page.replace('Player Transfers/', 'Liquipedia ')) };
@@ -400,14 +399,14 @@ if (pinMisses.length) {
   for (const m of pinMisses) lines.push(`- ${m.handle}: ${m.pages.map(x => lp(x)).join(', ')} (check \`LIQUIPEDIA_PAGES\`; the page may have moved)`);
 }
 if (unlisted.length) {
-  lines.push('', `### On a partner roster on Rostermania but not on the list (${unlisted.length})`, '', 'Their accounts need adding first ([add a player](https://github.com/araise3/acchive/issues/new?template=add-player.yml)); the next run gives them their team.', '');
+  lines.push('', `### On a partner roster in the log but not on the list (${unlisted.length})`, '', 'Their accounts need adding first ([add a player](https://github.com/araise3/acchive/issues/new?template=add-player.yml)); the next run gives them their team.', '');
   for (const u of unlisted.sort((a, b) => a.team.localeCompare(b.team, 'en') || a.name.localeCompare(b.name, 'en'))) {
     const notes = [u.entry.role, u.entry.confirmed !== 'confirmed' ? `${u.entry.confirmed} ${u.entry.status}` : ''].filter(Boolean).join(', ');
     lines.push(`- ${u.name} (${u.team}${notes ? `, ${notes}` : ''})`);
   }
 }
 if (partnerDiff.length) lines.push('', `**Partner teams differ:** ${partnerDiff.join('; ')}. Update \`PARTNER_TEAMS\` in \`scripts/lib.mjs\`.`);
-lines.push('', '<sub>Rosters from [Rostermania](https://vctrostermania.com) and [Liquipedia](https://liquipedia.net/valorant/) (CC BY-SA 3.0). Made by `scripts/roster-changes.mjs`.</sub>');
+lines.push('', '<sub>Rosters from the roster log (`data/rosters.json`) and [Liquipedia](https://liquipedia.net/valorant/) (CC BY-SA 3.0). Made by `scripts/roster-changes.mjs`.</sub>');
 const report = lines.join('\n') + '\n';
 if (reportPath) writeFileSync(reportPath, report, 'utf8');
 console.log(report);

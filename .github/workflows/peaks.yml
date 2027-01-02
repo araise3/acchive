@@ -29,14 +29,6 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      # The status overview's roster panel reads Rostermania's private repository (see rosters.yml).
-      - uses: actions/checkout@v4
-        with:
-          repository: araise3/rostermania
-          token: ${{ secrets.ROSTERMANIA_TOKEN }}
-          path: rostermania
-          sparse-checkout: data/rostermania.json
-          sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4
         with:
           node-version: 24
@@ -59,7 +51,7 @@ jobs:
         run: node site/scripts/peaks.mjs
 
       - name: Redraw the status overview
-        run: node scripts/build-status.mjs --rostermania rostermania/data/rostermania.json
+        run: node scripts/build-status.mjs
 
       - name: Commit changed files
         run: |
