@@ -2571,8 +2571,8 @@
   },
   {
     "handle": "Flicker",
-    "team": "DRX",
-    "teamCode": "DRX",
+    "team": null,
+    "teamCode": null,
     "region": "Pacific",
     "baseRegion": "Pacific",
     "countryCode": "KR",
@@ -4634,9 +4634,9 @@
   },
   {
     "handle": "lovers rock",
-    "team": null,
-    "teamCode": null,
-    "region": "EMEA",
+    "team": "Nova Esports",
+    "teamCode": "NOVA",
+    "region": "China",
     "baseRegion": "EMEA",
     "countryCode": "tr",
     "accounts": [
@@ -5602,8 +5602,8 @@
   },
   {
     "handle": "NGen",
-    "team": "DRX",
-    "teamCode": "DRX",
+    "team": null,
+    "teamCode": null,
     "region": "Pacific",
     "baseRegion": "Pacific",
     "countryCode": "KR",
@@ -8831,8 +8831,8 @@
   },
   {
     "handle": "XoNs",
-    "team": "DRX",
-    "teamCode": "DRX",
+    "team": null,
+    "teamCode": null,
     "region": "Pacific",
     "baseRegion": "Pacific",
     "countryCode": "KR",
