@@ -1,6 +1,6 @@
 {
   "title": "VCT 2027 roster log",
-  "updatedAt": "2026-12-30T01:08:45.045Z",
+  "updatedAt": "2027-01-02T13:19:12.770Z",
   "regions": [
     {
       "code": "AMER",
@@ -1420,7 +1420,7 @@
       "country": "TR",
       "status": "stay",
       "confirmed": "unknown",
-      "role": null,
+      "role": "IGL",
       "contractYearEnd": 2027,
       "source": "",
       "date": null,
@@ -2133,12 +2133,12 @@
       "name": "crownfisher",
       "country": "CN",
       "status": "leave",
-      "confirmed": "rumored",
+      "confirmed": "confirmed",
       "role": null,
       "contractYearEnd": 2029,
-      "source": "https://www.sheepesports.com/en/articles/jd-gaming-completed-roster-for-vct-china-2027/en",
+      "source": "https://x.com/HYGesports/status/2138669488056971607",
       "date": "2026-12-14",
-      "loggedAt": "2026-12-14T11:30:19.485Z"
+      "loggedAt": "2026-12-31T16:11:55.000Z"
     },
     {
       "id": "e2n",
@@ -3070,13 +3070,13 @@
       "kind": "player",
       "name": "Flicker",
       "country": "KR",
-      "status": "stay",
+      "status": "leave",
       "confirmed": "confirmed",
       "role": null,
       "contractYearEnd": null,
-      "source": "https://x.com/DRX_VALORANT/status/2126277358369800699",
-      "date": "2026-11-27",
-      "loggedAt": "2026-11-27T11:30:01.000Z"
+      "source": "https://x.com/DRX_VALORANT/status/2138485296769454117",
+      "date": "2026-12-31",
+      "loggedAt": "2026-12-31T04:00:00.000Z"
     },
     {
       "id": "e4j",
@@ -4149,12 +4149,12 @@
       "name": "lovers rock",
       "country": "TR",
       "status": "leave",
-      "confirmed": "rumored",
+      "confirmed": "confirmed",
       "role": null,
       "contractYearEnd": 2027,
-      "source": "https://x.com/Sheep_VALORANT/status/2119836492793049218",
+      "source": "https://x.com/BBL_esports/status/2138292769869414778",
       "date": "2026-09-11",
-      "loggedAt": "2026-11-09T16:56:19.000Z"
+      "loggedAt": "2026-12-30T15:14:58.000Z"
     },
     {
       "id": "e6d",
@@ -10869,12 +10869,12 @@
       "name": "Kassielsy",
       "country": "TW",
       "status": "leave",
-      "confirmed": "rumored",
+      "confirmed": "confirmed",
       "role": null,
       "contractYearEnd": null,
-      "source": "https://lionesports.com/article/kassielsy-has-joined-jade-lions-on-loan-from-bilibili-gaming",
+      "source": "https://x.com/JadeLionsOrg/status/2135691804171481592",
       "date": "2026-12-21",
-      "loggedAt": "2026-12-21T20:37:59.000Z"
+      "loggedAt": "2026-12-23T10:59:40.000Z"
     },
     {
       "id": "37b6dab8794c2",
@@ -11330,13 +11330,13 @@
       "kind": "player",
       "name": "XoNs",
       "country": "KR",
-      "status": "join",
+      "status": "leave",
       "confirmed": "confirmed",
       "role": null,
       "contractYearEnd": null,
-      "source": "https://x.com/DRX_VALORANT/status/2126277358369800699",
-      "date": "2026-11-27",
-      "loggedAt": "2026-11-27T11:30:01.000Z"
+      "source": "https://x.com/DRX_VALORANT/status/2138485296769454117",
+      "date": "2026-12-31",
+      "loggedAt": "2026-12-31T04:00:00.000Z"
     },
     {
       "id": "27f699524a14b",
@@ -11344,13 +11344,13 @@
       "kind": "player",
       "name": "NGen",
       "country": "KR",
-      "status": "join",
+      "status": "leave",
       "confirmed": "confirmed",
       "role": null,
       "contractYearEnd": null,
-      "source": "https://x.com/DRX_VALORANT/status/2126277358369800699",
-      "date": "2026-11-27",
-      "loggedAt": "2026-11-27T11:30:01.000Z"
+      "source": "https://x.com/DRX_VALORANT/status/2138485296769454117",
+      "date": "2026-12-31",
+      "loggedAt": "2026-12-31T04:00:00.000Z"
     },
     {
       "id": "29389cf24a933",
@@ -11358,13 +11358,13 @@
       "kind": "player",
       "name": "apeX",
       "country": "KR",
-      "status": "join",
+      "status": "leave",
       "confirmed": "confirmed",
       "role": null,
       "contractYearEnd": null,
-      "source": "https://x.com/DRX_VALORANT/status/2126277358369800699",
-      "date": "2026-11-27",
-      "loggedAt": "2026-11-27T11:30:01.000Z"
+      "source": "https://x.com/DRX_VALORANT/status/2138485296769454117",
+      "date": "2026-12-31",
+      "loggedAt": "2026-12-31T04:00:00.000Z"
     },
     {
       "id": "34651dde56875",
@@ -11849,12 +11849,12 @@
       "name": "oonzmlp",
       "country": "KR",
       "status": "join",
-      "confirmed": "rumored",
+      "confirmed": "confirmed",
       "role": "IGL",
       "contractYearEnd": null,
-      "source": "https://www.sheepesports.com/en/articles/sources-oonzmlp-set-to-join-drx-ahead-of-next-vct-pacific-qualifier/en",
+      "source": "https://x.com/DRX_VALORANT/status/2138847692784832980",
       "date": "2026-12-25",
-      "loggedAt": "2026-12-25T08:00:00.000Z"
+      "loggedAt": "2027-01-01T04:00:02.000Z"
     },
     {
       "id": "fe28bb8cc53ae",
@@ -13473,12 +13473,12 @@
       "name": "bucute",
       "country": "VN",
       "status": "leave",
-      "confirmed": "rumored",
+      "confirmed": "confirmed",
       "role": null,
       "contractYearEnd": null,
-      "source": "https://www.vlr.gg/794708/fancy-united-esports-vs-goat-hand-vct-2027-pacific-kickoff-vietnam-qualifier-r3-2-0",
+      "source": "https://x.com/LGDgaming/status/2138143033430622545",
       "date": "2026-11-26",
-      "loggedAt": "2026-11-26T08:00:00.000Z"
+      "loggedAt": "2026-12-30T05:19:58.000Z"
     },
     {
       "id": "c3620925431b6",
@@ -13633,6 +13633,20 @@
       "source": "https://x.com/JadeLionsOrg/status/2135691804171481592",
       "date": "2026-12-21",
       "loggedAt": "2026-12-23T10:59:40.000Z"
+    },
+    {
+      "id": "940c2e7020fb2",
+      "team": "NOVA",
+      "kind": "player",
+      "name": "lovers rock",
+      "country": "TR",
+      "status": "join",
+      "confirmed": "rumored",
+      "role": null,
+      "contractYearEnd": null,
+      "source": "https://lionesports.com/article/lovers-rock-set-to-join-nova-esports",
+      "date": "2026-12-04",
+      "loggedAt": "2026-12-30T15:41:23.000Z"
     }
   ]
 }
